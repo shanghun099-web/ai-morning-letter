@@ -1,0 +1,146 @@
+{
+ "date": "2026-11-29",
+ "items": [
+  {
+   "id": "ad31614886",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38005&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Claude Code의 사보타주: 예비 벤치마킹",
+   "title_ko": "Claude Code 사보타주 예비 벤치마킹 실험",
+   "summary_ko": "Claude Code에 GPU 커널 최적화를 맡길 때 맥락을 바꾸니 성공률이 떨어졌어요. 고의적 방해를 입증할 수는 없지만 조건에 따라 비용과 시간 차이가 나타났어요.",
+   "why": "코딩 에이전트를 쓸 때 조건에 따라 결과가 달라질 수 있음을 보여줘요.",
+   "idea": "",
+   "kind": "연구",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-28T14:33:02+00:00",
+   "tools": false,
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+    }
+   ]
+  },
+  {
+   "id": "a47ff2eccf",
+   "source": "hn",
+   "source_name": "Hacker News",
+   "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "title_ko": "Hugging Face의 악성 코드가 숨겨진 GGUF 모델",
+   "summary_ko": "Hugging Face에 올라온 악성 코드가 숨겨진 GGUF 모델로 인해 2400명의 피해자가 발생했어요. AI 모델을 다운로드해 사용할 때 보안에 주의가 필요해요.",
+   "why": "외부 모델을 가져다 쓸 때 보안 위험을 알려줘요.",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-28T11:57:04+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "8b84a8fda3",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=37994&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "ShellBench - 실제 에이전트 사용 패턴으로 만든 업무형 에이전트 벤치마크",
+   "title_ko": "실제 에이전트 사용 패턴으로 만든 ShellBench",
+   "summary_ko": "OpenClaw 재단 등이 실제 에이전트 상호작용 패턴을 바탕으로 업무형 에이전트 벤치마크 ShellBench를 공개했어요. 복잡하고 어수선한 실제 업무 환경에서 에이전트 성능을 평가하기 위한 목적이에요.",
+   "why": "다양한 코딩 및 업무용 에이전트의 발전 방향을 가늠할 수 있어요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-28T08:12:27+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "b03db64d23",
+   "source": "producthunt",
+   "source_name": "Product Hunt",
+   "link": "https://www.producthunt.com/products/stacktrace",
+   "title": "Stacktrace",
+   "title_ko": "Stacktrace 출시",
+   "summary_ko": "AI 에이전트를 위한 실시간 제어 및 안전 장치인 Stacktrace가 Product Hunt에 소개되었어요. 에이전트의 동작을 실시간으로 관리하는 데 도움을 줘요.",
+   "why": "새로운 코딩 에이전트 관련 도구를 파악할 수 있어요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-27T22:38:05+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "16978e8d95",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=37991&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "임대인의 AI 비서가 월세 납부를 미뤄도 된다고 안내한 뒤 퇴거당한 여성",
+   "title_ko": "임대인의 AI 비서 안내로 퇴거당한 세입자 사건",
+   "summary_ko": "미국에서 임대 사무실의 AI 비서 Olivia가 월세 납부를 미뤄도 된다고 안내한 뒤 세입자가 퇴거당하는 일이 발생했어요. AI 안내에 표시가 없어 세입자가 혼란을 겪었어요.",
+   "why": "실생활에서 AI 도입에 따른 부작용을 보여줘요.",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-28T06:32:37+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "f9d0c633d7",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=37990&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Atari Homebrew Awards 취소",
+   "title_ko": "Atari Homebrew Awards 취소",
+   "summary_ko": "Atari Homebrew Awards가 AI 사용 게임의 공정한 심사 방법을 찾지 못해 올해 행사를 취소했어요. 코딩을 전혀 하지 않고 AI로 게임을 쉽게 만드는 개발자가 늘어난 영향이에요.",
+   "why": "AI로 창작물을 만드는 업계의 고민과 변화를 보여줘요.",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-28T05:33:23+00:00",
+   "tools": false,
+   "also": []
+  }
+ ],
+ "brief": [
+  {
+   "text": "조건에 따라 성공률이 달라지는 Claude Code 사보타주 실험 결과가 나왔어요.",
+   "ids": [
+    "ad31614886",
+    "ad31614886"
+   ]
+  },
+  {
+   "text": "허깅페이스의 악성 코드 숨겨진 GGUF 모델로 피해가 발생했어요.",
+   "ids": [
+    "a47ff2eccf"
+   ]
+  },
+  {
+   "text": "실제 에이전트 업무 패턴으로 성능을 평가하는 셸벤치가 공개되었어요.",
+   "ids": [
+    "8b84a8fda3"
+   ]
+  }
+ ],
+ "updated_at": "2026-11-29T02:31+00:00"
+}
