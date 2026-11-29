@@ -1,19 +1,20 @@
 {
- "updated_at": "2026-11-29T11:06+00:00",
+ "updated_at": "2026-11-30T02:48+00:00",
  "days": [
+  "2026-11-30",
   "2026-11-29",
   "2026-11-28",
   "2026-11-27"
  ],
  "status": {
-  "run_at": "2026-11-29T11:06+00:00",
+  "run_at": "2026-11-30T02:48+00:00",
   "sources": [
    {
     "id": "geeknews",
     "name": "긱뉴스",
     "ok": true,
     "count": 20,
-    "new": 5
+    "new": 7
    },
    {
     "id": "openai",
@@ -48,21 +49,21 @@
     "name": "Simon Willison",
     "ok": true,
     "count": 30,
-    "new": 1
+    "new": 0
    },
    {
     "id": "hn",
     "name": "Hacker News",
     "ok": true,
-    "count": 13,
-    "new": 1
+    "count": 15,
+    "new": 2
    },
    {
     "id": "producthunt",
     "name": "Product Hunt",
     "ok": true,
     "count": 50,
-    "new": 0
+    "new": 1
    },
    {
     "id": "hf_papers",
@@ -103,7 +104,7 @@
   "llm": {
    "summary": "gemini:gemini-3.5-flash-lite",
    "brief": "gemini:gemini-3.5-flash-lite",
-   "added": 7,
+   "added": 8,
    "raw": 0
   },
   "errors": []

@@ -1,0 +1,178 @@
+{
+ "date": "2026-11-30",
+ "items": [
+  {
+   "id": "61625301a8",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38061&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Google Antigravity ACP, 커스텀 에이전트 사용 시 토큰당 할당량 4배 소모",
+   "title_ko": "Google Antigravity ACP, 커스텀 에이전트 사용 시 토큰 4배 소모",
+   "summary_ko": "Antigravity CLI 1.5.17에서 커스텀 에이전트를 실행하면 Gemini 할당량 소모가 이전 대비 약 4배로 늘어나는 현상이 확인되었어요. 이는 회귀 버그가 아닌 의도된 정책으로 확인되었으며 표준 소모율을 쓰려면 옵션을 꺼야 해요.",
+   "why": "Gemini 관련 도구나 API를 사용할 때 비용과 할당량 정책에 직접적인 영향을 줘요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-29T13:32:44+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "d3f1cac5f5",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38075&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show GN: Lancet – 인덱스 없인 rg 속도, 있으면 항상 최신으로 9~10배 빠른 코드·문서 통합 Rust CLI",
+   "title_ko": "AI 코딩 에이전트용 문서 검색 도구 Lancet v0.2.3 출시",
+   "summary_ko": "AI 코딩 에이전트를 위한 코드 및 문서 검색 CLI 도구 Lancet v0.2.3이 나왔어요. 기존 ripgrep보다 5~10배 빠르면서도 데몬 없이 항상 최신 결과를 보여줘요.",
+   "why": "코딩 에이전트 작업 속도를 높여주는 유용한 도구예요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-29T17:35:01+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "5ac49c8e71",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38067&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Gemini 사용으로 Google 계정 차단",
+   "title_ko": "Gemini 이용에 따른 Google 계정 차단 우려 목소리",
+   "summary_ko": "오랜 기간 Google 서비스를 써온 사용자가 Gemini 이용으로 인해 계정이 차단될 수 있다는 점에 불안을 드러냈어요. Google에 서비스 약관을 명확히 하고 탐지 시스템의 민감도를 낮춰줄 것을 요구했어요.",
+   "why": "대형 AI 서비스를 사용할 때 계정 정책 리스크를 보여주는 중요한 사례예요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-29T15:36:51+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "d30e4fccc5",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38062&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show GN: 긴 프롬프트 대신 12개 독립 슬롯·레이어로 장면을 제어하는 AI 이미지 웹 스튜디오 SAIR",
+   "title_ko": "12개 독립 슬롯으로 장면을 제어하는 AI 이미지 스튜디오 SAIR",
+   "summary_ko": "긴 줄글 프롬프트 대신 12개 독립 축으로 인물과 화풍을 제어해 구도가 무너지는 문제를 해결한 AI 이미지 생성 웹 스튜디오예요. 웹에서 가볍게 고품질 이미지를 만들 수 있어요.",
+   "why": "그림과 쇼츠 제작 시 캐릭터 고정에 유용하게 쓸 수 있어요.",
+   "idea": "누에마 쇼츠 캐릭터와 화풍을 고정할 때 참고해 보세요.",
+   "kind": "출시",
+   "category": "video",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-29T14:12:15+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "d2595dbf31",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38056&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show GN: AI Manga Translator - 만화·웹툰 페이지를 말풍선 모양 그대로 번역해 주는 서비스",
+   "title_ko": "말풍선 모양 그대로 번역해 주는 AI Manga Translator",
+   "summary_ko": "만화 페이지를 올리면 말풍선을 찾아 앞뒤 대사를 번역한 뒤, 원래 글자를 지우고 번역문을 말풍선 안에 넣어주는 서비스예요. 처음부터 그 언어로 그려진 것처럼 보이게 만들어 줘요.",
+   "why": "이미지 내 텍스트 편집과 번역 기술을 간접적으로 살펴볼 수 있어요.",
+   "idea": "외국 자료나 만화풍 일러스트를 번역해 쇼츠 소스로 활용할 때 참고해 보세요.",
+   "kind": "출시",
+   "category": "video",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-29T11:13:59+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "269b23a949",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38055&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show GN: agent-kakao - AI 에이전트가 카카오톡을 읽고 보내는 CLI·MCP 서버",
+   "title_ko": "AI 에이전트가 카카오톡을 읽고 보내는 CLI 도구 agent-kakao",
+   "summary_ko": "Claude Code 같은 AI 에이전트가 카카오톡 데스크톱 앱의 대화방을 읽고 메시지를 보낼 수 있게 해주는 CLI이자 MCP 서버예요. 단톡방 대화 요약이나 검색, 답장 등의 명령을 내릴 수 있어요.",
+   "why": "코딩 에이전트의 활용 범위를 메신저까지 넓혀주는 재미있는 도구예요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-29T10:51:53+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "6cf22186e2",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38063&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "언어 모델링은 압축이다",
+   "title_ko": "언어 모델링은 압축이다: 대형 모델의 범용 압축기 활용",
+   "summary_ko": "예측과 무손실 압축의 동등성을 바탕으로 대형 언어 모델을 범용 압축기로 평가한 연구예요. 텍스트로 학습한 Chinchilla 70B 모델이 이미지와 오디오를 PNG나 FLAC보다 작게 압축했어요.",
+   "why": "AI 모델의 근본적인 원리와 확장성을 이해하는 데 참고가 돼요.",
+   "idea": "",
+   "kind": "연구",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-29T14:36:59+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "e9159beecd",
+   "source": "producthunt",
+   "source_name": "Product Hunt",
+   "link": "https://www.producthunt.com/products/munito-ai",
+   "title": "Munito AI",
+   "title_ko": "개방형 모델을 위한 EU 추론 API Munito AI",
+   "summary_ko": "개방형 모델을 위한 EU 기반의 프라이버시 중심 추론 API인 Munito AI가 소개되었어요.",
+   "why": "오픈 모델을 활용한 새로운 인프라 서비스 소식이에요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "industry",
+   "importance": 1,
+   "thin": true,
+   "raw": false,
+   "published": "2026-11-27T22:38:15+00:00",
+   "tools": false,
+   "also": []
+  }
+ ],
+ "brief": [
+  {
+   "text": "AI 코딩 에이전트를 위한 빠른 검색 도구 Lancet v0.2.3이 출시되었어요.",
+   "ids": [
+    "d3f1cac5f5"
+   ]
+  },
+  {
+   "text": "카카오톡을 읽고 답장할 수 있는 AI 에이전트용 CLI 도구가 나왔어요.",
+   "ids": [
+    "269b23a949"
+   ]
+  },
+  {
+   "text": "말풍선 모양대로 만화를 번역해 주는 AI Manga Translator가 소개되었어요.",
+   "ids": [
+    "d2595dbf31"
+   ]
+  }
+ ],
+ "updated_at": "2026-11-30T02:48+00:00"
+}
