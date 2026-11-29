@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-11-29T02:31+00:00",
+ "updated_at": "2026-11-29T11:06+00:00",
  "days": [
   "2026-11-29",
   "2026-11-28",
   "2026-11-27"
  ],
  "status": {
-  "run_at": "2026-11-29T02:31+00:00",
+  "run_at": "2026-11-29T11:06+00:00",
   "sources": [
    {
     "id": "geeknews",
     "name": "긱뉴스",
     "ok": true,
     "count": 20,
-    "new": 4
+    "new": 5
    },
    {
     "id": "openai",
@@ -48,21 +48,21 @@
     "name": "Simon Willison",
     "ok": true,
     "count": 30,
-    "new": 0
+    "new": 1
    },
    {
     "id": "hn",
     "name": "Hacker News",
     "ok": true,
-    "count": 16,
-    "new": 2
+    "count": 13,
+    "new": 1
    },
    {
     "id": "producthunt",
     "name": "Product Hunt",
     "ok": true,
     "count": 50,
-    "new": 1
+    "new": 0
    },
    {
     "id": "hf_papers",

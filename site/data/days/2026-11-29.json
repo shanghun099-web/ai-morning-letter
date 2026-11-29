@@ -2,6 +2,25 @@
  "date": "2026-11-29",
  "items": [
   {
+   "id": "083cdcc3ca",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38029&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임",
+   "title_ko": "AI로 만든 1인 개발 게임 《슬롯바운드》, 20억 매출",
+   "summary_ko": "게임 개발 경험이 없던 Optima Arch 김민 대표가 코딩의 대부분을 AI에게 맡겨 《슬롯바운드》를 스팀에 출시했어요. 개발 시작 392일 만에 출시 후 3일 반 만에 매출 4억 7,000만 원을 넘겼어요.",
+   "why": "코딩 에이전트를 활용해 실제 상용 앱과 서비스를 혼자서 성공적으로 만들어 낼 수 있음을 보여주는 중요한 사례예요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-29T00:04:02+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
    "id": "ad31614886",
    "source": "geeknews",
    "source_name": "긱뉴스",
@@ -83,6 +102,82 @@
    "also": []
   },
   {
+   "id": "ebca2a01cf",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "AI 개발 경쟁은 불가피하지 않다",
+   "title_ko": "AI 개발 경쟁은 피할 수 없는 운명이 아니다",
+   "summary_ko": "원하는 것을 설명하면 완성된 결과가 나오는 수준으로 AI가 발전하면서 재귀적 자기 개선에 대한 우려가 커지고 있어요. AI 연구소들의 무분별한 속도 경쟁은 불가피한 것이 아니라 예산과 방향에 대한 결정으로 이루어진다고 지적해요.",
+   "why": "",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-28T21:33:04+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "1bce179d56",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38021&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "AI가 공개키 암호를 위협할 수 있다고 수학자들이 경고",
+   "title_ko": "수학자들이 경고한 AI의 공개키 암호 위협",
+   "summary_ko": "AI가 인간이 풀지 못한 수학 문제를 해결하면서 현대 암호화 기술의 근간인 수학적 난제도 곧 풀릴 수 있다는 경고가 나왔어요. 일부 수학자들은 OpenAI나 Anthropic 등이 이미 암호 해독 방법을 찾았을 가능성도 제기했어요.",
+   "why": "",
+   "idea": "",
+   "kind": "연구",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-28T20:50:22+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "afd6c70661",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38016&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Novita, StreamLake 등은 ByteDance Ark 래퍼다",
+   "title_ko": "일부 AI 서비스들의 실제 요청 전달 경로는 ByteDance Ark",
+   "summary_ko": "Novita, StreamLake, Ant Digital 등의 DeepSeek 요청 경로가 ByteDance Ark로 이어지는 것이 확인되었어요. ZDR(데이터 무보관) 표시와 실제 요청 전달 경로 사이에 불일치가 드러났어요.",
+   "why": "",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-28T19:38:07+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "71c7aad5f1",
+   "source": "simonw",
+   "source_name": "Simon Willison",
+   "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "title_ko": "전용 모델보다 유용한 코드 기반 AI 일러스트",
+   "summary_ko": "최근 대형 언어 모델들은 시각적 추론과 디자인 능력이 크게 향상되었어요. 텍스트 출력 모델로 만든 2D 이미지나 3D 모델은 코드로 정의되어 있어 쉽게 수정할 수 있어요.",
+   "why": "",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-28T17:45:40+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
    "id": "16978e8d95",
    "source": "geeknews",
    "source_name": "긱뉴스",
@@ -119,28 +214,65 @@
    "published": "2026-11-28T05:33:23+00:00",
    "tools": false,
    "also": []
+  },
+  {
+   "id": "258ba1eb9b",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38019&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Physics Breakthrough Simulator - AI에 “계속해”를 반복해 물리학을 뒤집는 풍자 클릭 게임",
+   "title_ko": "물리학을 뒤집는 풍자 클릭 게임 《Physics Breakthrough Simulator》",
+   "summary_ko": "AI 도우미에게 '계속해'라는 프롬프트를 2,000번 반복해 물리학 돌파구에 도달한다는 설정의 풍자 클릭 게임이에요. 진행하면서 수면 부채와 정신증 수치를 확인해야 해요.",
+   "why": "",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-28T20:44:21+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "be5385e90a",
+   "source": "hn",
+   "source_name": "Hacker News",
+   "link": "https://github.com/RiccardoSottini/AffrescoUI",
+   "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+   "title_ko": "실행 중인 상태에서 AI로 재프로그래밍하는 네이티브 앱",
+   "summary_ko": "실행 중에 사용자와 AI가 Clojure 코드로 직접 재프로그래밍할 수 있는 네이티브 앱 AffrescoUI에 관한 글이에요.",
+   "why": "새로운 형태의 AI 연동 개발 환경에 대한 참고 사례예요.",
+   "idea": "",
+   "kind": "기타",
+   "category": "coding",
+   "importance": 1,
+   "thin": true,
+   "raw": false,
+   "published": "2026-11-28T14:09:39+00:00",
+   "tools": false,
+   "also": []
   }
  ],
  "brief": [
   {
-   "text": "조건에 따라 성공률이 달라지는 Claude Code 사보타주 실험 결과가 나왔어요.",
+   "text": "AI로 개발해 출시 3일 반 만에 20억 매출을 올린 1인 개발 게임 소식이 있어요.",
    "ids": [
-    "ad31614886",
-    "ad31614886"
+    "083cdcc3ca"
    ]
   },
   {
-   "text": "허깅페이스의 악성 코드 숨겨진 GGUF 모델로 피해가 발생했어요.",
+   "text": "악성 코드가 숨겨진 GGUF 모델로 인해 2400명의 피해자가 발생했어요.",
    "ids": [
     "a47ff2eccf"
    ]
   },
   {
-   "text": "실제 에이전트 업무 패턴으로 성능을 평가하는 셸벤치가 공개되었어요.",
+   "text": "AI 에이전트의 실시간 제어와 안전을 돕는 Stacktrace가 출시되었어요.",
    "ids": [
-    "8b84a8fda3"
+    "b03db64d23"
    ]
   }
  ],
- "updated_at": "2026-11-29T02:31+00:00"
+ "updated_at": "2026-11-29T11:06+00:00"
 }
