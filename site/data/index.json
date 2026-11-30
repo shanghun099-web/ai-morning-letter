@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T02:48+00:00",
+ "updated_at": "2026-11-30T11:44+00:00",
  "days": [
   "2026-11-30",
   "2026-11-29",
@@ -7,7 +7,7 @@
   "2026-11-27"
  ],
  "status": {
-  "run_at": "2026-11-30T02:48+00:00",
+  "run_at": "2026-11-30T11:44+00:00",
   "sources": [
    {
     "id": "geeknews",
@@ -55,7 +55,7 @@
     "id": "hn",
     "name": "Hacker News",
     "ok": true,
-    "count": 15,
+    "count": 16,
     "new": 2
    },
    {
@@ -63,7 +63,7 @@
     "name": "Product Hunt",
     "ok": true,
     "count": 50,
-    "new": 1
+    "new": 0
    },
    {
     "id": "hf_papers",
@@ -104,7 +104,7 @@
   "llm": {
    "summary": "gemini:gemini-3.5-flash-lite",
    "brief": "gemini:gemini-3.5-flash-lite",
-   "added": 8,
+   "added": 7,
    "raw": 0
   },
   "errors": []

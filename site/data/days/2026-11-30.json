@@ -21,6 +21,49 @@
    "also": []
   },
   {
+   "id": "257c1ab4dc",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38088&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Anthropic, 이론적 암호해독에서 중대한 돌파구 달성",
+   "title_ko": "Anthropic의 이론적 암호해독 돌파구 주장",
+   "summary_ko": "Anthropic이 이론적 암호해독에서 중대한 진전을 이뤘으며 MIT CSAIL 비공개 워크숍에서 발표됐다는 주장이 제기됐어요. Claude가 격자 기반 암호해독 기법 등을 진전시켰으며 새 암호학 검토 그룹이 출범했어요.",
+   "why": "주요 AI 기업의 기술적 도약과 보안 관련 큰 소식이에요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-29T23:36:50+00:00",
+   "tools": false,
+   "also": [
+    {
+     "source_name": "긱뉴스",
+     "link": "https://news.hada.io/topic?id=38087&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+    }
+   ]
+  },
+  {
+   "id": "50b016e660",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38084&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "소프트웨어는 죽었거나, 죽어가거나, 사망 예고를 받았다",
+   "title_ko": "개인용 소프트웨어를 직접 만드는 시대",
+   "summary_ko": "Claude Apps로 Artifacts를 시작 메뉴나 독에 놓을 수 있게 되면서 개인용 소프트웨어를 만드는 진입장벽이 사실상 없어졌어요. 5명 미만이 쓰는 소프트웨어는 구매보다 AI로 직접 만드는 쪽으로 이동할 전망이에요.",
+   "why": "AI 도구로 앱을 직접 만드는 개발자 트렌드를 보여줘요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-29T22:17:29+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
    "id": "d3f1cac5f5",
    "source": "geeknews",
    "source_name": "긱뉴스",
@@ -116,6 +159,63 @@
    "also": []
   },
   {
+   "id": "d832f854ee",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38101&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Claude와 내가 왜소행성 후보를 발견했다",
+   "title_ko": "Claude와 함께 왜소행성 후보를 발견했어요",
+   "summary_ko": "칠레 Rubin Observatory 관측 자료에서 궤도 코드 버그를 Claude 모델 Fable 5.2가 찾아내며 태양계 소행성체 중 약 27번째로 큰 천체 후보를 발견했어요. 과거 관측 자료와 연결해 12년 궤적을 확보했으며 지름은 약 590km로 추정돼요.",
+   "why": "AI가 과학적 발견에 직접 기여한 흥미로운 사례예요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-30T02:31:58+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "8d55a92c5c",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38090&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "AI보다 잘하는 일이 하나는 있어야 한다",
+   "title_ko": "코딩 에이전트 시대에 엔지니어가 갖춰야 할 역량",
+   "summary_ko": "AI가 코드를 저렴하게 작성하는 시대에는 시스템 맥락에 대한 깊은 이해와 기술 커뮤니케이션 능력이 중요해져요. 코딩 에이전트의 불필요한 코드를 잡아내고 반대할 수 있는 판단력이 필요해요.",
+   "why": "코딩 에이전트를 쓰는 개발자에게 필요한 안목을 다뤄요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-30T00:20:02+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "d6d336f0eb",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38078&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "TrojanMaxxing: 가중치 공간 프로그래밍으로 VLM 백도어를 한 번에 주입하기",
+   "title_ko": "가중치 공간 프로그래밍으로 VLM 백도어 주입하기",
+   "summary_ko": "TrojanMaxxing 기법은 LLM 에이전트가 비전 언어 모델의 가중치를 직접 검사하고 수정해 시각적 백도어를 삽입해요. Claude Opus 5.5와 Mythos 5.2 에이전트를 이용해 정상 입력 성능을 유지하면서 공격 성공률을 높였어요.",
+   "why": "최신 AI 모델의 보안 취약점과 에이전트 활용의 양면성을 보여줘요.",
+   "idea": "",
+   "kind": "연구",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-29T19:43:11+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
    "id": "6cf22186e2",
    "source": "geeknews",
    "source_name": "긱뉴스",
@@ -152,27 +252,46 @@
    "published": "2026-11-27T22:38:15+00:00",
    "tools": false,
    "also": []
+  },
+  {
+   "id": "bf394a7619",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "AI가 바꾸는 일터에서 살아남기",
+   "title_ko": "AI 시대의 일터와 경력 관리 방향",
+   "summary_ko": "AI로 반복 업무 비용이 줄어들면서 단순 일감이 감소하고 결과까지 온전히 맡기는 신뢰 기반 업무가 중요해질 전망이에요. 기술 접근성 외에도 실험할 시간과 자율성에 따라 격차가 벌어질 수 있어요.",
+   "why": "",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-11-30T00:31:01+00:00",
+   "tools": false,
+   "also": []
   }
  ],
  "brief": [
   {
-   "text": "AI 코딩 에이전트를 위한 빠른 검색 도구 Lancet v0.2.3이 출시되었어요.",
+   "text": "구글 Antigravity CLI에서 커스텀 에이전트 사용 시 할당량이 4배 소모되도록 정책이 변경되었어요.",
+   "ids": [
+    "61625301a8"
+   ]
+  },
+  {
+   "text": "AI 코딩 에이전트를 위한 빠르고 가벼운 문서 검색 CLI 도구인 Lancet v0.2.3이 출시되었어요.",
    "ids": [
     "d3f1cac5f5"
    ]
   },
   {
-   "text": "카카오톡을 읽고 답장할 수 있는 AI 에이전트용 CLI 도구가 나왔어요.",
+   "text": "Claude Apps 등으로 개인용 소프트웨어를 직접 만드는 진입장벽이 크게 낮아지고 있어요.",
    "ids": [
-    "269b23a949"
-   ]
-  },
-  {
-   "text": "말풍선 모양대로 만화를 번역해 주는 AI Manga Translator가 소개되었어요.",
-   "ids": [
-    "d2595dbf31"
+    "50b016e660"
    ]
   }
  ],
- "updated_at": "2026-11-30T02:48+00:00"
+ "updated_at": "2026-11-30T11:44+00:00"
 }
