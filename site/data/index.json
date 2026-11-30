@@ -1,13 +1,14 @@
 {
- "updated_at": "2026-11-30T11:44+00:00",
+ "updated_at": "2026-12-01T07:32+00:00",
  "days": [
+  "2026-12-01",
   "2026-11-30",
   "2026-11-29",
   "2026-11-28",
   "2026-11-27"
  ],
  "status": {
-  "run_at": "2026-11-30T11:44+00:00",
+  "run_at": "2026-12-01T07:32+00:00",
   "sources": [
    {
     "id": "geeknews",
@@ -20,15 +21,15 @@
     "id": "openai",
     "name": "OpenAI 뉴스",
     "ok": true,
-    "count": 1430,
-    "new": 0
+    "count": 1433,
+    "new": 3
    },
    {
     "id": "google_ai",
     "name": "Google AI 블로그",
     "ok": true,
     "count": 20,
-    "new": 0
+    "new": 2
    },
    {
     "id": "deepmind",
@@ -41,8 +42,8 @@
     "id": "hf_blog",
     "name": "Hugging Face 블로그",
     "ok": true,
-    "count": 919,
-    "new": 0
+    "count": 921,
+    "new": 4
    },
    {
     "id": "simonw",
@@ -55,15 +56,15 @@
     "id": "hn",
     "name": "Hacker News",
     "ok": true,
-    "count": 16,
-    "new": 2
+    "count": 19,
+    "new": 6
    },
    {
     "id": "producthunt",
     "name": "Product Hunt",
     "ok": true,
     "count": 50,
-    "new": 0
+    "new": 3
    },
    {
     "id": "hf_papers",
@@ -76,15 +77,15 @@
     "id": "arxiv_qfin",
     "name": "arXiv 금융",
     "ok": true,
-    "count": 0,
-    "new": 0
+    "count": 47,
+    "new": 11
    },
    {
     "id": "claude_code",
     "name": "Claude Code",
     "ok": true,
     "count": 10,
-    "new": 0
+    "new": 1
    },
    {
     "id": "codex",
@@ -97,14 +98,14 @@
     "id": "gemini_cli",
     "name": "Gemini CLI",
     "ok": true,
-    "count": 3,
+    "count": 2,
     "new": 0
    }
   ],
   "llm": {
    "summary": "gemini:gemini-3.5-flash-lite",
    "brief": "gemini:gemini-3.5-flash-lite",
-   "added": 7,
+   "added": 35,
    "raw": 0
   },
   "errors": []

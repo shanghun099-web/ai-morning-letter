@@ -1,12 +1,12 @@
 {
  "claude_code": {
   "name": "Claude Code",
-  "version": "v2.1.332",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-  "published": "2026-11-25T01:32:14+00:00",
-  "summary_ko": "MCP 서버의 스킬을 메뉴에 추가하고, 셸 명령어 실행을 거부하는 PreSkillShellCommand 후크 이벤트를 도입했어요. 세션 간 메시지 전달 기능과 VS Code 및 데스크탑 앱의 저장 경고 기능이 개선되었어요.",
+  "version": "v2.1.333",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+  "published": "2026-11-30T22:30:49+00:00",
+  "summary_ko": "코드 리뷰가 저장소 기본 브랜치의 REVIEW.md를 따르도록 지원해요. 워크플로우 실행 중 특정 에이전트만 중지하는 기능 등이 추가되었어요.",
   "raw": false,
-  "found": "2026-11-27"
+  "found": "2026-12-01"
  },
  "gemini_cli": {
   "name": "Gemini CLI",
