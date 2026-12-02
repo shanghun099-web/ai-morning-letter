@@ -1,6 +1,7 @@
 {
- "updated_at": "2026-12-01T18:58+00:00",
+ "updated_at": "2026-12-02T15:54+00:00",
  "days": [
+  "2026-12-02",
   "2026-12-01",
   "2026-11-30",
   "2026-11-29",
@@ -8,21 +9,21 @@
   "2026-11-27"
  ],
  "status": {
-  "run_at": "2026-12-01T18:58+00:00",
+  "run_at": "2026-12-02T15:54+00:00",
   "sources": [
    {
     "id": "geeknews",
     "name": "긱뉴스",
     "ok": true,
     "count": 20,
-    "new": 5
+    "new": 8
    },
    {
     "id": "openai",
     "name": "OpenAI 뉴스",
     "ok": true,
-    "count": 1433,
-    "new": 0
+    "count": 1434,
+    "new": 1
    },
    {
     "id": "google_ai",
@@ -36,27 +37,27 @@
     "name": "Google DeepMind",
     "ok": true,
     "count": 100,
-    "new": 0
+    "new": 2
    },
    {
     "id": "hf_blog",
     "name": "Hugging Face 블로그",
     "ok": true,
     "count": 922,
-    "new": 1
+    "new": 2
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
     "ok": true,
     "count": 30,
-    "new": 1
+    "new": 0
    },
    {
     "id": "hn",
     "name": "Hacker News",
     "ok": true,
-    "count": 20,
+    "count": 19,
     "new": 2
    },
    {
@@ -64,53 +65,50 @@
     "name": "Product Hunt",
     "ok": true,
     "count": 50,
-    "new": 3
+    "new": 0
    },
    {
     "id": "hf_papers",
     "name": "HF 오늘의 논문",
     "ok": true,
     "count": 15,
-    "new": 6
+    "new": 8
    },
    {
     "id": "arxiv_qfin",
     "name": "arXiv 금융",
     "ok": true,
-    "count": 56,
-    "new": 11
+    "count": 39,
+    "new": 4
    },
    {
     "id": "claude_code",
     "name": "Claude Code",
     "ok": true,
     "count": 10,
-    "new": 0
+    "new": 1
    },
    {
     "id": "codex",
     "name": "Codex CLI",
     "ok": true,
-    "count": 0,
-    "new": 0
+    "count": 1,
+    "new": 1
    },
    {
     "id": "gemini_cli",
     "name": "Gemini CLI",
     "ok": true,
-    "count": 2,
-    "new": 0
+    "count": 3,
+    "new": 1
    }
   ],
   "llm": {
    "summary": "gemini:gemini-3.5-flash-lite",
    "brief": "gemini:gemini-3.5-flash-lite",
-   "added": 29,
+   "added": 30,
    "raw": 0
   },
-  "errors": [
-   "gemini:gemini-3.5-flash-lite 답이 JSON 이 아님",
-   "gemini:gemini-flash-lite-latest 답이 JSON 이 아님"
-  ]
+  "errors": []
  }
 }

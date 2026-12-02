@@ -1,29 +1,29 @@
 {
  "claude_code": {
   "name": "Claude Code",
-  "version": "v2.1.333",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-  "published": "2026-11-30T22:30:49+00:00",
-  "summary_ko": "코드 리뷰가 저장소 기본 브랜치의 REVIEW.md를 따르도록 지원해요. 워크플로우 실행 중 특정 에이전트만 중지하는 기능 등이 추가되었어요.",
+  "version": "v2.1.334",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+  "published": "2026-12-01T22:12:28+00:00",
+  "summary_ko": "Claude Code v2.1.334 버전이 나왔어요. 모델 검색 상자가 추가되고 윈도우 및 ARM 컴퓨터 관련 지원이 늘었어요.",
   "raw": false,
-  "found": "2026-12-01"
+  "found": "2026-12-02"
  },
  "gemini_cli": {
   "name": "Gemini CLI",
-  "version": "Release v0.71.1",
-  "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1",
-  "published": "2026-11-24T03:50:24+00:00",
-  "summary_ko": "v0.71.0 버전을 위한 패치인 v0.71.1 버전이 배포되었어요. 관련 체리픽 내용이 적용되었어요.",
+  "version": "Release v0.72.0",
+  "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
+  "published": "2026-12-02T05:40:47+00:00",
+  "summary_ko": "Gemini CLI v0.72.0 버전이 나왔어요. 윈도우 경로 및 깃ignore 관련 버그가 고쳐졌고 세션 유지 기능이 좋아졌어요.",
   "raw": false,
-  "found": "2026-11-27"
+  "found": "2026-12-02"
  },
  "codex": {
   "name": "Codex CLI",
-  "version": "0.172.0",
-  "link": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
-  "published": "2026-11-24T00:06:41+00:00",
-  "summary_ko": "검색 결과에서 스레드 링크를 따라 터미널에서 대화와 에이전트를 열 수 있게 되었어요. 탭 키로 슬래시 명령어 인자를 완성하고 작업 그룹 사이를 이동하는 기능이 추가되었어요.",
+  "version": "0.173.0",
+  "link": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+  "published": "2026-12-02T02:19:06+00:00",
+  "summary_ko": "Codex CLI v0.173.0 버전이 출시되었어요. 터미널 마크다운 렌더링이 좋아지고 MCP 연결을 기본으로 공유해요.",
   "raw": false,
-  "found": "2026-11-27"
+  "found": "2026-12-02"
  }
 }
