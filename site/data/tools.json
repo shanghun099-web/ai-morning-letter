@@ -1,12 +1,12 @@
 {
  "claude_code": {
   "name": "Claude Code",
-  "version": "v2.1.335",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-  "published": "2026-12-03T00:17:36+00:00",
-  "summary_ko": "원격 MCP 서버를 터미널에서 바로 추가할 수 있는 기능과 /model 등 명령어 자동 완성 및 엔터 실행 기능이 추가되었어요. VS Code 외부 전체 화면에서 대화 옆 파일 경로를 클릭해 바로 볼 수 있는 기능도 생겼어요.",
+  "version": "v2.1.336",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+  "published": "2026-12-03T20:16:11+00:00",
+  "summary_ko": "기업 관리 조직을 위한 설정 훅과 상태 표시줄이 추가되었어요. Amazon Bedrock, Google Cloud 등 다양한 연결에 대한 기본 URL 지원이 늘어났어요.",
   "raw": false,
-  "found": "2026-12-03"
+  "found": "2026-12-04"
  },
  "gemini_cli": {
   "name": "Gemini CLI",
