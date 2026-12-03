@@ -1,12 +1,12 @@
 {
  "claude_code": {
   "name": "Claude Code",
-  "version": "v2.1.334",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-  "published": "2026-12-01T22:12:28+00:00",
-  "summary_ko": "Claude Code v2.1.334 버전이 나왔어요. 모델 검색 상자가 추가되고 윈도우 및 ARM 컴퓨터 관련 지원이 늘었어요.",
+  "version": "v2.1.335",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+  "published": "2026-12-03T00:17:36+00:00",
+  "summary_ko": "원격 MCP 서버를 터미널에서 바로 추가할 수 있는 기능과 /model 등 명령어 자동 완성 및 엔터 실행 기능이 추가되었어요. VS Code 외부 전체 화면에서 대화 옆 파일 경로를 클릭해 바로 볼 수 있는 기능도 생겼어요.",
   "raw": false,
-  "found": "2026-12-02"
+  "found": "2026-12-03"
  },
  "gemini_cli": {
   "name": "Gemini CLI",
