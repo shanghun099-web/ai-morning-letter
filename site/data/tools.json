@@ -19,11 +19,11 @@
  },
  "codex": {
   "name": "Codex CLI",
-  "version": "0.173.0",
-  "link": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
-  "published": "2026-12-02T02:19:06+00:00",
-  "summary_ko": "Codex CLI v0.173.0 버전이 출시되었어요. 터미널 마크다운 렌더링이 좋아지고 MCP 연결을 기본으로 공유해요.",
+  "version": "0.174.0",
+  "link": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+  "published": "2026-12-04T02:06:59+00:00",
+  "summary_ko": "codex --cloud 명령어로 클라우드 채팅을 시작하고 재개할 수 있게 되었어요. 터미널에서 /diff 화면을 나란히 띄우고 Markdown 이미지를 미리 볼 수 있어요.",
   "raw": false,
-  "found": "2026-12-02"
+  "found": "2026-12-04"
  }
 }
