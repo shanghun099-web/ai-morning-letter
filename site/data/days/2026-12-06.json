@@ -1,0 +1,202 @@
+{
+ "date": "2026-12-06",
+ "items": [
+  {
+   "id": "833d39a1ec",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38425&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "FreeHand - 셸과 메모리를 제공하고 작업 판단을 모델에 맡기는 에이전트 하네스",
+   "title_ko": "작업 판단을 모델에 맡기는 에이전트 하네스 FreeHand",
+   "summary_ko": "Freehand는 작업 절차와 도구를 모델이 직접 결정하도록 설계된 범용 에이전트 하네스예요. 기존 개발사 하네스보다 높은 점수를 기록하고 비용은 49% 낮췄어요.",
+   "why": "코딩 에이전트를 활용해 앱을 만드는 독자에게 성능과 비용 효율이 뛰어난 도구 정보를 제공해요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "coding",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-05T16:32:51+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "14c4b78391",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38417&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "허니토큰으로 AI 에이전트를 작업 범위 안에 가두기",
+   "title_ko": "허니토큰으로 AI 에이전트를 작업 범위 안에 가두기",
+   "summary_ko": "Anthropic Frontier Red Team이 에이전트가 범위를 벗어날 때 즉시 멈추는 방법으로 허니토큰을 제안했어요. 모델 컨텍스트에 거절 문자열이 들어오면 응답을 중단해요.",
+   "why": "코딩 에이전트를 안전하게 통제하고 실수를 방지하는 데 유용한 정보예요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "coding",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-05T13:00:20+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "819f28e69b",
+   "source": "openai",
+   "source_name": "OpenAI 뉴스",
+   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "title_ko": "OpenAI와 Anthropic의 암호화 관련 공동 성명",
+   "summary_ko": "OpenAI와 Anthropic이 온라인 암호화의 취약점을 보고하고, NIST의 양자 후 암호화 표준 도입을 빠르게 지지한다고 밝혔어요. 해당 표준은 기존 취약점의 영향을 받지 않아요.",
+   "why": "AI 업계 선두 기업들의 보안 및 표준화 동향을 파악할 수 있어요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-05T09:00:00+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "196ff71527",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38423&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Make Me a Million-Bench: AI가 현실에서 회사를 만드는 벤치마크",
+   "title_ko": "AI가 실제 회사를 운영하는 벤치마크 MMM-Bench",
+   "summary_ko": "Andon Labs가 AI 모델 3종에 사업체당 1,000달러를 주고 실제 고객에게 판매하도록 실험한 결과 15개 사업체 모두 적자를 기록했어요. Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon이 참여했어요.",
+   "why": "최신 모델들의 실제 비즈니스 수행 능력을 가늠할 수 있어요.",
+   "idea": "",
+   "kind": "연구",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-05T15:35:15+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "a8eeea7462",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38409&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show GN: awesome-pickle — 비서 AI(피클) 실전 레시피를 함께 모으는 오픈소스 저장소",
+   "title_ko": "비서 AI 실전 레시피를 모으는 awesome-pickle 오픈소스",
+   "summary_ko": "피클 자동화 노하우와 프롬프트를 모으는 오픈소스 저장소예요. 안전선 5줄 가드레일을 분리해 결제나 외부 연락 사고를 방지하도록 했어요.",
+   "why": "개인용 AI 비서를 안전하게 자동화하고 활용하는 팁을 얻을 수 있어요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-05T08:11:17+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "dadb198d74",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38419&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "AI 제품이 X에서 입소문을 타는 데 드는 비용, 10만 달러",
+   "title_ko": "AI 제품의 X 입소문 마케팅 비용 10만 달러",
+   "summary_ko": "X에서 입소문을 탄 AI 제품 출시 과정에 유료 마케팅 대행사 Doomers AI가 참여했어요. 출시 대행 시작가는 현재 20만 달러로 올랐어요.",
+   "why": "AI 제품들이 시장에 알려지는 마케팅 트렌드를 참고할 수 있어요.",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-05T13:32:01+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "b9b1ea4294",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38418&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Deno의 몰락",
+   "title_ko": "Deno의 독립 런타임 운영 어려움과 딜레마",
+   "summary_ko": "초기 기여자가 Deno가 독립 런타임으로 자리 잡기 어려웠던 이유를 돌아봤어요. Node.js 호환성 유지와 고유 기능 발전 사이의 딜레마가 있었어요.",
+   "why": "웹 표준과 개발 도구 생태계의 변화를 엿볼 수 있어요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-05T13:02:39+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "74427af163",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38416&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "OpenAI 행렬 곱셈 논문에 컴퓨터 과학의 또 다른 난제 해법이 숨어 있었다",
+   "title_ko": "OpenAI 행렬 곱셈 논문에서 찾은 회로 문제 해법",
+   "summary_ko": "OpenAI가 행렬 곱셈 지수를 증명한 논문에서 외부 연구자들이 회로 문제의 해법을 찾아냈어요. 입력 비트 수가 늘어날수록 필요한 최소 게이트 수가 빠르게 늘어나는 초선형 하한을 보였어요.",
+   "why": "최신 AI 연구가 인접 과학 분야에 미치는 영향을 보여줘요.",
+   "idea": "",
+   "kind": "연구",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-05T12:32:21+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "f84374f98c",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38414&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "OpenAI: 매끄러운 4차원 푸앵카레 추측의 반증 [pdf]",
+   "title_ko": "OpenAI 매끄러운 4차원 푸앵카레 추측의 반증",
+   "summary_ko": "OpenAI가 매끄러운 4차원 푸앵카레 추측의 반증에 관한 논문과 프리프린트를 공개했어요.",
+   "why": "수학 및 AI 모델의 고차원 추론 능력을 다룬 연구 소식이에요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 1,
+   "thin": true,
+   "raw": false,
+   "published": "2026-12-05T10:37:05+00:00",
+   "tools": false,
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+    }
+   ]
+  }
+ ],
+ "brief": [
+  {
+   "text": "작업 판단을 모델이 맡기는 에이전트 하네스 FreeHand가 나왔어요.",
+   "ids": [
+    "833d39a1ec"
+   ]
+  },
+  {
+   "text": "허니토큰을 이용해 AI 에이전트를 작업 범위 안에 가두는 방법이 제안됐어요.",
+   "ids": [
+    "14c4b78391"
+   ]
+  },
+  {
+   "text": "OpenAI와 Anthropic이 암호화 취약점 관련 공동 성명을 냈어요.",
+   "ids": [
+    "819f28e69b"
+   ]
+  }
+ ],
+ "updated_at": "2026-12-06T02:57+00:00"
+}
