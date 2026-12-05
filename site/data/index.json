@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T02:56+00:00",
+ "updated_at": "2026-12-05T11:55+00:00",
  "days": [
   "2026-12-05",
   "2026-12-04",
@@ -12,7 +12,7 @@
   "2026-11-27"
  ],
  "status": {
-  "run_at": "2026-12-05T02:56+00:00",
+  "run_at": "2026-12-05T11:55+00:00",
   "sources": [
    {
     "id": "geeknews",
@@ -25,7 +25,7 @@
     "id": "openai",
     "name": "OpenAI 뉴스",
     "ok": true,
-    "count": 1445,
+    "count": 1446,
     "new": 1
    },
    {
@@ -47,14 +47,14 @@
     "name": "Hugging Face 블로그",
     "ok": true,
     "count": 928,
-    "new": 1
+    "new": 0
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
     "ok": true,
     "count": 30,
-    "new": 0
+    "new": 1
    },
    {
     "id": "hn",
@@ -75,7 +75,7 @@
     "name": "HF 오늘의 논문",
     "ok": true,
     "count": 15,
-    "new": 5
+    "new": 0
    },
    {
     "id": "arxiv_qfin",
@@ -89,27 +89,27 @@
     "name": "Claude Code",
     "ok": true,
     "count": 10,
-    "new": 0
+    "new": 1
    },
    {
     "id": "codex",
     "name": "Codex CLI",
     "ok": true,
-    "count": 1,
+    "count": 0,
     "new": 0
    },
    {
     "id": "gemini_cli",
     "name": "Gemini CLI",
     "ok": true,
-    "count": 2,
+    "count": 1,
     "new": 0
    }
   ],
   "llm": {
    "summary": "gemini:gemini-3.5-flash-lite",
    "brief": "gemini:gemini-3.5-flash-lite",
-   "added": 15,
+   "added": 11,
    "raw": 0
   },
   "errors": []

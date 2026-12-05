@@ -1,12 +1,12 @@
 {
  "claude_code": {
   "name": "Claude Code",
-  "version": "v2.1.336",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-  "published": "2026-12-03T20:16:11+00:00",
-  "summary_ko": "기업 관리 조직을 위한 설정 훅과 상태 표시줄이 추가되었어요. Amazon Bedrock, Google Cloud 등 다양한 연결에 대한 기본 URL 지원이 늘어났어요.",
+  "version": "v2.1.337",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+  "published": "2026-12-04T19:25:32+00:00",
+  "summary_ko": "터미널에서 /plugin install 명령어로 깃 주소를 통해 플러그인을 바로 설치할 수 있어요. 모드 창에 스크롤바와 그림 카드 기능이 추가되고 백그라운드 실행 기능이 도입되었어요.",
   "raw": false,
-  "found": "2026-12-04"
+  "found": "2026-12-05"
  },
  "gemini_cli": {
   "name": "Gemini CLI",
