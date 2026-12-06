@@ -1,0 +1,202 @@
+{
+ "date": "2026-12-07",
+ "items": [
+  {
+   "id": "d0f1f569e1",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38471&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show GN: Claude Code·Cursor 토큰 소모를 줄이는 100% 로컬 MCP 서버 CDX Code Booster (MIT 오픈코어)",
+   "title_ko": "Claude Code 토큰 소모를 줄이는 로컬 MCP 서버",
+   "summary_ko": "Claude Code나 Cursor 등에서 대용량 파일을 통째로 읽지 않고 필요한 함수 심볼 구간만 잘라 반환하는 100% 로컬 MCP 서버 CDX Code Booster가 공개되었어요. 외부 전송 없이 토큰 소모를 크게 줄여줘요.",
+   "why": "독자가 쓰는 Claude Code와 Cursor의 토큰 쿼터를 아껴주는 필수 개발 도구예요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-06T15:39:13+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "376ce6431c",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38475&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Tencent, 오픈 웨이트 모델과 추론 기록으로 미해결 수학 문제 65개 해결",
+   "title_ko": "Tencent, AI로 미해결 수학 문제 65개 해결",
+   "summary_ko": "Tencent가 평가한 Hy4와 정리 증명 시스템 HyProver가 기하학 등 미해결 수학 문제 65개를 해결했어요. GPT-6.1 Sol이 단일 시도 성공률 59.3%로 가장 높았어요.",
+   "why": "AI 모델들의 고난도 추론 능력이 어디까지 왔는지 보여주는 대형 업계 소식이에요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-06T17:45:14+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "87d1cf356f",
+   "source": "hn",
+   "source_name": "Hacker News",
+   "link": "https://twitter.com/ns123abc/status/2128911006709457268",
+   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+   "title_ko": "OpenAI CFO, 30억 달러 광고 매출은 단 하루 실적 환산",
+   "summary_ko": "OpenAI의 CFO가 언급한 30억 달러 규모의 광고 런레이트는 단 하루 동안의 실적을 연간화한 것이라고 밝혔어요.",
+   "why": "주요 AI 기업의 비즈니스 현황을 파악하는 데 참고가 되는 소식이에요.",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-06T14:46:23+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "cf31ebc8b2",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38461&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "LLM이 제안한 노트 병합을 버그로 보고 프롬프트를 세 번 고쳤는데, 맞는 제안이었다",
+   "title_ko": "LLM의 노트 병합 제안을 버그로 오인했던 경험",
+   "summary_ko": "Obsidian 플러그인을 만들며 LLM의 노트 병합 제안을 버그로 보고 프롬프트를 세 번 고쳤으나, 결국 LLM의 제안이 맞았던 일화를 공유했어요. 프롬프트를 고칠수록 노트 크기가 너무 굵어지거나 쪼개지는 부작용이 있었어요.",
+   "why": "AI 코딩 에이전트와 함께 앱을 만들 때 겪을 수 있는 생생한 시행착오 사례예요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-06T12:51:21+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "ca87477f14",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38459&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show GN: HTML Review Bridge – AI 코딩 에이전트에게 브라우저 화면 피드백을 바로 넘기는 로컬 메뉴바 앱",
+   "title_ko": "AI 에이전트에 브라우저 화면을 바로 넘기는 HTML Review Bridge",
+   "summary_ko": "AI 코딩 에이전트로 프로토타입을 만들 때 브라우저 화면 피드백을 바로 넘길 수 있는 macOS 및 Windows용 로컬 메뉴바 유틸리티 HTML Review Bridge가 공개되었어요.",
+   "why": "코딩 에이전트로 웹 앱을 만들 때 화면 피드백 과정을 편하게 만들어 주는 도구예요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-06T10:44:17+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "d8ec84e44f",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38474&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "최첨단 AI 개발 속도를 조절하기 위한 모델 역량 측정",
+   "title_ko": "Anthropic, AI 개발 속도 조절을 위한 역량 측정 제안",
+   "summary_ko": "Anthropic이 사전학습 손실 곡선을 공개하며, AI 개발 속도를 조절하려면 손실뿐 아니라 학습 후 역량과 감시 회피 능력을 함께 측정해야 한다고 제안했어요. 사전학습만 제한하면 강화학습으로 자원이 이동할 수 있어요.",
+   "why": "",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-06T16:46:48+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "f96fcd9fa3",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38473&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "LLM UI의 문제 징후와 피하는 방법",
+   "title_ko": "LLM UI의 문제 징후와 피하는 방법",
+   "summary_ko": "LLM이 만든 UI는 통계적 평균 수렴과 RLHF 등으로 인해 화려하지만 불필요한 장식이 많아지는 징후가 있어요. 기능보다 장식을 앞세우는 고정폭 보조 라벨이나 과도한 이모지 등을 피해야 해요.",
+   "why": "",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-06T16:43:48+00:00",
+   "tools": false,
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+    }
+   ]
+  },
+  {
+   "id": "81513952b9",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38470&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "브라질, YouTube의 가짜 AI 의사에 Google 배상 책임 물어",
+   "title_ko": "브라질 법원, 가짜 AI 의사 방치한 Google에 배상 명령",
+   "summary_ko": "상파울루 법원이 가짜 의사로 당뇨병 치료법을 홍보한 YouTube 채널 14개를 폐쇄하고 Google에 배상금 200만 헤알을 지급하라고 명령했어요. Google은 남은 채널의 광고 수익을 차단했어요.",
+   "why": "",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-06T15:38:06+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "71e97b04d5",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38458&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Claude에게 100달러짜리 드론과 몇 가지 지시를 줘봤다",
+   "title_ko": "Claude에게 드론을 주고 지시를 내려본 실험",
+   "summary_ko": "Claude와 100달러짜리 드론을 연결해 참조 이미지의 그림을 찾아 카메라에 맞추는 실험을 진행했어요. Claude의 판단에 5.6초가 걸렸으며, 범용 로보틱스 모델 배포 시 제약이 있음을 보여주었어요.",
+   "why": "",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-06T10:33:06+00:00",
+   "tools": false,
+   "also": []
+  }
+ ],
+ "brief": [
+  {
+   "text": "대용량 파일 읽기 토큰을 줄여주는 로컬 MCP 서버가 나왔어요.",
+   "ids": [
+    "d0f1f569e1"
+   ]
+  },
+  {
+   "text": "Tencent의 시스템이 기하학 등 미해결 수학 문제 65개를 해결했어요.",
+   "ids": [
+    "376ce6431c"
+   ]
+  },
+  {
+   "text": "AI 에이전트에 브라우저 화면을 바로 넘기는 유틸리티가 공개되었어요.",
+   "ids": [
+    "ca87477f14"
+   ]
+  }
+ ],
+ "updated_at": "2026-12-07T02:52+00:00"
+}
