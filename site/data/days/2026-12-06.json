@@ -40,21 +40,96 @@
    "also": []
   },
   {
-   "id": "819f28e69b",
-   "source": "openai",
-   "source_name": "OpenAI 뉴스",
-   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "title_ko": "OpenAI와 Anthropic의 암호화 관련 공동 성명",
-   "summary_ko": "OpenAI와 Anthropic이 온라인 암호화의 취약점을 보고하고, NIST의 양자 후 암호화 표준 도입을 빠르게 지지한다고 밝혔어요. 해당 표준은 기존 취약점의 영향을 받지 않아요.",
-   "why": "AI 업계 선두 기업들의 보안 및 표준화 동향을 파악할 수 있어요.",
+   "id": "322350ab70",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38441&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "기업을 위한 코딩 에이전트 보안 가이드",
+   "title_ko": "기업을 위한 코딩 에이전트 보안 가이드",
+   "summary_ko": "코딩 에이전트는 모델 판단에만 맡기지 않고 실행 전 검사와 격리 환경을 겹쳐야 해요. 작업별 최소 권한과 Claude Code 같은 도구의 샌드박스 설정이 중요해요.",
+   "why": "코딩 에이전트를 안전하게 쓰기 위한 필수 지침이에요.",
+   "idea": "",
+   "kind": "기타",
+   "category": "coding",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-06T01:10:02+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "ec3a988cb7",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
+   "title_ko": "Mistral Vibe: 대규모 코드베이스 코딩 에이전트",
+   "summary_ko": "Mistral이 대화와 코딩 에이전트를 통합한 Mistral Vibe를 공개했어요. 여러 파일에 걸친 기능 구현과 비동기 PR 생성을 지원해요.",
+   "why": "새로운 코딩 에이전트 도구의 등장이에요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-05T20:32:55+00:00",
+   "tools": false,
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://mistral.ai/products/vibe/"
+    }
+   ]
+  },
+  {
+   "id": "c74c6d20f2",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38430&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
+   "title_ko": "Anthropic과 OpenAI의 암호학 취약점 공동 성명",
+   "summary_ko": "두 회사가 미공개 모델을 시험하던 중 인터넷 보호 암호 기술의 기초 수학 취약점을 발견했어요. 양자내성암호 표준에는 영향이 없으며 정부에 신속히 보고되었어요.",
+   "why": "AI 업계 최고 기업들의 중요한 공동 발표예요.",
    "idea": "",
    "kind": "발표",
    "category": "industry",
-   "importance": 2,
+   "importance": 3,
    "thin": false,
    "raw": false,
-   "published": "2026-12-05T09:00:00+00:00",
+   "published": "2026-12-05T19:37:10+00:00",
+   "tools": false,
+   "also": [
+    {
+     "source_name": "OpenAI 뉴스",
+     "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+     "source_name": "Simon Willison",
+     "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+    },
+    {
+     "source_name": "Hacker News",
+     "link": "https://www.anthropic.com/news/joint-statement-cryptography"
+    }
+   ]
+  },
+  {
+   "id": "ad385f86b1",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38428&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show GN: thrift-mode – Claude Code 서브에이전트 잔일을 Haiku·Sonnet에 자동으로 넘기는 플러그인",
+   "title_ko": "Claude Code 서브에이전트 최적화 플러그인 thrift-mode",
+   "summary_ko": "잔일을 비싼 모델 대신 Haiku나 Sonnet에 자동으로 넘겨주는 Claude Code 플러그인이에요. API 사용량을 아끼면서 효율적으로 작업할 수 있어요.",
+   "why": "실제 개발에서 API 비용을 아끼는 유용한 팁이에요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-05T17:41:20+00:00",
    "tools": false,
    "also": []
   },
@@ -93,6 +168,63 @@
    "thin": false,
    "raw": false,
    "published": "2026-12-05T08:11:17+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "3c6c15d869",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38442&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "P-256은 아마도 안전하지 않을 것이다",
+   "title_ko": "P-256 암호화 안전성 우려 제기",
+   "summary_ko": "P-256의 보안 강도가 기대치인 128비트보다 낮을 가능성이 제기됐어요. AI를 활용한 고전적 공격에 대한 우려가 커지고 있어요.",
+   "why": "AI와 보안 분야의 중요한 동향이에요.",
+   "idea": "",
+   "kind": "연구",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-06T01:33:31+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "34ef841fbb",
+   "source": "simonw",
+   "source_name": "Simon Willison",
+   "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "title_ko": "SQLite 데이터 분석을 돕는 Datasette Agent",
+   "summary_ko": "SQLite 데이터베이스 분석과 탐색을 돕는 AI 어시스턴트인 Datasette Agent가 소개되었어요. 차트 시각화와 주석 추가 기능도 시연되었어요.",
+   "why": "데이터 분석 도구 활용법을 참고할 수 있어요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-05T23:57:34+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "a388511cbc",
+   "source": "simonw",
+   "source_name": "Simon Willison",
+   "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "title": "datasette-llm 0.2a0",
+   "title_ko": "datasette-llm 0.2a0 출시",
+   "summary_ko": "datasette-llm 0.2a0이 출시되며 datasette llm 서브 명령어가 추가되었어요. 이를 통해 표준 LLM 명령을 바로 사용할 수 있어요.",
+   "why": "개발 도구 업데이트 소식이에요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-05T23:12:52+00:00",
    "tools": false,
    "also": []
   },
@@ -176,27 +308,125 @@
      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
     }
    ]
+  },
+  {
+   "id": "25ccf90f4c",
+   "source": "hn",
+   "source_name": "Hacker News",
+   "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "title": "The bitter lesson for agent memory",
+   "title_ko": "에이전트 메모리에 대한 쓴 교훈",
+   "summary_ko": "에이전트 메모리 설계에 관한 블로그 글이에요. 관련 내용을 다루고 있어요.",
+   "why": "에이전트 개발 트렌드를 참고하기 좋아요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 1,
+   "thin": true,
+   "raw": false,
+   "published": "2026-12-06T00:06:28+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "52138c0cd5",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38436&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Anthropic은 자신의 이상에 부응하지 못하고 있다",
+   "title_ko": "Anthropic의 이상과 현실에 대한 비판",
+   "summary_ko": "Anthropic이 초지능 위험을 인정하면서도 대중에게 알리고 개발 경쟁을 멈추려는 노력이 부족하다는 비판이 제기되었어요. 개발을 계속하는 도덕적 책임에 대한 글이에요.",
+   "why": "업계 주요 기업의 윤리적 논점을 보여줘요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-05T23:33:45+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "94cee7c058",
+   "source": "hn",
+   "source_name": "Hacker News",
+   "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "title_ko": "브라질, 유튜브의 가짜 AI 의사에 구상권 청구",
+   "summary_ko": "브라질이 유튜브에 올라온 가짜 AI 의사 콘텐츠와 관련해 책임을 묻는 조치를 보냈어요. 관련 외신 보도예요.",
+   "why": "",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 1,
+   "thin": true,
+   "raw": false,
+   "published": "2026-12-05T21:20:56+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "3cf354dfaa",
+   "source": "hn",
+   "source_name": "Hacker News",
+   "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "title": "Anthropic is not living up to its ideals",
+   "title_ko": "Anthropic의 이상 불이행 비판 글",
+   "summary_ko": "LessWrong에 게시된 Anthropic의 행보에 대한 비판 글이에요. 기업의 책임과 이상에 대한 논론을 담고 있어요.",
+   "why": "",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 1,
+   "thin": true,
+   "raw": false,
+   "published": "2026-12-05T20:43:01+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "efc461748e",
+   "source": "hn",
+   "source_name": "Hacker News",
+   "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "title_ko": "AI 기반 사기 경제 논문",
+   "summary_ko": "AI 시대의 사기 경제와 설득 지식에 관한 학술 저널 논문이에요.",
+   "why": "",
+   "idea": "",
+   "kind": "연구",
+   "category": "industry",
+   "importance": 1,
+   "thin": true,
+   "raw": false,
+   "published": "2026-12-05T14:23:49+00:00",
+   "tools": false,
+   "also": []
   }
  ],
  "brief": [
   {
-   "text": "작업 판단을 모델이 맡기는 에이전트 하네스 FreeHand가 나왔어요.",
+   "text": "작업 절차를 모델이 스스로 결정하는 범용 에이전트 하네스 FreeHand가 나왔어요.",
    "ids": [
     "833d39a1ec"
    ]
   },
   {
-   "text": "허니토큰을 이용해 AI 에이전트를 작업 범위 안에 가두는 방법이 제안됐어요.",
+   "text": "Mistral이 대규모 코드베이스 작업을 지원하는 코딩 에이전트 Vibe를 공개했어요.",
    "ids": [
-    "14c4b78391"
+    "ec3a988cb7",
+    "ec3a988cb7"
    ]
   },
   {
-   "text": "OpenAI와 Anthropic이 암호화 취약점 관련 공동 성명을 냈어요.",
+   "text": "OpenAI와 Anthropic이 모델 테스트 중 발견한 암호학 취약점에 대해 공동 성명을 냈어요.",
    "ids": [
-    "819f28e69b"
+    "c74c6d20f2",
+    "c74c6d20f2",
+    "c74c6d20f2"
    ]
   }
  ],
- "updated_at": "2026-12-06T02:57+00:00"
+ "updated_at": "2026-12-06T11:21+00:00"
 }
