@@ -1,21 +1,21 @@
 {
  "claude_code": {
   "name": "Claude Code",
-  "version": "v2.1.337",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-  "published": "2026-12-04T19:25:32+00:00",
-  "summary_ko": "터미널에서 /plugin install 명령어로 깃 주소를 통해 플러그인을 바로 설치할 수 있어요. 모드 창에 스크롤바와 그림 카드 기능이 추가되고 백그라운드 실행 기능이 도입되었어요.",
-  "raw": false,
-  "found": "2026-12-05"
+  "version": "v2.1.339",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+  "published": "2026-12-07T21:23:46+00:00",
+  "summary_ko": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or",
+  "raw": true,
+  "found": "2026-12-08"
  },
  "gemini_cli": {
   "name": "Gemini CLI",
-  "version": "Release v0.72.0",
-  "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
-  "published": "2026-12-02T05:40:47+00:00",
-  "summary_ko": "Gemini CLI v0.72.0 버전이 나왔어요. 윈도우 경로 및 깃ignore 관련 버그가 고쳐졌고 세션 유지 기능이 좋아졌어요.",
-  "raw": false,
-  "found": "2026-12-02"
+  "version": "Release v0.72.1",
+  "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+  "published": "2026-12-07T09:17:40+00:00",
+  "summary_ko": "What's Changed fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in #30593 Ful",
+  "raw": true,
+  "found": "2026-12-08"
  },
  "codex": {
   "name": "Codex CLI",
