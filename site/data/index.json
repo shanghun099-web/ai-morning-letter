@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T07:50+00:00",
+ "updated_at": "2026-12-08T16:07+00:00",
  "days": [
   "2026-12-08",
   "2026-12-07",
@@ -15,14 +15,14 @@
   "2026-11-27"
  ],
  "status": {
-  "run_at": "2026-12-08T07:50+00:00",
+  "run_at": "2026-12-08T16:07+00:00",
   "sources": [
    {
     "id": "geeknews",
     "name": "긱뉴스",
     "ok": true,
     "count": 20,
-    "new": 4
+    "new": 6
    },
    {
     "id": "openai",
@@ -36,7 +36,7 @@
     "name": "Google AI 블로그",
     "ok": true,
     "count": 20,
-    "new": 1
+    "new": 0
    },
    {
     "id": "deepmind",
@@ -50,50 +50,49 @@
     "name": "Hugging Face 블로그",
     "ok": true,
     "count": 929,
-    "new": 1
+    "new": 0
    },
    {
     "id": "simonw",
     "name": "Simon Willison",
     "ok": true,
     "count": 30,
-    "new": 1
+    "new": 2
    },
    {
     "id": "hn",
     "name": "Hacker News",
-    "ok": false,
-    "count": 0,
-    "new": 0,
-    "error": "URLError: <urlopen error timed out>"
+    "ok": true,
+    "count": 17,
+    "new": 1
    },
    {
     "id": "producthunt",
     "name": "Product Hunt",
     "ok": true,
     "count": 50,
-    "new": 6
+    "new": 0
    },
    {
     "id": "hf_papers",
     "name": "HF 오늘의 논문",
     "ok": true,
     "count": 15,
-    "new": 0
+    "new": 7
    },
    {
     "id": "arxiv_qfin",
     "name": "arXiv 금융",
     "ok": true,
-    "count": 15,
-    "new": 1
+    "count": 0,
+    "new": 0
    },
    {
     "id": "claude_code",
     "name": "Claude Code",
     "ok": true,
     "count": 10,
-    "new": 1
+    "new": 0
    },
    {
     "id": "codex",
@@ -107,16 +106,20 @@
     "name": "Gemini CLI",
     "ok": true,
     "count": 2,
-    "new": 1
+    "new": 0
    }
   ],
   "llm": {
    "summary": null,
    "brief": null,
-   "added": 16,
-   "raw": 16
+   "added": 26,
+   "raw": 26
   },
   "errors": [
+   "gemini:gemini-3.5-flash-lite 실패 — HTTP 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage y",
+   "gemini:gemini-flash-lite-latest 실패 — HTTP 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage y",
+   "gemini:gemini-3.1-flash-lite 실패 — HTTP 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage y",
+   "openai:gpt-5-mini 실패 — OPENAI_API_KEY 없음",
    "gemini:gemini-3.5-flash-lite 실패 — HTTP 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage y",
    "gemini:gemini-flash-lite-latest 실패 — HTTP 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage y",
    "gemini:gemini-3.1-flash-lite 실패 — HTTP 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage y",
