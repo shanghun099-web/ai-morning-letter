@@ -1,29 +1,29 @@
 {
  "claude_code": {
   "name": "Claude Code",
-  "version": "v2.1.339",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-  "published": "2026-12-07T21:23:46+00:00",
-  "summary_ko": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or",
+  "version": "v2.1.340",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+  "published": "2026-12-08T22:05:51+00:00",
+  "summary_ko": "What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organi",
   "raw": true,
-  "found": "2026-12-08"
+  "found": "2026-12-09"
  },
  "gemini_cli": {
   "name": "Gemini CLI",
-  "version": "Release v0.72.1",
-  "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
-  "published": "2026-12-07T09:17:40+00:00",
-  "summary_ko": "What's Changed fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in #30593 Ful",
+  "version": "Release v0.73.0",
+  "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+  "published": "2026-12-08T22:45:44+00:00",
+  "summary_ko": "What's Changed Changelog for v0.71.0 by @gemini-cli-robot in #30426 chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in #",
   "raw": true,
-  "found": "2026-12-08"
+  "found": "2026-12-09"
  },
  "codex": {
   "name": "Codex CLI",
-  "version": "0.174.0",
-  "link": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
-  "published": "2026-12-04T02:06:59+00:00",
-  "summary_ko": "codex --cloud 명령어로 클라우드 채팅을 시작하고 재개할 수 있게 되었어요. 터미널에서 /diff 화면을 나란히 띄우고 Markdown 이미지를 미리 볼 수 있어요.",
-  "raw": false,
-  "found": "2026-12-04"
+  "version": "0.175.0",
+  "link": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+  "published": "2026-12-09T01:56:07+00:00",
+  "summary_ko": "New Features Run Cloud tasks from scripts with codex exec --cloud , resume existing Cloud threads, and stream results as JSON. ( #65586 ) /diff now shows staged",
+  "raw": true,
+  "found": "2026-12-09"
  }
 }
