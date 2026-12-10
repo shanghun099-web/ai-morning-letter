@@ -1,12 +1,12 @@
 {
  "claude_code": {
   "name": "Claude Code",
-  "version": "v2.1.340",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
-  "published": "2026-12-08T22:05:51+00:00",
-  "summary_ko": "What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organi",
+  "version": "v2.1.341",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+  "published": "2026-12-09T20:25:55+00:00",
+  "summary_ko": "What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed se",
   "raw": true,
-  "found": "2026-12-09"
+  "found": "2026-12-10"
  },
  "gemini_cli": {
   "name": "Gemini CLI",
