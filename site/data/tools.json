@@ -1,12 +1,12 @@
 {
  "claude_code": {
   "name": "Claude Code",
-  "version": "v2.1.341",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
-  "published": "2026-12-09T20:25:55+00:00",
-  "summary_ko": "What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed se",
+  "version": "v2.1.345",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+  "published": "2026-12-10T22:04:55+00:00",
+  "summary_ko": "What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again Added Shift-cli",
   "raw": true,
-  "found": "2026-12-10"
+  "found": "2026-12-11"
  },
  "gemini_cli": {
   "name": "Gemini CLI",
@@ -19,11 +19,11 @@
  },
  "codex": {
   "name": "Codex CLI",
-  "version": "0.175.0",
-  "link": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
-  "published": "2026-12-09T01:56:07+00:00",
-  "summary_ko": "New Features Run Cloud tasks from scripts with codex exec --cloud , resume existing Cloud threads, and stream results as JSON. ( #65586 ) /diff now shows staged",
+  "version": "0.177.0",
+  "link": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+  "published": "2026-12-11T00:33:58+00:00",
+  "summary_ko": "New Features Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. ( #66558 , #66567 , #66589 ) Switch between conversati",
   "raw": true,
-  "found": "2026-12-09"
+  "found": "2026-12-11"
  }
 }
