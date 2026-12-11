@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T11:36+00:00",
+ "updated_at": "2026-12-11T19:55+00:00",
  "days": [
   "2026-12-11",
   "2026-12-10",
@@ -18,42 +18,42 @@
   "2026-11-27"
  ],
  "status": {
-  "run_at": "2026-12-11T11:36+00:00",
+  "run_at": "2026-12-11T19:55+00:00",
   "sources": [
    {
     "id": "geeknews",
     "name": "긱뉴스",
     "ok": true,
     "count": 20,
-    "new": 8
+    "new": 9
    },
    {
     "id": "openai",
     "name": "OpenAI 뉴스",
     "ok": true,
     "count": 1457,
-    "new": 4
+    "new": 0
    },
    {
     "id": "google_ai",
     "name": "Google AI 블로그",
     "ok": true,
     "count": 20,
-    "new": 4
+    "new": 0
    },
    {
     "id": "deepmind",
     "name": "Google DeepMind",
     "ok": true,
     "count": 100,
-    "new": 2
+    "new": 0
    },
    {
     "id": "hf_blog",
     "name": "Hugging Face 블로그",
     "ok": true,
     "count": 935,
-    "new": 5
+    "new": 0
    },
    {
     "id": "simonw",
@@ -66,43 +66,43 @@
     "id": "hn",
     "name": "Hacker News",
     "ok": true,
-    "count": 17,
-    "new": 3
+    "count": 20,
+    "new": 5
    },
    {
     "id": "producthunt",
     "name": "Product Hunt",
     "ok": true,
     "count": 50,
-    "new": 0
+    "new": 6
    },
    {
     "id": "hf_papers",
     "name": "HF 오늘의 논문",
     "ok": true,
     "count": 15,
-    "new": 0
+    "new": 8
    },
    {
     "id": "arxiv_qfin",
     "name": "arXiv 금융",
     "ok": true,
-    "count": 28,
-    "new": 0
+    "count": 35,
+    "new": 7
    },
    {
     "id": "claude_code",
     "name": "Claude Code",
     "ok": true,
     "count": 10,
-    "new": 1
+    "new": 0
    },
    {
     "id": "codex",
     "name": "Codex CLI",
     "ok": true,
-    "count": 2,
-    "new": 2
+    "count": 3,
+    "new": 1
    },
    {
     "id": "gemini_cli",
@@ -115,8 +115,8 @@
   "llm": {
    "summary": null,
    "brief": null,
-   "added": 29,
-   "raw": 29
+   "added": 46,
+   "raw": 46
   },
   "errors": [
    "gemini:gemini-3.5-flash-lite 실패 — HTTP 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage y",

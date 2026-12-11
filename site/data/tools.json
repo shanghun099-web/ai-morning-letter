@@ -19,10 +19,10 @@
  },
  "codex": {
   "name": "Codex CLI",
-  "version": "0.177.0",
-  "link": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
-  "published": "2026-12-11T00:33:58+00:00",
-  "summary_ko": "New Features Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. ( #66558 , #66567 , #66589 ) Switch between conversati",
+  "version": "0.176.1",
+  "link": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
+  "published": "2026-12-11T04:48:01+00:00",
+  "summary_ko": "Changelog Full Changelog: rust-v0.176.0...rust-v0.176.1",
   "raw": true,
   "found": "2026-12-11"
  }
