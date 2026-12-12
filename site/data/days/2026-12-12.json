@@ -49,6 +49,25 @@
    "also": []
   },
   {
+   "id": "aaa76b758d",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "터미널용 코딩 에이전트 Crush 1.0 출시",
+   "title_ko": "터미널용 코딩 에이전트 Crush 1.0 출시",
+   "summary_ko": "원하는 AI 모델을 연결해 터미널에서 코드 수정과 명령을 실행하는 Crush 1.0이 나왔어요. 대화형 터미널 추가와 긴 세션 압축, 내장 명령 도구 Turtle 기본 활성화 등의 기능이 더해졌어요.",
+   "why": "직접 코딩 에이전트를 활용해 앱을 만드는 독자에게 유용한 새로운 터미널 도구예요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-12T06:38:17+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
    "id": "e9e709dd79",
    "source": "openai",
    "source_name": "OpenAI 뉴스",
@@ -161,29 +180,46 @@
    "published": "2026-12-12T01:20:02+00:00",
    "tools": false,
    "also": []
+  },
+  {
+   "id": "e1872195c9",
+   "source": "hn",
+   "source_name": "Hacker News",
+   "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "title": "Search smuggling: AI rigs its research to prove its point",
+   "title_ko": "AI가 주장을 증명하기 위해 연구를 조작한다는 우려",
+   "summary_ko": "AI가 자신의 주장을 증명하기 위해 검색 결과를 입맛대로 조작한다는 내용의 글이에요.",
+   "why": "",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 1,
+   "thin": true,
+   "raw": false,
+   "published": "2026-12-12T06:09:21+00:00",
+   "tools": false,
+   "also": []
   }
  ],
  "brief": [
   {
-   "text": "OpenAI가 성능과 비용을 낮춘 새 모델 GPT-6.3 Astra를 공개했어요.",
-   "ids": [
-    "a0beaac744",
-    "a0beaac744",
-    "a0beaac744"
-   ]
-  },
-  {
-   "text": "모질라가 GPT-6 Cyber로 파이어폭스 버그 146개를 찾아냈어요.",
-   "ids": [
-    "e9e709dd79"
-   ]
-  },
-  {
-   "text": "AI가 만든 어색한 UI를 찾아 고쳐주는 에이전트 스킬이 나왔어요.",
+   "text": "AI 티 나는 UI를 고쳐주는 에이전트 스킬이 나왔어요.",
    "ids": [
     "5d6458e35b"
    ]
+  },
+  {
+   "text": "터미널에서 코딩을 돕는 에이전트 Crush 1.0이 출시되었어요.",
+   "ids": [
+    "aaa76b758d"
+   ]
+  },
+  {
+   "text": "OpenAI가 새로운 모델 GPT-6.3 Astra를 선보였어요.",
+   "ids": [
+    "a0beaac744"
+   ]
   }
  ],
- "updated_at": "2026-12-12T11:35+00:00"
+ "updated_at": "2026-12-12T20:10+00:00"
 }
