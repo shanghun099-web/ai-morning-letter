@@ -127,7 +127,8 @@ def summarize(items: list[dict], st: dict, log: list[str]) -> tuple[list[dict], 
     for i in range(0, len(items), st["batch_size"]):
         chunk = items[i:i + st["batch_size"]]
         payload = [{"id": it["id"], "source": it["source_name"], "title": it["title"],
-                    "content": it.get("snippet", "")[:900], "tools": it.get("tools", False)} for it in chunk]
+                    # 저장된 raw 글은 snippet 이 빠지고 summary_ko 에 원문 앞부분만 남아 있다
+                    "content": (it.get("snippet") or it.get("summary_ko") or "")[:900], "tools": it.get("tools", False)} for it in chunk]
         try:
             ans, used = ask_json(st["summary_order"], models, SUM_SYSTEM,
                                  json.dumps({"items": payload}, ensure_ascii=False), log)

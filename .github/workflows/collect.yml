@@ -4,7 +4,13 @@ on:
   schedule:
     - cron: "17 21 * * *"   # 매일 오전 6:17 (한국 시간)
     - cron: "17 9 * * *"    # 매일 오후 6:17 (한국 시간)
-  workflow_dispatch: {}     # Actions 화면의 'Run workflow' 단추로 직접 실행
+  workflow_dispatch:        # Actions 화면의 'Run workflow' 단추로 직접 실행
+    inputs:
+      redo_days:
+        description: "다시 요약할 날 (영어로 남은 글). all 또는 2026-12-09,2026-12-10 — 비우면 안 함"
+        required: false
+        default: ""
+
   push:                     # 화면·설정을 고쳐 올리면 다시 배포만
     branches: [main]
     paths: ["site/**", ".github/workflows/**"]
@@ -39,6 +45,15 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           PYTHONIOENCODING: utf-8
         run: python collector/collect.py
+
+      - name: 지난 날 다시 요약하기 (적었을 때만)
+        if: github.event_name == 'workflow_dispatch' && inputs.redo_days != ''
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          PYTHONIOENCODING: utf-8
+          REDO_DAYS: ${{ inputs.redo_days }}
+        run: python collector/redo.py "$REDO_DAYS"
 
       - name: 결과 저장(커밋)
         run: |
