@@ -1,12 +1,12 @@
 {
  "claude_code": {
   "name": "Claude Code",
-  "version": "v2.1.345",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-  "published": "2026-12-10T22:04:55+00:00",
-  "summary_ko": "What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again Added Shift-cli",
+  "version": "v2.1.346",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+  "published": "2026-12-11T19:54:56+00:00",
+  "summary_ko": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a war",
   "raw": true,
-  "found": "2026-12-11"
+  "found": "2026-12-12"
  },
  "gemini_cli": {
   "name": "Gemini CLI",
@@ -19,11 +19,11 @@
  },
  "codex": {
   "name": "Codex CLI",
-  "version": "0.176.1",
-  "link": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
-  "published": "2026-12-11T04:48:01+00:00",
-  "summary_ko": "Changelog Full Changelog: rust-v0.176.0...rust-v0.176.1",
+  "version": "rust-v0.177.2",
+  "link": "https://github.com/openai/codex/releases/tag/rust-v0.177.2",
+  "published": "2026-12-11T19:32:44+00:00",
+  "summary_ko": "Release 0.177.2",
   "raw": true,
-  "found": "2026-12-11"
+  "found": "2026-12-12"
  }
 }
