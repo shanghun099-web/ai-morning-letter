@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T11:32+00:00",
+ "updated_at": "2026-12-12T11:35+00:00",
  "days": [
   "2026-12-12",
   "2026-12-11",
@@ -19,7 +19,7 @@
   "2026-11-27"
  ],
  "status": {
-  "run_at": "2026-12-12T11:32+00:00",
+  "run_at": "2026-12-12T11:35+00:00",
   "sources": [
    {
     "id": "geeknews",
@@ -114,9 +114,9 @@
    }
   ],
   "llm": {
-   "summary": "gemini:gemini-3.5-flash-lite",
-   "brief": "gemini:gemini-3.5-flash-lite",
-   "added": 10,
+   "summary": null,
+   "brief": "그대로",
+   "added": 0,
    "raw": 0
   },
   "errors": []
