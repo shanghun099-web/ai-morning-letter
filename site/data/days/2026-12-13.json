@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-13",
+ "items": [
+  {
+   "id": "1195a2b09f",
+   "source": "hn",
+   "source_name": "Hacker News",
+   "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "title_ko": "OpenAI, 주요 매출 증가세 둔화 겪는 중",
+   "summary_ko": "OpenAI가 주요 매출 증가세 둔화를 겪고 있다는 보도가 나왔어요. 새로운 모델 표출과 실적의 연관성에 관심이 쏠려요.",
+   "why": "AI 업계 리딩 기업의 재정 및 사업 상황을 파악하는 데 중요해요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-12T21:00:02+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "0585feeb1a",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38880&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "하드웨어 비용 급등이 2027년 이후 Wikimedia 커뮤니티에 미칠 영향",
+   "title_ko": "AI 데이터센터 확산으로 Wikimedia 하드웨어 비용 3배 증가",
+   "summary_ko": "AI 데이터센터 확산으로 부품 부족이 이어지면서 Wikimedia 재단의 하드웨어 비용이 3배로 늘었어요. AI 봇과 스크래퍼 트래픽 급증도 비용 상승의 원인이에요.",
+   "why": "AI 인프라 확장으로 인한 업계 전반의 비용 변화를 보여줘요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-13T00:09:06+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "fa18444d47",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38874&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "TensorFlow 2.22 출시 - 향후 개발은 버그 수정과 의존성 업데이트에만 집중",
+   "title_ko": "TensorFlow 2.22 출시, 향후 버그 수정 중심 운영",
+   "summary_ko": "Google이 TensorFlow 2.22를 출시했어요. 앞으로는 치명적인 버그 수정과 의존성 업데이트에만 집중할 예정이에요.",
+   "why": "개발 도구 생태계의 변화와 신규 생성형 AI 프로젝트를 위한 대안을 파악할 수 있어요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-12T21:50:11+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "2563f89bd0",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38865&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "OpenAI, abc 추측 증명 논문과 Lean 형식 증명 공개 [pdf]",
+   "title_ko": "OpenAI, abc 추측 증명 논문과 Lean 형식 증명 공개",
+   "summary_ko": "OpenAI가 내부 AI 모델로 정수론 난제인 abc 추측의 증명을 도출하고 논문과 Lean 코드를 공개했어요. 최적 상한을 계산하는 알고리즘도 함께 제시했어요.",
+   "why": "최신 AI 모델의 고도화 수준을 보여주는 중요한 연구예요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-12T19:34:37+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "21cc8ca3bc",
+   "source": "hn",
+   "source_name": "Hacker News",
+   "link": "https://no-slop-ui.dev/",
+   "title": "Show HN: No Slop UI",
+   "title_ko": "AI가 만든 엉성한 UI에 대응하는 No Slop UI",
+   "summary_ko": "AI 에이전트나 개발자가 대충 만든 엉성한 UI에 좌절해 직접 제작한 유저 인터페이스 기술이에요. 전후 비교 슬라이더 예시를 통해 기능을 소개했어요.",
+   "why": "코딩 에이전트로 앱을 만들 때 UI 품질을 높이는 참고 자료가 돼요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-12T12:34:40+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "c0ce63c7f8",
+   "source": "codex",
+   "source_name": "Codex CLI",
+   "link": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+   "title": "0.177.4",
+   "title_ko": "Codex CLI 0.177.4 버전 출시",
+   "summary_ko": "Codex CLI의 새로운 버전 0.177.4가 출시되었어요. 러스트 관련 변경 사항이 적용되었어요.",
+   "why": "코딩 에이전트 도구의 최신 업데이트를 확인하는 데 도움이 돼요.",
+   "idea": "",
+   "kind": "업데이트",
+   "category": "tools",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-12T22:01:05+00:00",
+   "tools": true,
+   "also": []
+  },
+  {
+   "id": "9bb58167b7",
+   "source": "hn",
+   "source_name": "Hacker News",
+   "link": "https://math.mit.edu/~drew/erh/",
+   "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+   "title_ko": "OpenAI의 확장 리만 가설 증명, Lean 검증 통과",
+   "summary_ko": "OpenAI가 진행한 확장 리만 가설 관련 증명이 Lean 형식 검증을 통과했어요. 수학적 난제 해결에 AI가 활용된 사례예요.",
+   "why": "AI 모델의 고도화와 학술적 응용을 보여주는 소식이에요.",
+   "idea": "",
+   "kind": "연구",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-12T22:48:46+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "e7710ad267",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=38867&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "인간에게는 권리가 있다. 기계에는 없다",
+   "title_ko": "인간과 기계의 권리 및 책임에 대한 논단",
+   "summary_ko": "AI 기업들이 규제를 받을 때는 표현의 자유를 주장하면서 피해에는 책임을 회피한다는 지적이 나왔어요. AI 에이전트의 행동 반경이 넓어지며 책임 소재가 화두예요.",
+   "why": "AI 기술 확산에 따른 사회적·윤리적 논점을 짚어볼 수 있어요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-12T20:39:34+00:00",
+   "tools": false,
+   "also": []
+  }
+ ],
+ "brief": [
+  {
+   "text": "OpenAI가 수학 난제인 abc 추측의 증명을 도출하고 관련 논문과 코드를 공개했어요.",
+   "ids": [
+    "2563f89bd0"
+   ]
+  },
+  {
+   "text": "AI 데이터센터 확산과 봇 트래픽 급증으로 위키미디어의 하드웨어 비용이 3배 늘었어요.",
+   "ids": [
+    "0585feeb1a"
+   ]
+  },
+  {
+   "text": "구글이 텐서플로우 2.22를 출시했으며, 향후 버그 수정 중심으로 운영할 계획이에요.",
+   "ids": [
+    "fa18444d47"
+   ]
+  }
+ ],
+ "updated_at": "2026-12-13T10:09+00:00"
+}

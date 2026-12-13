@@ -19,11 +19,11 @@
  },
  "codex": {
   "name": "Codex CLI",
-  "version": "rust-v0.177.2",
-  "link": "https://github.com/openai/codex/releases/tag/rust-v0.177.2",
-  "published": "2026-12-11T19:32:44+00:00",
-  "summary_ko": "Release 0.177.2",
-  "raw": true,
-  "found": "2026-12-12"
+  "version": "0.177.4",
+  "link": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+  "published": "2026-12-12T22:01:05+00:00",
+  "summary_ko": "Codex CLI의 새로운 버전 0.177.4가 출시되었어요. 러스트 관련 변경 사항이 적용되었어요.",
+  "raw": false,
+  "found": "2026-12-13"
  }
 }
