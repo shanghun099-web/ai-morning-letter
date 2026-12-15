@@ -1,12 +1,12 @@
 {
  "claude_code": {
   "name": "Claude Code",
-  "version": "v2.1.346",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-  "published": "2026-12-11T19:54:56+00:00",
-  "summary_ko": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a war",
-  "raw": true,
-  "found": "2026-12-12"
+  "version": "v2.1.347",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+  "published": "2026-12-14T19:55:28+00:00",
+  "summary_ko": "과거 풀 리퀘스트로 코드 리뷰를 테스트하는 /eval-builder 기능이 추가되었어요. 홈 폴더나 시스템 폴더를 삭제하는 명령어 실행을 막는 안전장치도 생겼어요.",
+  "raw": false,
+  "found": "2026-12-15"
  },
  "gemini_cli": {
   "name": "Gemini CLI",
