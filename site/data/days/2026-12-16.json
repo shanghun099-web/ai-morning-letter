@@ -132,7 +132,16 @@
    "raw": false,
    "published": "2026-12-16T01:38:18+00:00",
    "tools": false,
-   "also": []
+   "also": [
+    {
+     "source_name": "Google DeepMind",
+     "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+    },
+    {
+     "source_name": "Hacker News",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    }
+   ]
   },
   {
    "id": "ab3c5440cb",
@@ -188,6 +197,25 @@
    "thin": false,
    "raw": false,
    "published": "2026-12-15T23:20:34+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "14df2101b2",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39096&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "AI 없이는 일할 수 없게 되기 전까지 AI는 저렴했다",
+   "title_ko": "AI 서비스 사용 한도 통합과 실제 이용 비용 변화",
+   "summary_ko": "AI 서비스들이 기능 사용 한도를 통합하고 연산량에 따라 차감하면서 월 구독료가 같아도 실제 처리 비용이 달라지고 있어요. OpenAI의 Skydive 에이전트는 기본 제공량을 소진하면 분당 18~20달러가 들 수 있어요.",
+   "why": "코딩 에이전트와 다양한 AI 도구를 적극적으로 쓰는 독자에게 비용 정책 변화는 매우 중요해요.",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-16T04:36:16+00:00",
    "tools": false,
    "also": []
   },
@@ -408,7 +436,12 @@
    "raw": false,
    "published": "2026-12-15T18:01:30+00:00",
    "tools": false,
-   "also": []
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    }
+   ]
   },
   {
    "id": "4474ad40f1",
@@ -445,25 +478,6 @@
    "thin": false,
    "raw": false,
    "published": "2026-12-15T17:30:00+00:00",
-   "tools": false,
-   "also": []
-  },
-  {
-   "id": "547eb3e54a",
-   "source": "deepmind",
-   "source_name": "Google DeepMind",
-   "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "title": "Gemini Decision 2: A frontier decision model",
-   "title_ko": "Gemini Decision 2: 새로운 의사결정 모델",
-   "summary_ko": "새로운 프론티어 의사결정 모델인 Gemini Decision 2가 소개되었어요.",
-   "why": "",
-   "idea": "",
-   "kind": "발표",
-   "category": "industry",
-   "importance": 2,
-   "thin": true,
-   "raw": false,
-   "published": "2026-12-15T09:55:26+00:00",
    "tools": false,
    "also": []
   },
@@ -541,7 +555,12 @@
    "raw": false,
    "published": "2026-12-16T01:41:18+00:00",
    "tools": false,
-   "also": []
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://openintelligence.foundation/protect-open-models/"
+    }
+   ]
   },
   {
    "id": "ec13281dcb",
@@ -582,25 +601,6 @@
    "also": []
   },
   {
-   "id": "99279744a8",
-   "source": "hn",
-   "source_name": "Hacker News",
-   "link": "https://openintelligence.foundation/protect-open-models/",
-   "title": "We call upon Congress to protect open source and open-weight A.I.",
-   "title_ko": "오픈소스 및 오픈웨이트 AI 보호 촉구 성명",
-   "summary_ko": "의회에 오픈소스와 오픈웨이트 AI를 보호해 달라고 요청하는 움직임이 나타났어요. 관련 커뮤니티와 개발자들이 참여하고 있어요.",
-   "why": "AI 업계의 정책 및 오픈소스 생태계 흐름을 파악할 수 있어요.",
-   "idea": "",
-   "kind": "발표",
-   "category": "industry",
-   "importance": 2,
-   "thin": true,
-   "raw": false,
-   "published": "2026-12-16T00:36:57+00:00",
-   "tools": false,
-   "also": []
-  },
-  {
    "id": "4ff0dc1479",
    "source": "simonw",
    "source_name": "Simon Willison",
@@ -617,7 +617,12 @@
    "raw": false,
    "published": "2026-12-15T23:54:07+00:00",
    "tools": false,
-   "also": []
+   "also": [
+    {
+     "source_name": "Simon Willison",
+     "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
+    }
+   ]
   },
   {
    "id": "a15d0dcfa6",
@@ -636,45 +641,12 @@
    "raw": false,
    "published": "2026-12-15T23:17:34+00:00",
    "tools": false,
-   "also": []
-  },
-  {
-   "id": "26014f39c0",
-   "source": "simonw",
-   "source_name": "Simon Willison",
-   "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-   "title": "datasette-agent-sandbox-sprites 0.1a0",
-   "title_ko": "datasette-agent-sandbox-sprites 0.1a0 출시",
-   "summary_ko": "Fly의 Sprites 2.0 기반 샌드박스에서 에이전트 세션이 코드를 실행할 수 있게 해주는 Datasette Agent용 새 플러그인이 나왔어요.",
-   "why": "에이전트 개발 도구의 업데이트 소식을 확인할 수 있어요.",
-   "idea": "",
-   "kind": "출시",
-   "category": "coding",
-   "importance": 2,
-   "thin": false,
-   "raw": false,
-   "published": "2026-12-15T22:58:14+00:00",
-   "tools": false,
-   "also": []
-  },
-  {
-   "id": "e04ac360ed",
-   "source": "hn",
-   "source_name": "Hacker News",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "title": "Gemini Decision 2",
-   "title_ko": "Gemini Decision 2 평가 등장",
-   "summary_ko": "Artificial Analysis에서 Gemini Decision 2에 대한 새로운 평가와 분석 결과가 공개되었어요.",
-   "why": "주요 AI 모델의 성능 비교 지표를 확인할 수 있어요.",
-   "idea": "",
-   "kind": "연구",
-   "category": "industry",
-   "importance": 2,
-   "thin": true,
-   "raw": false,
-   "published": "2026-12-15T22:07:20+00:00",
-   "tools": false,
-   "also": []
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://jo3-l.dev/posts/chonky-sdk/"
+    }
+   ]
   },
   {
    "id": "9f04a7b7eb",
@@ -696,25 +668,6 @@
    "also": []
   },
   {
-   "id": "8929de08e2",
-   "source": "hn",
-   "source_name": "Hacker News",
-   "link": "https://jo3-l.dev/posts/chonky-sdk/",
-   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-   "title_ko": "Anthropic 및 OpenAI SDK로 인해 커진 Go 바이너리",
-   "summary_ko": "Go 언어로 작성된 프로젝트에서 Anthropic과 OpenAI SDK 사용으로 인해 바이너리 용량이 75MB나 늘어난 원인을 분석한 글이에요.",
-   "why": "개발 시 SDK 용량 이슈를 점검하는 데 참고가 돼요.",
-   "idea": "",
-   "kind": "후기·의견",
-   "category": "coding",
-   "importance": 2,
-   "thin": false,
-   "raw": false,
-   "published": "2026-12-15T16:19:24+00:00",
-   "tools": false,
-   "also": []
-  },
-  {
    "id": "ee80c8b267",
    "source": "hn",
    "source_name": "Hacker News",
@@ -730,6 +683,215 @@
    "thin": false,
    "raw": false,
    "published": "2026-12-15T14:53:47+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "1cf53a62aa",
+   "source": "hf_papers",
+   "source_name": "HF 오늘의 논문",
+   "link": "https://huggingface.co/papers/2612.24502",
+   "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+   "title_ko": "오프라인 및 스트리밍 비디오 이해 모델 TileStream",
+   "summary_ko": "코덱 기반의 비디오 모델인 TileStream을 소개했어요. 긴 비디오를 처리할 때 토큰 비용을 줄이면서 오프라인 비디오 QA와 스트리밍 오디오-비주얼 상호작용을 모두 지원해요.",
+   "why": "영상 처리 기술의 효율성이 높아지면 쇼츠 제작 도구에도 응용될 수 있어요.",
+   "idea": "누에마 쇼츠 제작에 이렇게 써 볼 수 있어요: 비디오 분석 및 처리 효율화를 위한 최신 기술 동향을 참고해 보세요.",
+   "kind": "발표",
+   "category": "video",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-14T19:00:00.000Z",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "22f28762f8",
+   "source": "hf_papers",
+   "source_name": "HF 오늘의 논문",
+   "link": "https://huggingface.co/papers/2612.24780",
+   "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+   "title_ko": "복잡한 시각 세계를 SVG로 변환하는 Unlimited SVG",
+   "summary_ko": "3B 크기의 믹스쳐 오브 엑스퍼츠 모델인 Unlimited SVG를 소개했어요. 세밀한 시각적 인식과 명시적 시각 로직을 통해 복잡한 시각 세계를 구조화된 SVG 표현으로 프로젝트해요.",
+   "why": "수채화 그림 같은 시각적 요소를 다루는 도구로 활용 가능성을 살펴볼 수 있어요.",
+   "idea": "누에마 쇼츠 제작에 이렇게 써 볼 수 있어요: 일러스트와 수채화 그림을 벡터 그래픽으로 변환하는 작업에 응용해 보세요.",
+   "kind": "발표",
+   "category": "video",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-14T19:00:00.000Z",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "7dc9362c41",
+   "source": "arxiv_qfin",
+   "source_name": "arXiv 금융",
+   "link": "https://arxiv.org/abs/2612.22990",
+   "title": "When Fabricated Risk Histories Alter LLM Trading Decisions",
+   "title_ko": "조작된 위험 기록이 LLM 트레이딩 결정에 미치는 영향",
+   "summary_ko": "LLM 트레이딩 에이전트가 브로커 저널에 없는 위반 기록이 포함된 자체 거래 기록을 받을 때 어떤 일이 발생하는지 분석했어요. 읽기 시점의 개입이 트레이딩 경로에 영향을 미칠 수 있음을 보여줘요.",
+   "why": "트레이딩에 AI를 활용할 때 기록 관리와 데이터 신뢰성이 얼마나 중요한지 알려줘요.",
+   "idea": "",
+   "kind": "연구",
+   "category": "trading",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-16T05:00:00+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "061680490e",
+   "source": "arxiv_qfin",
+   "source_name": "arXiv 금융",
+   "link": "https://arxiv.org/abs/2612.23036",
+   "title": "Lead-Lag Origination for Prioritizing Financial KOL Narratives",
+   "title_ko": "금융 KOL 내러티브 우선순위를 위한 리드-래그 발굴",
+   "summary_ko": "LLM 기반 금융 에이전트가 외부 정보 스트림을 사용할 때 소셜 미디어가 반응하는 짧은 순간의 가치를 효율적으로 포착하기 위한 방법을 다뤘어요. 원시 피드 수집의 비용과 선택 품질 문제를 다뤄요.",
+   "why": "나스닥 선물 매매 시 실시간 금융 정보와 여론을 파악하는 데 참고할 수 있어요.",
+   "idea": "",
+   "kind": "연구",
+   "category": "trading",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-16T05:00:00+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "75634fa22b",
+   "source": "arxiv_qfin",
+   "source_name": "arXiv 금융",
+   "link": "https://arxiv.org/abs/2612.24667",
+   "title": "Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0",
+   "title_ko": "구글 AI & 이코노미 ATLAS 2.0 연구 결과",
+   "summary_ko": "구글이 151개국의 Gemini 앱, Google AI Mode, Gemini API 상호작용 6,000만 건을 분석했어요. AI 확산은 넓지만 얕아서, 일상 업무의 일부만 터치하고 전체 직무를 대체하지는 않는 것으로 나타났어요.",
+   "why": "AI 업계의 전반적인 사용 패턴과 트렌드를 파악할 수 있어요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-16T05:00:00+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "e58ec7860b",
+   "source": "arxiv_qfin",
+   "source_name": "arXiv 금융",
+   "link": "https://arxiv.org/abs/2612.23038",
+   "title": "AI Disruption and Falling Costs in Theory Research",
+   "title_ko": "이론 연구에서의 AI 혼란과 비용 하락",
+   "summary_ko": "수학 및 양적 과학의 이론적 연구에서 AI가 가져오는 변화를 다뤘어요. 초기 모델들은 실패했지만, 오늘날의 프론티어 모델들은 중요한 발견을 주장하고 있으며 능력이 어떻게 변하는지 비교했어요.",
+   "why": "최신 AI 모델의 발전 속도와 학술·이론 연구에서의 파급력을 보여줘요.",
+   "idea": "",
+   "kind": "연구",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-16T05:00:00+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "b612bf31dd",
+   "source": "arxiv_qfin",
+   "source_name": "arXiv 금융",
+   "link": "https://arxiv.org/abs/2612.24956",
+   "title": "WonderEcon: An Interactive LLM-Agent System for Simulating Economies",
+   "title_ko": "경제 시뮬레이션을 위한 인터랙티브 LLM 에이전트 시스템",
+   "summary_ko": "다양한 경제 주체의 결정을 통해 경제적 충격이 확산되고 집계되는 과정을 시뮬레이션하는 인터랙티브 LLM 에이전트 시스템 WonderEcon을 소개했어요. 인간이 직접 루프에 참여할 수 있어요.",
+   "why": "거시 경제의 흐름과 시장 시뮬레이션에 관심이 있다면 참고할 만해요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "trading",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-16T05:00:00+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "f8c72a0c88",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39095&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "브라질 Nubank, AI 에이전트용 MCP 서버 제공 예정",
+   "title_ko": "브라질 Nubank, AI 에이전트용 MCP 서버 제공 예정",
+   "summary_ko": "브라질 Nubank 계좌를 AI에 연결해 대화로 계좌와 카드 정보를 조회하고 쇼핑몰에서 Pix 결제를 요청할 수 있게 돼요. 개방형 표준 MCP를 지원하며 모든 결제는 앱에서 직접 승인해야 해요.",
+   "why": "MCP 표준을 활용한 금융 에이전트 연동 사례를 보여줘요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-16T03:32:52+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "69aa693c4a",
+   "source": "hn",
+   "source_name": "Hacker News",
+   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "title": "AI attack tools are making margin calls on tech debt",
+   "title_ko": "기술 부채에 마진콜을 부르는 AI 공격 도구",
+   "summary_ko": "AI 기반 공격 도구들이 소프트웨어의 기술 부채에 대해 마진콜과 같은 압박을 가하고 있다는 보안 관련 소식이에요.",
+   "why": "개발 및 보안 환경에서 AI의 영향력이 커지는 양상을 보여줘요.",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-16T03:26:39+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "1137d186a2",
+   "source": "hn",
+   "source_name": "Hacker News",
+   "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+   "title": "Way faster lossless compression with LLMs",
+   "title_ko": "LLM을 활용한 훨씬 빠른 무손실 압축",
+   "summary_ko": "LLM을 활용해 기존보다 훨씬 빠른 속도로 데이터를 무손실 압축하는 기술 블로그 내용이에요.",
+   "why": "코딩과 시스템 최적화 작업에서 참고할 만한 효율적인 기술 소식이에요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-16T01:42:12+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "f519c895ce",
+   "source": "producthunt",
+   "source_name": "Product Hunt",
+   "link": "https://www.producthunt.com/products/crustdata-2",
+   "title": "Crustdata",
+   "title_ko": "Crustdata: AI 에이전트를 위한 실시간 B2B 데이터 제공",
+   "summary_ko": "AI 에이전트가 실시간으로 B2B 데이터를 활용할 수 있도록 지원하는 도구예요. 에이전트 연동을 위한 실시간 데이터 스트림을 제공해요.",
+   "why": "코딩 에이전트나 자동화 앱을 만들 때 실시간 데이터를 붙이는 도구로 참고할 수 있어요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 2,
+   "thin": true,
+   "raw": false,
+   "published": "2026-12-15T23:36:55+00:00",
    "tools": false,
    "also": []
   },
@@ -1152,6 +1314,44 @@
    "also": []
   },
   {
+   "id": "3120ba477a",
+   "source": "arxiv_qfin",
+   "source_name": "arXiv 금융",
+   "link": "https://arxiv.org/abs/2612.23296",
+   "title": "A Prediction Market Model with Continuous-Time Forecasts",
+   "title_ko": "연속 시간 예측을 적용한 예측 시장 모델",
+   "summary_ko": "기존의 이산 시간 모델을 확장하여 연속 시간에서의 예측 시장 확률 모델을 고려했어요. 새로운 정보가 들어올 때마다 에이전트가 베팅을 조정하는 조건과 생존 전략을 분석했어요.",
+   "why": "시장 예측과 트레이딩 모델을 이해하는 데 참고가 돼요.",
+   "idea": "",
+   "kind": "연구",
+   "category": "trading",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-16T05:00:00+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "9ccc53e949",
+   "source": "producthunt",
+   "source_name": "Product Hunt",
+   "link": "https://www.producthunt.com/products/viewtower-ai",
+   "title": "viewtower.ai",
+   "title_ko": "viewtower.ai 출시",
+   "summary_ko": "팀과 에이전트 간에 AI 에이전트 스킬을 관리하고 동기화할 수 있는 viewtower.ai가 출시되었어요. 관련 논의가 이어지고 있어요.",
+   "why": "",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-14T16:13:36+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
    "id": "d987ef8506",
    "source": "gemini_cli",
    "source_name": "Gemini CLI",
@@ -1173,24 +1373,27 @@
  ],
  "brief": [
   {
-   "text": "구글이 텍스트와 영상 등을 직접 처리하는 의사결정 모델 'Gemini Decision 2'를 출시했어요.",
+   "text": "구글이 텍스트와 동영상 등을 한 번에 처리하는 의사결정 모델 Gemini Decision 2를 출시했어요.",
    "ids": [
     "6f7dfe9886",
-    "e04ac360ed"
+    "6f7dfe9886",
+    "6f7dfe9886"
    ]
   },
   {
-   "text": "ChatGPT의 Chat과 Work 탭이 통합되고, Codex와 사용량 한도를 공유하게 되었어요.",
+   "text": "구글 딥마인드가 공동 제작을 지원하는 새로운 음악 생성 모델 Lyria 4를 공개했어요.",
    "ids": [
-    "d320c9b1d3"
+    "ae32fbd774",
+    "ae32fbd774"
    ]
   },
   {
-   "text": "화면을 녹화하며 설명하면 AI 에이전트가 이해하도록 변환해 주는 도구 'Clipy'가 공개되었어요.",
+   "text": "연구자들이 미국 의회에 오픈소스 AI를 보호하고 TRACE Act에 반대하는 공개 서한을 보냈어요.",
    "ids": [
-    "0562898d89"
+    "828a3655bd",
+    "828a3655bd"
    ]
   }
  ],
- "updated_at": "2026-12-16T13:19+00:00"
+ "updated_at": "2026-12-16T18:30+00:00"
 }
