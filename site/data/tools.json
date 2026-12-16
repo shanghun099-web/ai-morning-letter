@@ -1,29 +1,29 @@
 {
  "claude_code": {
   "name": "Claude Code",
-  "version": "v2.1.347",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-  "published": "2026-12-14T19:55:28+00:00",
-  "summary_ko": "과거 풀 리퀘스트로 코드 리뷰를 테스트하는 /eval-builder 기능이 추가되었어요. 홈 폴더나 시스템 폴더를 삭제하는 명령어 실행을 막는 안전장치도 생겼어요.",
+  "version": "v2.1.348",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+  "published": "2026-12-15T20:07:02+00:00",
+  "summary_ko": "프롬프트 제출 훅에 첨부파일 기능이 추가되었고, 전체 화면 모드에서 텍스트를 선택하고 링크를 여는 단축키가 생겼어요. 또한 손상된 설정을 백업에서 복원하는 기능이 추가되었어요.",
   "raw": false,
-  "found": "2026-12-15"
+  "found": "2026-12-16"
  },
  "gemini_cli": {
   "name": "Gemini CLI",
-  "version": "Release v0.73.0",
-  "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
-  "published": "2026-12-08T22:45:44+00:00",
-  "summary_ko": "What's Changed Changelog for v0.71.0 by @gemini-cli-robot in #30426 chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in #",
-  "raw": true,
-  "found": "2026-12-09"
+  "version": "Release v0.74.0",
+  "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
+  "published": "2026-12-15T21:16:30+00:00",
+  "summary_ko": "웹 검색에 시간 제한을 추가하고 재시도를 멈추도록 수정했어요. 또한 도커 런타임과 워크스페이스 의존성을 깔끔하게 정리했어요.",
+  "raw": false,
+  "found": "2026-12-16"
  },
  "codex": {
   "name": "Codex CLI",
-  "version": "0.177.4",
-  "link": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
-  "published": "2026-12-12T22:01:05+00:00",
-  "summary_ko": "Codex CLI의 새로운 버전 0.177.4가 출시되었어요. 러스트 관련 변경 사항이 적용되었어요.",
+  "version": "0.178.0",
+  "link": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+  "published": "2026-12-15T22:15:36+00:00",
+  "summary_ko": "새로운 채팅의 기본 모델로 GPT-6.3 Astra가 적용되었고, /goal과 /persistent 같은 편리한 명령어가 추가되었어요. 또한 /status를 통해 월별 사용 금액을 확인할 수 있게 되었어요.",
   "raw": false,
-  "found": "2026-12-13"
+  "found": "2026-12-16"
  }
 }
