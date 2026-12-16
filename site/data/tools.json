@@ -1,12 +1,12 @@
 {
  "claude_code": {
   "name": "Claude Code",
-  "version": "v2.1.348",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
-  "published": "2026-12-15T20:07:02+00:00",
-  "summary_ko": "프롬프트 제출 훅에 첨부파일 기능이 추가되었고, 전체 화면 모드에서 텍스트를 선택하고 링크를 여는 단축키가 생겼어요. 또한 손상된 설정을 백업에서 복원하는 기능이 추가되었어요.",
+  "version": "v2.1.349",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+  "published": "2026-12-16T18:15:07+00:00",
+  "summary_ko": "MCP 서버 이벤트 구독 기능이 추가되었고, Claude API 문서를 바로 검색하는 Claude Platform 플러그인이 도입되었어요. 웹 검색 모델 선택 기능과 일부 오류 수정도 포함되었습니다.",
   "raw": false,
-  "found": "2026-12-16"
+  "found": "2026-12-17"
  },
  "gemini_cli": {
   "name": "Gemini CLI",
