@@ -1,10 +1,10 @@
 {
  "claude_code": {
   "name": "Claude Code",
-  "version": "v2.1.349",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
-  "published": "2026-12-16T18:15:07+00:00",
-  "summary_ko": "MCP 서버 이벤트 구독 기능이 추가되었고, Claude API 문서를 바로 검색하는 Claude Platform 플러그인이 도입되었어요. 웹 검색 모델 선택 기능과 일부 오류 수정도 포함되었습니다.",
+  "version": "v2.1.350",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+  "published": "2026-12-16T19:45:09+00:00",
+  "summary_ko": "버그 수정과 안정성 개선이 이루어졌어요. 전반적인 도구 신뢰도가 높아졌어요.",
   "raw": false,
   "found": "2026-12-17"
  },
