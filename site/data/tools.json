@@ -1,29 +1,29 @@
 {
  "claude_code": {
   "name": "Claude Code",
-  "version": "v2.1.350",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
-  "published": "2026-12-16T19:45:09+00:00",
-  "summary_ko": "버그 수정과 안정성 개선이 이루어졌어요. 전반적인 도구 신뢰도가 높아졌어요.",
+  "version": "v2.1.352",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+  "published": "2026-12-17T18:35:15+00:00",
+  "summary_ko": "브랜치 리뷰를 위한 /code-review --stack 명령어와 MCP 도구 파라미터 규칙 설정이 추가되었어요. Google Cloud의 Claude 모델에서 빠른 모드인 /fast를 지원해요.",
   "raw": false,
-  "found": "2026-12-17"
+  "found": "2026-12-18"
  },
  "gemini_cli": {
   "name": "Gemini CLI",
-  "version": "Release v0.74.0",
-  "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
-  "published": "2026-12-15T21:16:30+00:00",
-  "summary_ko": "웹 검색에 시간 제한을 추가하고 재시도를 멈추도록 수정했어요. 또한 도커 런타임과 워크스페이스 의존성을 깔끔하게 정리했어요.",
+  "version": "Release v0.74.1",
+  "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+  "published": "2026-12-17T20:49:21+00:00",
+  "summary_ko": "v0.74.0 버전을 위한 패치 수정 사항이 적용되었어요. 릴리즈 버전을 통해 세부 오류가 수정되었어요.",
   "raw": false,
-  "found": "2026-12-16"
+  "found": "2026-12-18"
  },
  "codex": {
   "name": "Codex CLI",
-  "version": "0.178.0",
-  "link": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
-  "published": "2026-12-15T22:15:36+00:00",
-  "summary_ko": "새로운 채팅의 기본 모델로 GPT-6.3 Astra가 적용되었고, /goal과 /persistent 같은 편리한 명령어가 추가되었어요. 또한 /status를 통해 월별 사용 금액을 확인할 수 있게 되었어요.",
+  "version": "0.179.0",
+  "link": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+  "published": "2026-12-17T22:54:28+00:00",
+  "summary_ko": "Ctrl+X와 o를 눌러 사이드바를 숨기고 대화에 집중할 수 있는 기능이 추가되었어요. Vim 스타일 모션으로 텍스트를 복사하고 MCP 서버 이름을 자동 완성하는 기능이 생겼어요.",
   "raw": false,
-  "found": "2026-12-16"
+  "found": "2026-12-18"
  }
 }
