@@ -1,12 +1,12 @@
 {
  "claude_code": {
   "name": "Claude Code",
-  "version": "v2.1.352",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
-  "published": "2026-12-17T18:35:15+00:00",
-  "summary_ko": "브랜치 리뷰를 위한 /code-review --stack 명령어와 MCP 도구 파라미터 규칙 설정이 추가되었어요. Google Cloud의 Claude 모델에서 빠른 모드인 /fast를 지원해요.",
+  "version": "v2.1.353",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+  "published": "2026-12-18T20:34:55+00:00",
+  "summary_ko": "MCP 서버의 스킬들을 정식으로 쓸 수 있게 되었어요. 배경 작업 결과 확인 기능과 차단된 사이트 거부 단축키가 추가되었어요.",
   "raw": false,
-  "found": "2026-12-18"
+  "found": "2026-12-19"
  },
  "gemini_cli": {
   "name": "Gemini CLI",
