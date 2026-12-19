@@ -149,6 +149,44 @@
    "also": []
   },
   {
+   "id": "f07751e119",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39296&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "새 LiteRT 가속기로 데스크톱에서 Gemma 4 더 빠르게 실행하기",
+   "title_ko": "새 LiteRT 가속기로 데스크톱에서 Gemma 4 빠르게 실행",
+   "summary_ko": "Google이 온디바이스 추론 런타임 LiteRT에 GPU와 NPU 가속 백엔드 3종을 추가했어요. 지포스 RTX 5080 등에서 Gemma 4를 실행할 때 이전보다 처리 속도가 크게 빨라지고 에너지 소비량은 줄었어요.",
+   "why": "로컬에서 고성능 모델을 돌릴 때 속도와 효율이 크게 개선돼요.",
+   "idea": "",
+   "kind": "업데이트",
+   "category": "coding",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-19T08:40:11+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "e0201f48cb",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39291&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Anthropic, 차기 Claude Opus부터 LLM 사전학습 연구 요청 차단",
+   "title_ko": "Anthropic, 차기 Claude Opus부터 LLM 사전학습 연구 요청 차단",
+   "summary_ko": "Anthropic이 차기 Claude Opus부터 대규모 언어 모델 사전학습 연구 요청을 차단한다고 발표했어요. 사전학습 데이터, 토크나이저, 모델 아키텍처 등 관련 연구 요청이 차단되면 이전 모델로 자동 전환되거나 개발자 설정에 따라 처리돼요.",
+   "why": "자주 쓰는 Claude 모델의 정책 변화이므로 꼭 알아두어야 해요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-19T05:34:19+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
    "id": "673d1ec282",
    "source": "claude_code",
    "source_name": "Claude Code",
@@ -567,6 +605,87 @@
    "also": []
   },
   {
+   "id": "9d94224226",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39305&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "서로의 모델을 도입하는 빅테크, AI 영상 시장은 ‘경쟁과 협력의 시대’에 접어들었나?",
+   "title_ko": "경쟁과 협력 속에서 커지는 AI 영상 시장",
+   "summary_ko": "바이트댄스, 알리바바, 텐센트 등 빅테크가 경쟁사 모델까지 도입하며 에이전트 기반 워크플로로 영상을 만들고 있어요. 독립 플랫폼들도 신규 모델을 유통하며 성장하고 있지만, 창작자 확보를 위한 경쟁도 치열해지고 있어요.",
+   "why": "AI 영상 도구 시장의 흐름과 플랫폼들의 움직임을 파악할 수 있어요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-19T13:47:19+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "2d0f6660ae",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39303&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "OpenAI, 연구 에이전트가 내린 결정을 연구자가 얼마나 아는지 측정",
+   "title_ko": "OpenAI, 연구 에이전트의 결정 파악 수준 측정",
+   "summary_ko": "OpenAI가 Codex 에이전트의 작업 기록 15만 건을 분석해 연구자가 에이전트의 결정을 얼마나 이해하는지 측정했어요. 에이전트가 내린 설계 결정을 연구자에게 물었을 때 정답률은 45%에 그쳐, AI의 자율적 결정에 대한 이해 부족 문제가 드러났어요.",
+   "why": "코딩 에이전트가 스스로 내리는 결정에 사람이 얼마나 개입해야 하는지 보여주는 중요한 지표예요.",
+   "idea": "",
+   "kind": "연구",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-19T12:59:46+00:00",
+   "tools": false,
+   "also": [
+    {
+     "source_name": "OpenAI 뉴스",
+     "link": "https://openai.com/index/human-oversight-of-ai-research"
+    }
+   ]
+  },
+  {
+   "id": "12017bb97b",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39286&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show GN: naver-mcp - Claude에서 네이버 메일 · 캘린더 · 지도를 쓰는 MCP 서버",
+   "title_ko": "Claude에서 네이버 메일과 캘린더를 쓰는 naver-mcp",
+   "summary_ko": "Claude에서 네이버 메일을 읽고 캘린더 일정을 조회·등록할 수 있는 MCP 서버가 나왔어요. 데스크톱에서는 설치 파일을 실행하고 네이버 계정 정보만 넣으면 바로 쓸 수 있어요.",
+   "why": "평소 쓰는 네이버 서비스를 Claude와 연동해 편리하게 활용할 수 있어요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-19T02:06:23+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "2386cef3cb",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39283&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show HN: RTX 3090 한 장으로 Mistral 5 Nano(95B)에서 초당 107.9토큰 생성",
+   "title_ko": "RTX 3090 한 장으로 Mistral 5 Nano 고속 생성하는 chonk.cpp",
+   "summary_ko": "llama.cpp를 수정해 시스템 RAM과 GPU를 함께 활용해 대형 모델을 빠르게 추론하는 chonk.cpp 프로젝트예요. v1.1 업데이트로 프롬프트 처리 속도가 대폭 향상되었어요.",
+   "why": "일반 하드웨어 환경에서 큰 모델을 효율적으로 돌리는 방법을 보여줘요.",
+   "idea": "",
+   "kind": "업데이트",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-19T01:50:38+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
    "id": "d920b52889",
    "source": "hf_papers",
    "source_name": "HF 오늘의 논문",
@@ -757,25 +876,6 @@
    "also": []
   },
   {
-   "id": "7937d54a3b",
-   "source": "openai",
-   "source_name": "OpenAI 뉴스",
-   "link": "https://openai.com/index/human-oversight-of-ai-research",
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "title_ko": "OpenAI AI 연구의 인간 감독 측정",
-   "summary_ko": "오픈에이아이가 AI 연구에서 코덱스가 실험을 설계할 때 내리는 결정을 추적하고 연구자들이 이를 얼마나 잘 파악할 수 있는지 측정했어요.",
-   "why": "",
-   "idea": "",
-   "kind": "연구",
-   "category": "industry",
-   "importance": 1,
-   "thin": false,
-   "raw": false,
-   "published": "2026-12-18T11:30:00+00:00",
-   "tools": false,
-   "also": []
-  },
-  {
    "id": "d7e1ba763c",
    "source": "openai",
    "source_name": "OpenAI 뉴스",
@@ -945,30 +1045,46 @@
    "published": "2026-12-18T16:59:32+00:00",
    "tools": false,
    "also": []
+  },
+  {
+   "id": "82e2ef08ec",
+   "source": "openai",
+   "source_name": "OpenAI 뉴스",
+   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "title_ko": "자산관리 회사의 ChatGPT·Codex 활용 사례",
+   "summary_ko": "자산관리 회사인 Abundance Wealth Counselors가 서류 업무를 자동화하고 맞춤형 도구를 만들기 위해 AI를 도입했어요. 문제가 되기 전에 미리 이슈를 포착하는 데도 ChatGPT와 Codex를 활용하고 있어요.",
+   "why": "실제 기업에서 AI 도구를 업무에 어떻게 쓰는지 참고할 수 있어요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-18T00:00:00+00:00",
+   "tools": false,
+   "also": []
   }
  ],
  "brief": [
   {
-   "text": "실시간 비디오 화면을 보며 대화하는 GPT-Live-1.2가 공개되었어요.",
+   "text": "실시간으로 비디오 화면을 보며 대화하는 OpenAI의 GPT-Live-1.2가 공개되었어요.",
    "ids": [
-    "3aeade938f",
     "3aeade938f"
    ]
   },
   {
-   "text": "MCP 서버 스킬을 정식으로 지원하는 Claude Code v2.1.353이 업데이트되었어요.",
+   "text": "화면을 보고 마우스와 키보드를 제어하는 메모리 절약형 오픈소스 앱 Dive Makeup이 나왔어요.",
    "ids": [
-    "673d1ec282"
+    "b211c5bf9f"
    ]
   },
   {
-   "text": "실행 파일 수준까지 검증하는 앤스로픽의 정형 검증 언어 Rattle이 공개되었어요.",
+   "text": "구글이 대량 작업과 병렬 에이전트 실행에 최적화된 새 모델 Gemini Helium을 공개했어요.",
    "ids": [
-    "25cf2e91eb",
-    "25cf2e91eb",
-    "25cf2e91eb"
+    "63b2703770"
    ]
   }
  ],
- "updated_at": "2026-12-19T09:31+00:00"
+ "updated_at": "2026-12-19T23:58+00:00"
 }
