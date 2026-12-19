@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-20",
+ "items": [
+  {
+   "id": "2cffd6f6f1",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39314&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "전 직원들 “OpenAI와 Anthropic은 안전보다 경쟁에서 이기는 걸 우선했다”",
+   "title_ko": "전 직원들이 밝힌 OpenAI와 Anthropic의 안전 문제",
+   "summary_ko": "미국 4개 주 법무장관 소송에서 전 직원들이 AI 기업들이 경쟁에서 이기기 위해 안전 약속을 완화했다고 증언했어요. Anthropic은 모델 도난 방지 기준에서 공격자 대응 약속을 삭제했고, OpenAI는 안전 연구진에게 출시 결정을 사후 정당화하도록 요구했다고 해요.",
+   "why": "주요 AI 기업들의 정책과 안전성에 대한 내부 상황을 알 수 있어요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-19T17:37:56+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "288ef238c5",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39326&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "이제 Claude를 떠날 때다",
+   "title_ko": "얀 르쿤의 Claude 언급과 'declaude'",
+   "summary_ko": "Yann LeCun이 X에서 Claude를 떠날 때라는 말에 동의하며 'declaude'라는 문구를 인용했어요. AI 업계에서 Claude를 향한 다양한 시선 중 하나예요.",
+   "why": "업계 주요 인물의 발언을 통해 AI 시장 흐름을 파악할 수 있어요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-19T22:30:40+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "778a85ae38",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39322&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Google에서 AI 해석 가능성 팀을 3년간 이끌고 오늘 사임했습니다",
+   "title_ko": "구글 AI 해석 가능성 팀 리더 Neel Nanda 사임",
+   "summary_ko": "구글에서 AI 해석 가능성 팀을 3년간 이끌었던 Neel Nanda가 사임했어요. AI 발전 속도가 지나치게 빨라 안전성 문제를 제때 해결하기 어렵다고 판단해 속도를 늦추고 안전성 확보에 집중할 시간이 필요하다고 밝혔어요.",
+   "why": "AI 업계의 안전성과 발전 속도에 대한 내부 전문가의 고민을 보여줘요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-19T20:37:56+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "cef36e8abc",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39320&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Tell HN: Opus 5.5가 ‘생물학과 조금이라도 관련된’ 코드 작업을 전부 거부합니다",
+   "title_ko": "Opus 5.5의 생물학 관련 코드 작업 거부 논란",
+   "summary_ko": "Opus 5.5가 생물학과 관련된 머신러닝 코드 작업을 전부 거부하고 안전장치 차단 메시지를 표시한다는 제보가 나왔어요. 건강한 기증자의 정상 상태 데이터임에도 차단되어 연구자들이 불편을 겪고 있어요.",
+   "why": "코딩 에이전트를 쓸 때 과도한 보안 필터가 개발에 어떤 영향을 주는지 보여줘요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-19T19:37:09+00:00",
+   "tools": false,
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=50968353"
+    }
+   ]
+  },
+  {
+   "id": "c9d93fa824",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39310&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Anthropic이 과학 연구의 자유를 가장 크게 위협하는 존재 중 하나가 되고 있다",
+   "title_ko": "Anthropic의 연구 자유 제한에 대한 비판",
+   "summary_ko": "Anthropic이 차기 Claude Opus부터 LLM 사전학습 연구 요청을 차단하면서 내부 연구용 모델은 예외로 둔 것이 이중잣대라는 비판이 나왔어요. 독립 연구자와 오픈소스 프로젝트의 경쟁 기회를 제한한다는 지적이에요.",
+   "why": "대형 AI 기업의 정책 변화가 연구 생태계에 미치는 영향을 알 수 있어요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-19T16:43:30+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "c8674f293d",
+   "source": "hn",
+   "source_name": "Hacker News",
+   "link": "https://twitter.com/mark_k/status/2134189805395120497",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "title_ko": "과학 연구의 자유를 위협하는 Anthropic 논란",
+   "summary_ko": "Anthropic이 과학 연구의 자유를 가장 크게 위협하는 존재 중 하나가 되고 있다는 X 게시물이 해커 뉴스에서 화제가 되었어요.",
+   "why": "AI 기업들의 정책에 대한 개발자 커뮤니티의 불만을 보여줘요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-19T14:06:24+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "b2878729f3",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39306&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Reid Hoffman: AI는 코딩을 넘어 경제 전반으로 어떻게 확산될까?",
+   "title_ko": "리드 호프만이 말하는 AI의 경제 전반 확산",
+   "summary_ko": "링크드인 공동 창업자 리드 호프만이 a16z 팟캐스트에서 AI가 분야별로 시차를 두고 확산될 것으로 전망했어요. 코딩 에이전트는 빠르게 발전했지만 일반 기업에서는 업무 절차 전체를 다시 설계해야 효과를 볼 수 있다고 강조했어요.",
+   "why": "코딩 에이전트와 AI 도구가 실제 산업에 적용되는 방식을 이해하는 데 도움돼요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-19T13:52:17+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "7bbd39d1de",
+   "source": "hn",
+   "source_name": "Hacker News",
+   "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "title": "Don't Pay Claude API Rates",
+   "title_ko": "Claude API 비용 관련 논의",
+   "summary_ko": "Claude API 요금과 관련된 비용 부담에 대한 이야기가 해커 뉴스에서 공유되었어요. 개발자들이 API를 쓰면서 비용 효율성에 대해 다양한 의견을 나누고 있어요.",
+   "why": "AI 도구를 쓸 때 API 비용은 항상 중요한 고려 사항이에요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-19T22:47:07+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "c07027018b",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39313&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Mitnc - Anthropic을 제외한 모두를 위한 MIT식 라이선스",
+   "title_ko": "Anthropic을 제외하는 MITNC-1.0 라이선스 등장",
+   "summary_ko": "MITNC-1.0은 소프트웨어와 연구 자료 등의 배포를 허용하되 Anthropic에는 어떤 권리도 부여하지 않는 라이선스예요. Anthropic이 LLM 사전학습 연구를 제한한 데 대한 대응으로 만들어졌어요.",
+   "why": "AI 업계의 라이선스 갈등과 오픈소스 진영의 움직임을 보여줘요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-19T17:34:56+00:00",
+   "tools": false,
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://github.com/the-shop/mitnc"
+    }
+   ]
+  },
+  {
+   "id": "a03fe18a52",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39309&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Ask HN: AI 시대에도 라이선스를 지켜야 하는 이유는 뭘까요?",
+   "title_ko": "AI 시대에 라이선스를 지켜야 하는 이유에 대한 토론",
+   "summary_ko": "AI 연구소들이 데이터와 코드를 라이선스 조건과 상관없이 학습에 사용하는 상황에서 여전히 라이선스를 존중해야 하는지에 대한 해커 뉴스 토론이에요. 저작권법 개정 필요성 등의 의견이 나왔어요.",
+   "why": "AI와 저작권에 대한 개발자 사회의 시각을 참고할 수 있어요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-19T15:43:30+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "525ac16455",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39307&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "AI로 직접 만든 앱을 SNS 게시물처럼 공유하는 시대",
+   "title_ko": "AI로 만든 앱을 SNS처럼 공유하는 중국 앤트그룹 링광취안",
+   "summary_ko": "중국 앤트그룹의 링광취안은 AI 비서로 직접 만든 미니 앱을 게시물처럼 올리고 다른 사람이 실행하거나 함께 고칠 수 있는 소셜 피드예요. 상사 어록 생성기나 전자 옷장 같은 일상의 앱을 쉽게 만들고 공유해요.",
+   "why": "AI를 활용한 서비스의 색다른 트렌드를 엿볼 수 있어요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-19T13:53:51+00:00",
+   "tools": false,
+   "also": []
+  }
+ ],
+ "brief": [
+  {
+   "text": "생물학 연구 코드를 거부하는 Opus 5.5 논란이 일었어요.",
+   "ids": [
+    "cef36e8abc",
+    "cef36e8abc"
+   ]
+  },
+  {
+   "text": "Anthropic을 제외하는 MITNC-1.0 라이선스가 공개되었어요.",
+   "ids": [
+    "c07027018b",
+    "c07027018b"
+   ]
+  },
+  {
+   "text": "구글 AI 해석 가능성 팀 리더인 Neel Nanda가 사임했어요.",
+   "ids": [
+    "778a85ae38"
+   ]
+  }
+ ],
+ "updated_at": "2026-12-20T08:53+00:00"
+}
