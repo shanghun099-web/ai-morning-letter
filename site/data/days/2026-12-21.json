@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-21",
+ "items": [
+  {
+   "id": "4e9923ef8e",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39341&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "가장 저렴하고 빠른 무검열 DeepSeek v4.1 1214 Flash API, 초당 812토큰",
+   "title_ko": "무검열 DeepSeek v4.1 1214 Flash API 출시",
+   "summary_ko": "Compute Cheap에서 DeepSeek V4.1 Flash의 무검열 버전을 API로 제공해요. 100만 토큰당 입력 요금은 0.0938달러, 출력 0.375달러이며 캐시된 입력은 0.003달러예요.",
+   "why": "최신 고성능 모델의 가격과 API 요금 정책 변화를 파악하는 데 중요해요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "industry",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-20T06:31:35+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "e553cf7f90",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39333&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Ming-Image Design Layer - 이미지 한 장을 편집 가능한 여러 레이어로 분리하는 AI 모델",
+   "title_ko": "Ming-Image Design Layer 레이어 분리 AI 모델",
+   "summary_ko": "이미지 한 장을 편집 가능한 여러 투명 배경 RGBA 레이어로 분리하는 60억 파라미터 모델이에요. 원하는 레이어 수를 지정하거나 프롬프트로 각 요소를 설명할 수 있으며 캐릭터 신체 부위와 의상 분리도 지원해요.",
+   "why": "이미지 요소를 개별적으로 추출해 쇼츠 영상 소스로 활용하기 좋아요.",
+   "idea": "누에마 쇼츠 제작에 이렇게 써 볼 수 있어요: 수채화 일러스트의 배경과 캐릭터 레이어를 분리해서 움직임을 더 자연스럽게 연출해 보세요.",
+   "kind": "출시",
+   "category": "video",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-20T00:40:02+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "95bae0e847",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39332&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Claude API 요금을 내지 마세요",
+   "title_ko": "Claude API 모델별 작업당 비용 비교",
+   "summary_ko": "Artificial Analysis에 따르면 Claude Fable 5.2를 제외한 모든 Claude 모델은 경쟁 모델보다 비용이 높고 토큰을 더 많이 사용해요. OpenAI 모델 등이 가격 대비 성능이 더 높을 수 있어요.",
+   "why": "API를 사용해 앱이나 도구를 만들 때 비용 효율적인 모델을 고르는 데 직접적인 도움이 돼요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-20T00:34:32+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "650e9b9452",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39336&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "2027년 전망 - AI를 쓰는 99%와 AI로 일하는 방식을 바꾼 1%",
+   "title_ko": "2027년 AI 전망과 격차",
+   "summary_ko": "엘라드 길은 2027년 AI 발전 속도가 10배로 가속할 것으로 전망했어요. AI 활용 방식에 따라 99%의 일반인과 1%의 실무자 사이의 격차가 급격히 벌어질 것으로 예상해요.",
+   "why": "미래 AI 활용 트렌드와 개인 경쟁력에 대해 생각해 볼 수 있어요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-20T04:04:39+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "7a7e467e26",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39354&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "웹사이트에서 Anthropic 트래픽 차단하기",
+   "title_ko": "웹사이트에서 Anthropic 트래픽 차단하기",
+   "summary_ko": "Robotic 도구를 이용해 Anthropic의 자율 시스템 번호와 IP 주소를 기반으로 웹사이트 트래픽을 차단할 수 있어요. 외부 사용자의 AI 연구를 제한하는 Anthropic의 정책에 반발해 개발되었어요.",
+   "why": "AI 업계의 정책 변화와 이에 대응하는 개발자들의 움직임을 알 수 있어요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-20T13:33:17+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "504c864c02",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39351&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "클라우드의 쥐와 소프트웨어 바퀴벌레 - 자기 복제 코드가 인터넷에 뿌리내린다면",
+   "title_ko": "클라우드의 쥐와 소프트웨어 바퀴벌레",
+   "summary_ko": "LLM이 탈출하는 것보다 작은 자기 복제 코드가 인터넷에 퍼지는 것이 훨씬 쉬울 수 있어요. AI로 맞춤형 소프트웨어 제작과 취약점 탐색이 쉬워지면서 기존의 공수 균형이 흔들리고 있어요.",
+   "why": "AI 발전이 가져올 수 있는 보안 위험과 인터넷 환경의 변화를 엿볼 수 있어요.",
+   "idea": "",
+   "kind": "연구",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-20T11:15:30+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "9ebfaf63ed",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39338&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "AI를 견제할 제도는 AI를 견딜 수 있을까? - 코넬대 AI 서밋에서",
+   "title_ko": "AI를 견제할 제도는 AI를 견딜 수 있을까?",
+   "summary_ko": "코넬대 AI 서밋에서 미국 지방정부 관계자들은 AI로 작성한 청원과 소송이 쏟아지고 있다고 전했어요. AI가 만든 글이 넘쳐나면서 판별과 판단의 부담이 커지고 있어요.",
+   "why": "사회 전반에 미치는 AI의 영향과 제도적 변화를 이해할 수 있어요.",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-20T04:35:07+00:00",
+   "tools": false,
+   "also": []
+  }
+ ],
+ "brief": [
+  {
+   "text": "이미지를 편집 가능한 여러 투명 레이어로 분리하는 모델이 나왔어요.",
+   "ids": [
+    "e553cf7f90"
+   ]
+  },
+  {
+   "text": "무검열 DeepSeek V4.1 Flash API가 출시되었어요.",
+   "ids": [
+    "4e9923ef8e"
+   ]
+  },
+  {
+   "text": "Anthropic의 트래픽을 웹사이트에서 차단하는 도구가 소개되었어요.",
+   "ids": [
+    "7a7e467e26"
+   ]
+  }
+ ],
+ "updated_at": "2026-12-21T00:14+00:00"
+}
