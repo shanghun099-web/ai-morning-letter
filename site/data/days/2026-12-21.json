@@ -59,6 +59,44 @@
    "also": []
   },
   {
+   "id": "17162bddb8",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39380&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Muse Video 2 - 소리가 있는 영상을 생성하고 편집하는 Meta의 AI 모델",
+   "title_ko": "Meta의 소리 포함 영상 생성·편집 모델 Muse Video 2",
+   "summary_ko": "Meta에서 텍스트와 참조 이미지 등으로 소리가 포함된 720p, 4~30초 영상을 만들 수 있는 Muse Video 2를 공개했어요. 캐릭터 일관성을 유지하며 기존 영상을 편집하거나 이어 붙일 수 있고, 이용 요금은 입력과 출력 모두 초당 0.08달러예요.",
+   "why": "수채화 그림 쇼츠를 만들 때 캐릭터 일관성을 유지하며 소리가 포함된 영상을 생성하는 데 활용할 수 있어요.",
+   "idea": "누에마 쇼츠 제작에 이렇게 써 볼 수 있어요: 참조 이미지로 수채화 그림을 넣고 캐릭터가 움직이는 소리 포함 영상을 생성해 보세요.",
+   "kind": "출시",
+   "category": "video",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-20T23:42:04+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "b5a5c7408b",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show GN: git-ai-lens - AI가 짠 코드, 2주 뒤에 몇 %나 살아남았을까?",
+   "title_ko": "AI 코딩 도구의 코드 생존율을 분석하는 git-ai-lens",
+   "summary_ko": "Claude Code, Cursor, Copilot 등 8개 에이전트가 짠 코드의 14일 생존율과 반복 수정 핫스팟을 분석해 주는 로컬 Git 분석 CLI예요. 외부 패키지 없이 Python 표준 라이브러리만 사용하며 API 키가 필요 없고 SVG 카드와 HTML 리포트를 출력해요.",
+   "why": "Claude Code 같은 코딩 에이전트로 앱을 만들 때 AI가 작성한 코드의 품질과 유지력을 직접 분석해 볼 수 있어요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-20T15:19:34+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
    "id": "650e9b9452",
    "source": "geeknews",
    "source_name": "긱뉴스",
@@ -74,6 +112,44 @@
    "thin": false,
    "raw": false,
    "published": "2026-12-20T04:04:39+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "a3184d7634",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39375&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "모든 사용자의 Gemini 채팅 제목을 실시간 피드로 받아봤다",
+   "title_ko": "다른 사용자의 Gemini 채팅 제목이 실시간 노출된 문제",
+   "summary_ko": "Google의 알림 서비스 Punctual에서 Gemini의 사용자별 알림이 공개 객체로 설정되어 다른 사람의 채팅 제목이 실시간 피드로 노출되었어요. 전체 프롬프트나 답변은 열람할 수 없었지만, 작업 진행 중 생성된 채팅 제목이 그대로 공개되는 보안 문제가 있었어요.",
+   "why": "대형 AI 서비스의 보안 정책과 데이터 처리 방식을 파악하는 데 참고할 만한 소식이에요.",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-20T22:36:55+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "17ae4c0d96",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39363&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "이미 너무 늦었다 - 지오핫이 말하는 AI와 지식재산권의 종말",
+   "title_ko": "지오핫이 말하는 AI와 지식재산권 중심 사업 모델의 종말",
+   "summary_ko": "comma.ai와 tinygrad를 만든 조지 호츠는 AI로 디지털 생산 비용이 0에 가까워지면서 기존 지식재산권 중심 사업 모델이 무너질 것으로 보았어요. 채용 절차 없이 AI에 저렴하게 일을 맡길 수 있게 되면서 전통적인 전문가 고용 방식에 변화가 생기고 있어요.",
+   "why": "",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-20T17:32:38+00:00",
    "tools": false,
    "also": []
   },
@@ -133,27 +209,65 @@
    "published": "2026-12-20T04:35:07+00:00",
    "tools": false,
    "also": []
+  },
+  {
+   "id": "0769740d39",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39374&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Ask HN: AI의 미래는 어떨까요?",
+   "title_ko": "소프트웨어 업무를 삼킨 AI 시대의 미래 전망",
+   "summary_ko": "AI가 소프트웨어 업무 전반을 능숙하게 수행하고 스타트업 생태계까지 잠식한 상황에서 앞으로의 경쟁 우위와 변화에 대한 현실적인 전망을 다루고 있어요. AI 시대에 새롭게 펼쳐지는 세상 속에서 어떤 역학 관계가 형성될지 질문을 던져요.",
+   "why": "",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-20T21:45:51+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "62abaf5ef1",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39365&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "40C3 행사 일정표",
+   "title_ko": "40C3 행사에서 다룰 AI와 보안·개발 세부 일정",
+   "summary_ko": "2026년 12월 27일부터 열리는 40C3 행사에서 LLM을 활용한 Firefox 보안 개선과 AI 에이전트 보안, 언어 모델 직접 구축 등의 발표가 예정되어 있어요. 보안, 오픈소스, 하드웨어 분야를 아우르는 다양한 프로그램이 진행돼요.",
+   "why": "",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-20T19:03:12+00:00",
+   "tools": false,
+   "also": []
   }
  ],
  "brief": [
   {
-   "text": "이미지를 편집 가능한 여러 투명 레이어로 분리하는 모델이 나왔어요.",
+   "text": "메타가 소리가 포함된 영상을 만들고 편집하는 Muse Video 2를 공개했어요.",
+   "ids": [
+    "17162bddb8"
+   ]
+  },
+  {
+   "text": "이미지 한 장을 편집 가능한 여러 투명 레이어로 분리하는 AI 모델이 나왔어요.",
    "ids": [
     "e553cf7f90"
    ]
   },
   {
-   "text": "무검열 DeepSeek V4.1 Flash API가 출시되었어요.",
+   "text": "주요 AI 코딩 도구들이 짠 코드의 생존율을 분석해 주는 로컬 Git 분석 도구예요.",
    "ids": [
-    "4e9923ef8e"
-   ]
-  },
-  {
-   "text": "Anthropic의 트래픽을 웹사이트에서 차단하는 도구가 소개되었어요.",
-   "ids": [
-    "7a7e467e26"
+    "b5a5c7408b"
    ]
   }
  ],
- "updated_at": "2026-12-21T00:14+00:00"
+ "updated_at": "2026-12-21T09:24+00:00"
 }
