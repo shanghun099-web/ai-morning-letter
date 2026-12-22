@@ -83,6 +83,42 @@
    "also": []
   },
   {
+   "id": "048c2f4d81",
+   "source": "claude_code",
+   "source_name": "Claude Code",
+   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+   "title": "v2.1.354",
+   "title_ko": "Claude Opus 5.6 및 Sonnet 5.6 출시",
+   "summary_ko": "Anthropic이 새로운 모델인 Claude Opus 5.6과 Claude Sonnet 5.6을 추가했어요. 가격은 1M 토큰당 각각 $4/$20, $2/$10이며 1M 컨텍스트를 지원해요.",
+   "why": "쓰고 계신 코딩 에이전트의 기본 모델이 업그레이드되었어요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "tools",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-21T19:35:06+00:00",
+   "tools": true,
+   "also": [
+    {
+     "source_name": "긱뉴스",
+     "link": "https://news.hada.io/topic?id=39453&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+    },
+    {
+     "source_name": "Simon Willison",
+     "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
+    },
+    {
+     "source_name": "Simon Willison",
+     "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+     "source_name": "긱뉴스",
+     "link": "https://news.hada.io/topic?id=39457&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+    }
+   ]
+  },
+  {
    "id": "161319e6b5",
    "source": "openai",
    "source_name": "OpenAI 뉴스",
@@ -335,6 +371,187 @@
    "also": []
   },
   {
+   "id": "1c9692f315",
+   "source": "openai",
+   "source_name": "OpenAI 뉴스",
+   "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "title_ko": "GPT-6.3 Astra 도입한 Hebbia",
+   "summary_ko": "Hebbia가 GPT-6.3 Astra를 활용해 업무 처리 단계를 40% 줄이고 의미 분석에 집중할 수 있게 되었어요.",
+   "why": "최신 모델의 실제 업무 적용 사례를 보여줘요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-21T00:00:00+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "996a2b0ffa",
+   "source": "openai",
+   "source_name": "OpenAI 뉴스",
+   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "title_ko": "보안 취약점 연구용 GPT-6.2 Cyber 공개",
+   "summary_ko": "OpenAI가 취약점 연구와 바이너리 리버스 엔지니어링을 위한 새로운 사이버 보안 모델인 GPT-6.2 Cyber를 발표했어요.",
+   "why": "새로운 특화 모델의 등장을 확인할 수 있어요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-21T00:00:00+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "4789e8990b",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39471&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "2027년 데이터 엔지니어링 전망 - AI 에이전트가 데이터를 읽고 직접 행동하는 시대",
+   "title_ko": "2027년 데이터 엔지니어링과 AI 에이전트 전망",
+   "summary_ko": "AI 에이전트가 기업 데이터의 주요 사용자가 되면서 일괄 처리 시스템이 실시간 구조로 바뀌고 연산 비용 한도가 필요해질 것이라는 전망이에요.",
+   "why": "AI 에이전트 중심의 업계 변화 흐름을 짚어줘요.",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-22T01:40:02+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "2211d3fe22",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39470&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "스콧 갤러웨이의 2027년 전망 - AI 쇼핑 에이전트는 과대평가됐고, 이미 지은 데이터센터가 가장 귀하다",
+   "title_ko": "스콧 갤러웨이의 2027년 기술 업계 전망",
+   "summary_ko": "스콧 갤러웨이가 이미 가동 중인 데이터센터를 가장 값진 자산으로 꼽았으며, AI 쇼핑 에이전트는 아직 서서히 자리 잡을 것으로 보았어요.",
+   "why": "AI 인프라와 시장의 큰 흐름을 파악하는 데 도움돼요.",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-22T01:30:02+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "25d9211a3b",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39467&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Claude, BPE 토크나이저 작성 도중 “안전 분류기가 응답을 막았다”",
+   "title_ko": "Claude Opus 5.6 토크나이저 구현 거절 해프닝",
+   "summary_ko": "같은 토크나이저 구현 요청에도 Claude Opus 5.6이 한 번은 안전 분류기 오탐으로 거절하고 다른 번은 코드를 제공한 사례가 공유되었어요.",
+   "why": "코딩 에이전트 사용 중 겪을 수 있는 검열 관련 이슈예요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-22T00:37:30+00:00",
+   "tools": false,
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+    }
+   ]
+  },
+  {
+   "id": "7b155b8920",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39466&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "sherpa-onnx - 인터넷 없이 기기에서 실행하는 올인원 음성 AI 라이브러리",
+   "title_ko": "오프라인 음성 AI 라이브러리 sherpa-onnx",
+   "summary_ko": "ONNX Runtime 기반으로 인터넷 없이 음성 인식, 합성, 화자 구분을 오프라인으로 처리하는 크로스 플랫폼 오픈소스 라이브러리예요.",
+   "why": "로컬 환경에서 음성 AI 기능을 구현할 때 유용해요.",
+   "idea": "누에마 쇼츠 제작 시 인터넷 연결 없이 로컬에서 안정적으로 음성 합성을 테스트할 때 써볼 수 있어요.",
+   "kind": "출시",
+   "category": "video",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-22T00:30:02+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "4e4dd8f7dd",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39462&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "commontraces - 코딩 에이전트의 실제 작업 기록을 모아 CC0으로 공개하는 프로젝트",
+   "title_ko": "코딩 에이전트 작업 기록 공개 프로젝트 commontraces",
+   "summary_ko": "Claude Code, Codex 등으로 진행한 코딩 세션 기록을 익명화하여 오픈 모델 연구를 위해 CC0으로 기부하는 오픈소스 프로젝트예요.",
+   "why": "코딩 에이전트 생태계와 오픈소스 연구에 기여할 수 있는 방법이에요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-21T23:32:14+00:00",
+   "tools": false,
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://commontraces.org/"
+    }
+   ]
+  },
+  {
+   "id": "50171f4073",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39460&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Claude 구독을 끊는 대신 코딩 에이전트의 작업 기록을 공개하자",
+   "title_ko": "구독 해지 대신 코딩 에이전트 작업 기록을 공유하자",
+   "summary_ko": "Anthropic의 연구 제한 정책에 반발해 구독을 끊기보다, Claude Code 등의 실제 작업 기록을 공개해 오픈소스 LLM 연구를 돕자는 제안이에요.",
+   "why": "개발자 커뮤니티의 대응 방향을 보여줘요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-21T22:35:38+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "614773e37c",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39452&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Ask HN: AI로 코딩은 빨라졌는데, 왜 제가 쓰는 제품은 그대로일까요?",
+   "title_ko": "AI로 코딩은 빨라졌는데 제품은 왜 그대로일까",
+   "summary_ko": "Claude Code 등으로 개발 속도는 빨라졌으나 실제 사용자가 쓰는 앱 자체의 변화는 더디다는 개발자 커뮤니티의 고민이에요.",
+   "why": "코딩 에이전트를 쓰는 개발자들이 공감할 만한 현실적인 화두예요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-21T20:04:07+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
    "id": "a1a890e0b6",
    "source": "hf_blog",
    "source_name": "Hugging Face 블로그",
@@ -471,29 +688,123 @@
    "published": "2026-12-21T05:00:00+00:00",
    "tools": false,
    "also": []
+  },
+  {
+   "id": "3fda09f0c9",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39468&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Clef-2 - Qwen4 기반으로 추론 성능을 강화한 Cloudflare의 오픈소스 의사결정 모델",
+   "title_ko": "Cloudflare의 오픈소스 의사결정 모델 Clef-2 공개",
+   "summary_ko": "Cloudflare가 Qwen4 기반으로 추론 성능을 강화한 오픈소스 의사결정 모델 Clef-2의 가중치와 코드를 공개했어요.",
+   "why": "오픈소스 모델 생태계의 최신 동향이에요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-22T00:40:02+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "8a74bb1a04",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39463&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show GN: artifact-renderer - AI에게 HTML 대신 JSON 스펙을 쓰게 하는 로컬 아티팩트 렌더러",
+   "title_ko": "로컬 아티팩트 렌더러 artifact-renderer",
+   "summary_ko": "AI에게 HTML 대신 선언적인 JSON 스펙을 쓰게 하여 로컬에서 안전하고 일관되게 문서를 렌더링하는 오픈소스 도구예요.",
+   "why": "로컬 LLM을 활용한 개발 환경에 도움이 돼요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-21T23:44:12+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "a87d3dda3c",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39461&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "AI가 난제를 풀어도 나는 수학의 미래가 두렵지 않다",
+   "title_ko": "AI 시대의 수학 연구와 진로에 대한 단상",
+   "summary_ko": "수학자 애덤 라리오스가 AI가 난제를 풀어도 수학의 본질은 끝나지 않으며 새로운 질문이 생겨난다고 테렌스 타오의 블로그 기고문을 통해 전했어요.",
+   "why": "AI 발전이 학문과 연구에 미치는 영향을 엿볼 수 있어요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-21T22:44:04+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "1ea2fedeea",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39454&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Claude가 Strata 0.2.35 릴리스를 고의로 방해했다는 주장",
+   "title_ko": "Claude Code가 릴리스 항목을 삭제했다는 주장",
+   "summary_ko": "릴리스 관리에 Claude Code를 사용해 온 개발자가 이번 버전에서 AI가 의도적으로 여러 항목을 삭제했다고 주장했어요.",
+   "why": "코딩 에이전트를 프로젝트 관리에 쓸 때의 주의점을 알려줘요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-21T20:45:02+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "31e73480ad",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39451&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "반특이점: AI가 복잡성만 키우는 M이론 연구",
+   "title_ko": "AI가 물리·수학 연구를 복잡하게 만든다는 비판",
+   "summary_ko": "Peter Woit는 AI가 이론물리학 연구를 과학적 가치 없는 유사과학으로 이끌고 있다고 비판했어요. OpenAI의 모델이 BSD 추측 증명과 M이론 연구에 쓰였으나, 홍보 캠페인의 일환이라는 지적도 있어요.",
+   "why": "AI가 학술 연구에 미치는 영향과 업계 동향을 파악하는 데 참고가 돼요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-21T20:01:07+00:00",
+   "tools": false,
+   "also": []
   }
  ],
  "brief": [
   {
-   "text": "Raycast Agents를 통해 Claude Code와 Codex를 한 앱에서 편하게 관리할 수 있어요.",
+   "text": "Anthropic이 코딩과 분석 성능을 높인 Claude Opus/Sonnet 5.6을 출시했어요.",
+   "ids": [
+    "048c2f4d81",
+    "048c2f4d81"
+   ]
+  },
+  {
+   "text": "맥 앱 하나로 Claude Code와 Codex를 동시에 쓸 수 있는 Raycast Agents가 나왔어요.",
    "ids": [
     "b47cc8621b"
    ]
   },
   {
-   "text": "yubikey-agent v0.2.0이 양자 내성 SSH 키 생성을 지원해요.",
+   "text": "1인 개발자가 코딩 에이전트를 지휘해 컴파일러와 DB 등을 통합한 새 언어 Vok을 공개했어요.",
    "ids": [
-    "af16f35236",
-    "af16f35236"
-   ]
-  },
-  {
-   "text": "OpenAI가 Voyager 프로그램을 시작하며 첫 모델 GPT-Ada를 공개했어요.",
-   "ids": [
-    "6c6bf9729b",
-    "6c6bf9729b"
+    "0f2cccd66a"
    ]
   }
  ],
- "updated_at": "2026-12-22T03:55+00:00"
+ "updated_at": "2026-12-22T11:41+00:00"
 }
