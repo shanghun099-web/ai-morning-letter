@@ -1,12 +1,12 @@
 {
  "claude_code": {
   "name": "Claude Code",
-  "version": "v2.1.354",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-  "published": "2026-12-21T19:35:06+00:00",
-  "summary_ko": "Anthropic이 새로운 모델인 Claude Opus 5.6과 Claude Sonnet 5.6을 추가했어요. 가격은 1M 토큰당 각각 $4/$20, $2/$10이며 1M 컨텍스트를 지원해요.",
+  "version": "v2.1.355",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+  "published": "2026-12-22T05:55:45+00:00",
+  "summary_ko": "Claude Code의 새 버전 v2.1.355가 나왔어요. 버그를 고치고 안정성이 좋아졌어요.",
   "raw": false,
-  "found": "2026-12-22"
+  "found": "2026-12-23"
  },
  "gemini_cli": {
   "name": "Gemini CLI",
