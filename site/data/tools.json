@@ -1,12 +1,12 @@
 {
  "claude_code": {
   "name": "Claude Code",
-  "version": "v2.1.357",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
-  "published": "2026-12-23T03:05:04+00:00",
-  "summary_ko": "버그를 고치고 안정성이 좋아졌어요.",
+  "version": "v2.1.358",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+  "published": "2026-12-24T03:55:01+00:00",
+  "summary_ko": "Windows 환경에서 Git Bash 사용 시 타겟이 적히지 않은 rm 명령어를 만났을 때, 묻거나 거부하는 대신 cd out && rm -rf * 같은 명령어를 확인하도록 자동 모드가 개선되었어요.",
   "raw": false,
-  "found": "2026-12-24"
+  "found": "2026-12-25"
  },
  "gemini_cli": {
   "name": "Gemini CLI",
