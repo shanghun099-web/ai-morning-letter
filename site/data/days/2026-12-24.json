@@ -37,7 +37,12 @@
    "raw": false,
    "published": "2026-12-23T13:19:20+00:00",
    "tools": false,
-   "also": []
+   "also": [
+    {
+     "source_name": "긱뉴스",
+     "link": "https://news.hada.io/topic?id=39572&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+    }
+   ]
   },
   {
    "id": "d03dc60966",
@@ -140,6 +145,44 @@
    "also": []
   },
   {
+   "id": "fb4aca277a",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39579&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show HN: MesmerTools 무료 TTS 생성기 - 내 기기에서 10가지 목소리로 텍스트 읽기",
+   "title_ko": "브라우저에서 실행되는 무료 음성 합성기 MesmerTools",
+   "summary_ko": "MesmerTools의 무료 TTS 생성기는 가입 없이 브라우저에서 10가지 목소리로 음성을 합성해요. 경량화된 Heart v4 모델은 초기 다운로드 용량이 0.74MB로 매우 가볍고 속도도 빨라요.",
+   "why": "유튜브 쇼츠 영상에 넣을 AI 목소리를 가입이나 비용 없이 빠르고 가볍게 만들 수 있어요.",
+   "idea": "누에마 쇼츠 제작에 이렇게 써 볼 수 있어요: 가입이나 외부 전송 없이 브라우저에서 빠르게 나만의 목소리 오디오를 생성해 보세요.",
+   "kind": "출시",
+   "category": "video",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-23T20:33:21+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "bd6c7bac77",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39573&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "GLM-5.4 - Z.ai의 첫 루프 트랜스포머 기반 플래그십 모델 가중치 공개",
+   "title_ko": "Z.ai의 첫 루프 트랜스포머 모델 GLM-5.4 가중치 공개",
+   "summary_ko": "Z.ai가 첫 루프 트랜스포머 아키텍처를 적용한 플래그십 모델 GLM-5.4의 가중치를 Hugging Face에 공개했어요. 매개변수 2조~3조 개 규모와 견주는 지능을 갖췄으며, 범용 코딩의 출발점으로 SGLang과 vLLM 등을 통해 로컬 배포를 지원해요.",
+   "why": "로컬에서 고성능 코딩 에이전트를 구동할 수 있는 새로운 오픈 모델 선택지가 늘어났어요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-23T18:37:30+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
    "id": "521a7ef8dc",
    "source": "claude_code",
    "source_name": "Claude Code",
@@ -199,7 +242,12 @@
    "raw": false,
    "published": "2026-12-23T13:43:24+00:00",
    "tools": false,
-   "also": []
+   "also": [
+    {
+     "source_name": "긱뉴스",
+     "link": "https://news.hada.io/topic?id=39576&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+    }
+   ]
   },
   {
    "id": "c94a09824c",
@@ -300,6 +348,68 @@
    "published": "2026-12-22T12:40:21+00:00",
    "tools": false,
    "also": []
+  },
+  {
+   "id": "47c8b33940",
+   "source": "openai",
+   "source_name": "OpenAI 뉴스",
+   "link": "https://openai.com/index/animating-worlds",
+   "title": "Animating worlds",
+   "title_ko": "AI로 편집 가능한 애니메이션 만들기",
+   "summary_ko": "아티스트가 AI를 활용해 완전히 편집할 수 있는 애니메이션을 만들고 다듬는 방식을 미리 보여줘요.",
+   "why": "수채화 그림을 움직이는 쇼츠 영상을 만들 때 직접 수정 가능한 애니메이션 도구로 활용해 볼 수 있어요.",
+   "idea": "누에마 쇼츠 제작에 이렇게 써 볼 수 있어요: 수채화 일러스트를 움직이는 애니메이션으로 바꿀 때 세부 수정용으로 눈여겨보세요.",
+   "kind": "발표",
+   "category": "video",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-23T00:00:00+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "60f6f44db4",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39585&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Tell HN: Anthropic이 여러분을 영원히 필요로 하진 않는다",
+   "title_ko": "Anthropic의 모델 사전 학습 제한과 여론 반발",
+   "summary_ko": "Anthropic이 최신 5.6 모델의 사전 학습 사용을 제한하자 개발자들이 구독을 해지하며 반발하고 있어요. 하지만 기업은 재귀적 자기 개선을 목표로 하므로 대중의 지지를 잃어도 정책을 바꿀 유인이 적다는 우려가 나와요.",
+   "why": "",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-23T23:42:32+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "de645f615c",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39584&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Tell HN: OpenAI도 모델 성능을 제한하고 있음, Daybreak를 켜도 마찬가지",
+   "title_ko": "OpenAI 모델도 성능을 제한하고 있다는 불만",
+   "summary_ko": "Daybreak Blue를 켜고 테스트해 봐도 OpenAI의 6.1-Sol 모델이 간단한 XOR 암호화 해제를 거절하는 등 응답 거부 성향을 보이고 있어요. 개발자들 사이에서 과도한 제한과 품질 저하에 대한 피로감이 커지고 있어요.",
+   "why": "",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-23T23:39:32+00:00",
+   "tools": false,
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=51027707"
+    }
+   ]
   },
   {
    "id": "0267366d2e",
@@ -642,28 +752,109 @@
    "published": "2026-12-22T10:03:41+00:00",
    "tools": false,
    "also": []
+  },
+  {
+   "id": "9f9dbdc19e",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39582&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show HN: AI 연구소에 대한 해커뉴스 여론",
+   "title_ko": "해커뉴스에서 집계한 AI 연구소와 모델 여론",
+   "summary_ko": "해커뉴스 댓글을 분석한 결과 AI 연구소들은 대부분 비판을, 개별 모델들은 호평을 받았어요. Anthropic의 순점수는 2026년 3월 -7%p에서 12월 -34%p로 하락해 OpenAI와 비슷한 수준이 되었어요.",
+   "why": "",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-23T22:35:27+00:00",
+   "tools": false,
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://www.adriankrebs.ch/hn-lab-sentiment/"
+    }
+   ]
+  },
+  {
+   "id": "4a2b1b7be3",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39581&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Anthropic의 새 언어 Rattle, 코드 출처를 추적해 보니 70%가 오픈소스에서 왔다",
+   "title_ko": "Anthropic의 새 언어 Rattle 코드 출처 분석",
+   "summary_ko": "Anthropic의 Rattle 저장소 코드 1,328만 줄 중 70.3%가 오픈소스 이식분과 기존 설계 재구현인 것으로 나타났어요. 다만 수학 라이브러리 번역분을 제외하면 저장소의 59.2%가 새로 생성한 증명과 테스트, 문서예요.",
+   "why": "",
+   "idea": "",
+   "kind": "기타",
+   "category": "coding",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-23T21:38:30+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "3ac06279d1",
+   "source": "hn",
+   "source_name": "Hacker News",
+   "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "title_ko": "AI 에이전트 샌드박스를 위한 Firecracker 대 GVisor",
+   "summary_ko": "AI 에이전트 샌드박스 환경 구축에 쓰이는 Firecracker와 GVisor 기술을 비교하는 글이에요.",
+   "why": "",
+   "idea": "",
+   "kind": "기타",
+   "category": "coding",
+   "importance": 1,
+   "thin": true,
+   "raw": false,
+   "published": "2026-12-23T19:56:25+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "d86f2b1c92",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39577&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "AI가 기후에 미치는 악영향, 기존에 알려진 것보다 크다는 연구 결과",
+   "title_ko": "AI가 기후에 미치는 간접 영향 연구 결과",
+   "summary_ko": "AI가 화석연료 채굴 비용을 낮추고 소비를 촉진해 발생하는 간접 배출량이 데이터센터 전력 소비보다 클 수 있다는 연구가 나왔어요. 최악의 시나리오에서는 향후 15년간 온실가스 배출량이 최대 11% 증가할 수 있어요.",
+   "why": "",
+   "idea": "",
+   "kind": "연구",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-23T19:38:31+00:00",
+   "tools": false,
+   "also": []
   }
  ],
  "brief": [
   {
-   "text": "JetBrains가 2027년부터 AI 에이전트 중심의 새 통합 개발 환경 'Focus'를 선보여요.",
+   "text": "JetBrains가 모든 언어와 AI 에이전트를 하나로 관리하는 새 IDE 'Focus'를 발표했어요.",
    "ids": [
     "b58befe507"
    ]
   },
   {
-   "text": "Cloudflare 책임 있는 AI 페이지에서 고객 데이터 LLM 학습 금지 문구가 삭제되었어요.",
+   "text": "Anthropic이 Claude 5.6부터 JSON 스키마 준수 보장을 철회하고 실패 응답에도 과금해요.",
    "ids": [
-    "9311752ee7",
-    "9311752ee7"
+    "a1fa4feb96",
+    "a1fa4feb96"
    ]
   },
   {
-   "text": "Mistral이 AI 에이전트 Vibe 사용량을 대폭 늘린 월 74.99달러 Max 요금제를 출시했어요.",
+   "text": "Mistral이 AI 에이전트 Vibe 사용량을 늘린 월 74.99달러의 Max 요금제를 출시했어요.",
    "ids": [
     "0dfbb4cc3d"
    ]
   }
  ],
- "updated_at": "2026-12-24T01:36+00:00"
+ "updated_at": "2026-12-24T10:29+00:00"
 }
