@@ -64,6 +64,25 @@
    "also": []
   },
   {
+   "id": "52af943281",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39645&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "OpenAI, ChatGPT와 Codex에 Sound 도입 - 게임과 영상에 맞춰 효과음·배경음악·대사 생성",
+   "title_ko": "OpenAI, ChatGPT와 Codex에 Sound 도입",
+   "summary_ko": "OpenAI가 ChatGPT와 Codex에 텍스트로 효과음과 배경음악 등을 생성하는 Sound 기능을 추가했어요. GPT-6.3 Astra는 영상 속 움직임에 맞춰 효과음을 맞추고 고음질 스테레오로 구성할 수 있어요.",
+   "why": "",
+   "idea": "",
+   "kind": "업데이트",
+   "category": "industry",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-24T23:30:02+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
    "id": "e66e91e636",
    "source": "claude_code",
    "source_name": "Claude Code",
@@ -137,7 +156,12 @@
    "raw": false,
    "published": "2026-12-24T12:47:51+00:00",
    "tools": false,
-   "also": []
+   "also": [
+    {
+     "source_name": "긱뉴스",
+     "link": "https://news.hada.io/topic?id=39644&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+    }
+   ]
   },
   {
    "id": "9fea4d9b9e",
@@ -231,6 +255,44 @@
    "thin": false,
    "raw": false,
    "published": "2026-12-24T05:00:00+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "dfc49d09c2",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39647&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Freefall - 원하는 AI 모델로 음성과 화면을 이용해 컴퓨터를 조작하는 오픈소스 Skydive 대안",
+   "title_ko": "화면과 음성으로 컴퓨터를 조작하는 오픈소스 Freefall",
+   "summary_ko": "OpenAI의 Skydive 대안인 오픈소스 Freefall은 사용자의 화면을 보며 음성과 텍스트로 작업을 대신 수행해요. 빠른 소형 모델이 위험한 행동이나 명령 완료 여부를 판단하고 자주 쓰는 명령은 1ms 만에 처리해요.",
+   "why": "",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-25T00:00:03+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "9f60f2f91b",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "오픈소스 AI 지지자들, 워싱턴 정책 공방 앞두고 결집",
+   "title_ko": "오픈소스 AI 진영, 워싱턴 정책 공방 앞두고 결집",
+   "summary_ko": "AI 연구자와 기술 기업들이 새로 출범할 미국 의회에 오픈소스 AI의 가치를 알리고 규제에 대응하기 위해 연합을 구성하고 있어요. 막대한 자금력을 가진 Anthropic과 OpenAI에 맞서 오픈소스의 입지를 지키려는 움직임이에요.",
+   "why": "",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-24T19:32:42+00:00",
    "tools": false,
    "also": []
   },
@@ -480,28 +542,66 @@
    "published": "2026-12-24T05:00:00+00:00",
    "tools": false,
    "also": []
+  },
+  {
+   "id": "b63506fe80",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39646&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show GN: jhu.icon - 한글로 검색되는 무료 SVG 아이콘 10,000종 (API·MCP 지원)",
+   "title_ko": "한글 검색이 되는 무료 SVG 아이콘 10,000종",
+   "summary_ko": "한글 이름으로 검색할 수 있는 무료 SVG 아이콘 10,000종이 공개되었어요. 가입이나 API 키 없이 웹사이트에서 바로 찾거나 API로 불러올 수 있어요.",
+   "why": "",
+   "idea": "유튜브 채널 썸네일이나 영상 편집에 필요한 아이콘을 한글로 편하게 찾아 쓸 수 있어요.",
+   "kind": "출시",
+   "category": "video",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-24T23:48:45+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "7ad87d09f6",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39643&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
+   "title_ko": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
+   "summary_ko": "AI 에이전트가 만든 코드를 안전하게 실행하기 위한 Firecracker는 독립된 리눅스 커널을 써서 호환성이 높아요. gVisor는 사용자 공간에서 시스템 호출을 처리하며 쿠버네티스나 GPU 환경에 유리해요.",
+   "why": "",
+   "idea": "",
+   "kind": "기타",
+   "category": "coding",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-24T20:35:04+00:00",
+   "tools": false,
+   "also": []
   }
  ],
  "brief": [
   {
-   "text": "엔비디아가 최상위 모델을 직접 선보이며 프런티어 AI 모델 기업이 되겠다고 선언했어요.",
+   "text": "엔비디아 젠슨 황이 최상위 모델에 근접한 기반 모델 공개를 예고했어요.",
    "ids": [
-    "86e3d7aca3",
     "86e3d7aca3"
    ]
   },
   {
-   "text": "맥 작업 기록을 5분마다 묶어 AI 맥락으로 활용하는 실록 앱이 소개되었어요.",
+   "text": "코딩 에이전트 성능 비교에서 제미나이 4 네온이 좋은 평가를 받았어요.",
    "ids": [
-    "9fea4d9b9e"
+    "23fcaa0de8"
    ]
   },
   {
-   "text": "클라우드플레어 워커스 AI가 토큰화와 인코딩을 분리한 구조를 도입해 효율을 높였어요.",
+   "text": "오픈에이아이의 새 기능 도입 이후 코덱스 등의 음악 작곡이 제한되었어요.",
    "ids": [
-    "8bad05be07"
+    "22c048dda3",
+    "22c048dda3"
    ]
   }
  ],
- "updated_at": "2026-12-25T01:29+00:00"
+ "updated_at": "2026-12-25T10:21+00:00"
 }
