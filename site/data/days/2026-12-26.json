@@ -40,6 +40,25 @@
    "also": []
   },
   {
+   "id": "d5efe3bf3b",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39708&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Cinetic - 코딩 에이전트가 코드로 제품 출시 영상과 모션 그래픽을 제작하는 오픈소스 스킬",
+   "title_ko": "코딩 에이전트로 제품 영상 만드는 Cinetic 공개",
+   "summary_ko": "Claude Code나 Codex에 영상을 설명하면 대본부터 애니메이션, 편집까지 자동으로 만들어 주는 오픈소스 스킬이에요. 완성된 영상과 함께 수정 가능한 소스 코드도 제공해요.",
+   "why": "코딩 에이전트를 활용해 유튜브 쇼츠나 제품 소개 영상을 손쉽게 만들 수 있는 유용한 도구예요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-26T00:00:04+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
    "id": "37caa2a469",
    "source": "geeknews",
    "source_name": "긱뉴스",
@@ -95,6 +114,92 @@
    "published": "2026-12-24T16:22:47+00:00",
    "tools": false,
    "also": []
+  },
+  {
+   "id": "adce6ab4ba",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39707&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Ask HN: Apple Studio M5 Ultra 256GB RAM 모델을 리스하는 게 최고의 AI 구독일까?",
+   "title_ko": "Apple Studio M5 Ultra 리스가 최고의 AI 구독일까?",
+   "summary_ko": "10,799달러인 Apple Studio M5 Ultra 256GB RAM 모델을 36개월간 월 224.16달러에 리스하는 이야기에요. 고성능 장비를 직접 돌려 에이전트를 여러 개 실행하려는 시도가 늘고 있어요.",
+   "why": "로컬에서 대형 모델이나 여러 에이전트를 직접 구동하는 하드웨어 환경에 대한 개발자들의 관심을 보여줘요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-25T23:43:48+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "79dca19f9d",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39703&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Loyal Puli 1.5 - 도구 호출 성능을 높인 6.9GB 로컬 AI",
+   "title_ko": "도구 호출 성능 높인 6.9GB 로컬 AI, Loyal Puli 1.5",
+   "summary_ko": "Loyal AI가 매개변수 300억 개를 6.9GB로 압축한 개인용 AI 비서 모델 Puli 1.5를 공개했어요. 131K 토큰의 컨텍스트를 유지하면서 도구 호출 성능이 크게 올랐어요.",
+   "why": "가볍게 로컬에서 실행할 수 있는 고성능 AI 모델의 발전 상황을 확인할 수 있어요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-25T22:40:13+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "2453505e79",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39697&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Inference Cooperative - 회원들이 직접 운영하는 AI 추론 협동조합",
+   "title_ko": "회원들이 직접 운영하는 AI 추론 협동조합 Inference Cooperative",
+   "summary_ko": "외부 투자 없이 회원 회비로 운영되며 AI 모델 사용료에 마진을 붙이지 않고 공급 원가 그대로 제공하는 협동조합이에요. DeepSeek, GLM, Kimi 등을 OpenAI 호환 API로 쓸 수 있어요.",
+   "why": "다양한 AI 모델을 저렴하고 투명하게 이용할 수 있는 새로운 대안을 제시해요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-25T19:36:10+00:00",
+   "tools": false,
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://docs.inference.coop/"
+    }
+   ]
+  },
+  {
+   "id": "81f21d1b8f",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39696&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Ask HN: Anthropic은 모델 학습에 데이터 사용을 거부한 사용자의 Claude 이용 기록도 강화학습 환경 구...",
+   "title_ko": "Anthropic은 학습 거부된 Claude 기록도 강화학습에 쓸까?",
+   "summary_ko": "Anthropic의 개인정보 처리방침에 따르면 데이터 학습을 거부해도 비슷한 문제를 풀기 위한 강화학습 환경 구축에 이용 기록이 쓰이는지 의문이 제기되었어요. 저렴한 구독 요금제의 배경과 관련이 있을 수 있어요.",
+   "why": "개인정보와 AI 모델 학습 정책에 관한 중요한 논점을 다뤄요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-25T19:33:10+00:00",
+   "tools": false,
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=51050528"
+    }
+   ]
   },
   {
    "id": "a606fa3835",
@@ -266,27 +371,46 @@
    "published": "2026-12-25T05:00:00+00:00",
    "tools": false,
    "also": []
+  },
+  {
+   "id": "ed76c0b96e",
+   "source": "hn",
+   "source_name": "Hacker News",
+   "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "title_ko": "Anthropic 직원, Opus 5.6의 규칙에 대한 엄격함 확인",
+   "summary_ko": "Anthropic 직원이 Opus 5.6 모델이 규칙과 안전장치에 대해 갖는 지나친 주의(파라노이아)를 확인해 주었어요.",
+   "why": "주요 AI 모델의 성향과 안전장치 작동 방식을 엿볼 수 있어요.",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 1,
+   "thin": true,
+   "raw": false,
+   "published": "2026-12-25T19:58:31+00:00",
+   "tools": false,
+   "also": []
   }
  ],
  "brief": [
   {
-   "text": "AI로 소송 서류 초안을 작성하는 오픈소스 도구가 나왔어요.",
-   "ids": [
-    "37caa2a469"
-   ]
-  },
-  {
-   "text": "오픈 웨이트 AI 모델과 코딩 에이전트 활용 가이드가 공개되었어요.",
-   "ids": [
-    "39a9553ffc"
-   ]
-  },
-  {
-   "text": "AI 에이전트를 위한 지속 파일 저장소 Vercel Drives가 나왔어요.",
+   "text": "AI 에이전트가 파일을 저장할 수 있는 Vercel Drives가 공개됐어요.",
    "ids": [
     "95a871577b"
    ]
+  },
+  {
+   "text": "도구 호출 성능을 높인 6.9GB 로컬 AI 모델 Puli 1.5가 나왔어요.",
+   "ids": [
+    "79dca19f9d"
+   ]
+  },
+  {
+   "text": "마진 없이 원가로 AI 추론을 제공하는 협동조합이 생겼어요.",
+   "ids": [
+    "2453505e79"
+   ]
   }
  ],
- "updated_at": "2026-12-26T01:34+00:00"
+ "updated_at": "2026-12-26T10:13+00:00"
 }
