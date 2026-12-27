@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "id": "5041ae18fb",
+   "source": "producthunt",
+   "source_name": "Product Hunt",
+   "link": "https://www.producthunt.com/products/elevenlabs-academy",
+   "title": "ElevenLabs Voice Design v4",
+   "title_ko": "ElevenLabs Voice Design v4 출시",
+   "summary_ko": "간단한 텍스트 설명만으로 실감 나는 AI 목소리를 만들 수 있는 ElevenLabs Voice Design v4가 나왔어요.",
+   "why": "유튜브 쇼츠에 쓸 자연스러운 AI 목소리를 만드는 데 직접 도움이 돼요.",
+   "idea": "누에마 쇼츠에서 감성적인 낭독을 할 때 원하는 톤의 AI 목소리를 더 정교하게 만들어 쓸 수 있어요.",
+   "kind": "출시",
+   "category": "video",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-26T08:17:42+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "407f3e899b",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39793&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show GN: ImageWorker – Python 없이 실행하는 로컬 AI 이미지·동영상 생성 도구",
+   "title_ko": "파이썬 없이 쓰는 로컬 AI 이미지 생성기 ImageWorker",
+   "summary_ko": "파이썬이나 PyTorch 없이 실행하는 윈도우용 로컬 AI 이미지 및 동영상 생성 도구예요. FLUX.3, Wan 2.2 등의 모델을 지원해요.",
+   "why": "유튜브 쇼츠에 쓸 이미지와 영상을 로컬에서 간편하게 만들 수 있어요.",
+   "idea": "누에마 쇼츠에 쓸 수채화 그림을 만들 때 파이썬 설치 없이 빠르게 생성해 볼 수 있어요.",
+   "kind": "출시",
+   "category": "video",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-27T14:31:15+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "577c5aa62c",
+   "source": "simonw",
+   "source_name": "Simon Willison",
+   "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "title_ko": "코딩 에이전트 도입 후 기술 부채에 대한 생각",
+   "summary_ko": "코딩 에이전트를 적극적으로 쓰면서 기술 부채를 참는 한계가 크게 낮아졌어요. 에이전트에게 바로 리팩토링과 테스트 업데이트를 시키기 때문이에요.",
+   "why": "코딩 에이전트를 활용해 앱을 만들 때 개발 방식을 돌아보게 해줘요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-27T10:05:56+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "a06c8ecb9d",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39773&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show GN: KYRA AI Guardrail – AI 프롬프트의 개인정보·API 키 유출을 방지하는 오픈소스 Chrome 확장 프로그램",
+   "title_ko": "개인정보 유출 방지 오픈소스 크롬 확장 프로그램 KYRA",
+   "summary_ko": "ChatGPT나 Claude 등에 프롬프트를 보낼 때 API 키나 개인정보 유출을 막아주는 오픈소스 확장 프로그램이에요. 51개 AI 서비스를 기본 지원해요.",
+   "why": "",
+   "idea": "",
+   "kind": "출시",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-27T05:07:28+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "0f1ee0be94",
+   "source": "deepmind",
+   "source_name": "Google DeepMind",
+   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "title_ko": "Gemini를 위한 암호 분석 보호 기능",
+   "summary_ko": "Google DeepMind에서 Gemini를 위한 전용 암호 분석 보호 기능을 마련했어요. 관련 내용이 제목으로만 언급되어 있어요.",
+   "why": "",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 1,
+   "thin": true,
+   "raw": false,
+   "published": "2026-12-27T14:50:31+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "df0dd7e414",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39790&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "AI에 밀리다? 일본 산세이도가 뽑은 올해의 신조어 ‘규라레루’",
+   "title_ko": "일본 산세이도 올해의 신조어 '규라레루'",
+   "summary_ko": "일본 출판사 산세이도가 AI에 일자리를 빼앗기거나 뒤처질 때 쓰는 신조어 '규라레루'를 2026년 신조어 1위로 선정했어요. '싱귤래리티'와 피동형 어미를 합친 말이에요.",
+   "why": "",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-27T13:35:14+00:00",
+   "tools": false,
+   "also": []
+  }
+ ],
+ "brief": [
+  {
+   "text": "파이썬 없이 윈도우에서 바로 쓰는 로컬 AI 이미지 생성기 'ImageWorker'가 나왔어요.",
+   "ids": [
+    "407f3e899b"
+   ]
+  },
+  {
+   "text": "ChatGPT 등에 프롬프트를 보낼 때 개인정보 유출을 막아주는 오픈소스 확장 프로그램 KYRA가 공개됐어요.",
+   "ids": [
+    "a06c8ecb9d"
+   ]
+  },
+  {
+   "text": "텍스트 설명만으로 실감 나는 AI 목소리를 만드는 ElevenLabs Voice Design v4가 출시되었어요.",
+   "ids": [
+    "5041ae18fb"
+   ]
+  }
+ ],
+ "updated_at": "2026-12-28T01:09+00:00"
+}
