@@ -18,6 +18,49 @@
    "raw": false,
    "published": "2026-12-26T08:17:42+00:00",
    "tools": false,
+   "also": [
+    {
+     "source_name": "Product Hunt",
+     "link": "https://www.producthunt.com/products/elevenlabs"
+    }
+   ]
+  },
+  {
+   "id": "024104a550",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39828&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Popost - SNS 게시물 링크로 편집 가능한 영상과 카드뉴스를 만드는 AI 에이전트 스킬",
+   "title_ko": "Popost: SNS 링크로 영상과 카드뉴스를 만드는 에이전트",
+   "summary_ko": "인스타나 틱톡 같은 SNS 게시물 링크를 가져와 편집 방식과 리듬을 분석해 새로운 영상과 카드뉴스를 만들어줘요. AI 에이전트와 대화하며 결과를 계속 수정할 수 있어요.",
+   "why": "누에마 쇼츠 제작에 참고할 수 있는 도구예요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-28T00:20:02+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "e1271ff413",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "코딩 에이전트의 파일 작업엔 Bash 하나면 충분하다",
+   "title_ko": "코딩 에이전트 파일 작업엔 Bash 하나로 충분하다",
+   "summary_ko": "코딩 에이전트에서 read, write, edit을 제거하고 Bash만 사용해도 모델들이 과제를 모두 통과했어요. Bash만 사용하면 입력 토큰과 소요 시간, 비용이 크게 줄어들어요.",
+   "why": "코딩 에이전트를 쓸 때 토큰과 비용을 아끼는 팁이에요.",
+   "idea": "",
+   "kind": "연구",
+   "category": "coding",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-27T21:53:30+00:00",
+   "tools": false,
    "also": []
   },
   {
@@ -78,6 +121,139 @@
    "also": []
   },
   {
+   "id": "055a2f5356",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
+   "title_ko": "AI 에이전트 시대, 연간 계약이 사라질까",
+   "summary_ko": "SaaStr 창업자가 2027년부터 B2B 서비스에 월 단위 요금제를 기본으로 적용하자고 제안했어요. AI 에이전트가 제품을 시험해 구매를 결정하기 때문에 여러 달 약정을 요구하는 업체는 후보에서 배제되고 있어요.",
+   "why": "",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-28T00:40:03+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "9039b240af",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
+   "title_ko": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트",
+   "summary_ko": "구글이 문서 작성, 코딩, 사진 편집 등 9개 주제로 AI 활용 팁과 프롬프트 70가지를 소개했어요. Chrome의 프롬프트 저장 기능과 Gemini 앱의 노트북 기능 등을 활용할 수 있어요.",
+   "why": "",
+   "idea": "",
+   "kind": "발표",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-28T00:30:03+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "533a68fd5f",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39823&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Anarlog - 회의 봇 없이 녹음부터 요약까지 내 컴퓨터에서 처리하는 오픈소스 AI 노트",
+   "title_ko": "Anarlog: 회의 봇 없는 오픈소스 AI 노트",
+   "summary_ko": "화상 회의에 봇을 초대할 필요 없이 컴퓨터에서 직접 오디오를 캡처해 회의 내용을 기록하는 도구예요. 한국어 UI를 제공하고 애플 실리콘 맥에서는 실시간 받아쓰기를 지원해요.",
+   "why": "",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-28T00:00:04+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "8628026fb3",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39822&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "AI 기업의 채무불이행에 대비하는 비용이 사상 최고치로 급등",
+   "title_ko": "AI 기업 채무불이행 대비 비용 사상 최고치",
+   "summary_ko": "Oracle, Amazon, Nvidia 등 주요 AI 기업의 신용부도스와프 프리미엄이 사상 최고치를 기록했어요. 투자비를 회수할 만큼 수익을 낼 수 있을지 불확실하기 때문이에요.",
+   "why": "",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-27T23:32:15+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "a23c015f9c",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39815&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "인텔, 480GB 메모리를 지원하는 공랭식 AI 추론 GPU D270 성능 공개",
+   "title_ko": "인텔, 480GB 메모리 지원 공랭식 AI GPU D270 공개",
+   "summary_ko": "인텔이 최대 480GB LPDDR5X 메모리와 350W 전력을 갖춘 AI 추론 전용 GPU D270의 성능을 공개했어요. 표준 PCIe 카드와 공랭식 설계를 채택해 기존 데이터센터에 설치할 수 있어요.",
+   "why": "",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-27T21:41:30+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "9ba95372d2",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39812&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "미 하원에 일부 AI 모델 다운로드 시 신원 확인을 요구하는 법안 발의",
+   "title_ko": "미 하원, 일부 AI 모델 다운로드 시 신원 확인 요구 법안 발의",
+   "summary_ko": "미국 의원들이 Hugging Face나 GitHub 등 플랫폼에 일부 AI 모델을 올리거나 내려받기 전 사용자 등록을 의무화하는 TRACE Act를 발의했어요. 모델을 내려받는 개인은 이름과 이메일 등을 제공해야 해요.",
+   "why": "",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-27T20:44:06+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "918be01950",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39811&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "구글, Gemini의 암호 해독 제한…일부 수학 연구도 포함",
+   "title_ko": "구글, Gemini의 암호 해독 및 일부 수학 연구 제한",
+   "summary_ko": "구글 딥마인드가 최신 Gemini 모델에 암호 해독을 제한하는 안전장치를 적용하기 시작했어요. 암호 체계 직접 해독뿐 아니라 안전성에 영향을 주는 일부 수학 및 계산 복잡도 연구도 제한 대상이에요.",
+   "why": "",
+   "idea": "",
+   "kind": "업데이트",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-27T20:41:06+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
    "id": "0f1ee0be94",
    "source": "deepmind",
    "source_name": "Google DeepMind",
@@ -114,27 +290,104 @@
    "published": "2026-12-27T13:35:14+00:00",
    "tools": false,
    "also": []
+  },
+  {
+   "id": "be2c7b7254",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39825&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Rust의 LLM 기여 정책은 제대로 작동하지 않는다",
+   "title_ko": "Rust 프로젝트의 LLM 코드 기여 정책 비판",
+   "summary_ko": "Rust 프로젝트가 LLM 작성 코드 제출 시 미리 리뷰어를 구하도록 한 규칙이 기존 관행을 명문화하는 데 그쳤다는 비판이 나왔어요. 바쁜 구성원들에게 결정을 맡겨 논의 자체가 정체됐다는 지적이에요.",
+   "why": "",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-28T00:07:58+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "cbe892f814",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39821&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "AI가 바꾼 1인 개발의 미래 - 10년간 100만 달러를 벌고도 인디 해킹을 떠나는 이유",
+   "title_ko": "AI가 바꾼 1인 개발의 미래와 인디 해킹",
+   "summary_ko": "AI가 코드를 대신 작성하면서 개인 프로젝트 수입이 크게 감소하고 고객의 관심을 얻기 어려워졌어요. 유행을 좇아 최대한 벌어들이는 방식으로 인디 해킹 트렌드가 바뀌고 있어요.",
+   "why": "",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-27T22:37:42+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "77441b2089",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39817&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "대변 속 세균을 분석해 대장암 환자의 90%를 찾아낸 머신러닝 모델",
+   "title_ko": "대변 세균 분석해 대장암 찾는 머신러닝 모델",
+   "summary_ko": "제네바대 연구팀이 대변 속 세균 정보만으로 대장암 환자의 90%를 식별하는 머신러닝 모델을 개발했어요. 종과 균주의 중간 단계인 아종 단위로 분석한 것이 특징이에요.",
+   "why": "",
+   "idea": "",
+   "kind": "연구",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-27T21:47:30+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "2439b5d511",
+   "source": "hn",
+   "source_name": "Hacker News",
+   "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "title_ko": "NVIDIA AI 칩의 EUV 노광 장비 용량 점유율 증가",
+   "summary_ko": "NVIDIA의 AI 칩이 전 세계 EUV 장비 용량의 6~9%를 차지하고 있어요. 2023년 1%에서 크게 늘어난 수치예요.",
+   "why": "",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-27T13:29:24+00:00",
+   "tools": false,
+   "also": []
   }
  ],
  "brief": [
   {
-   "text": "파이썬 없이 윈도우에서 바로 쓰는 로컬 AI 이미지 생성기 'ImageWorker'가 나왔어요.",
+   "text": "텍스트 설명만으로 실감 나는 AI 목소리를 만드는 ElevenLabs Voice Design v4가 나왔어요.",
+   "ids": [
+    "5041ae18fb",
+    "5041ae18fb"
+   ]
+  },
+  {
+   "text": "파이썬 없이 윈도우에서 로컬 AI 이미지와 동영상을 생성하는 ImageWorker가 공개됐어요.",
    "ids": [
     "407f3e899b"
    ]
   },
   {
-   "text": "ChatGPT 등에 프롬프트를 보낼 때 개인정보 유출을 막아주는 오픈소스 확장 프로그램 KYRA가 공개됐어요.",
+   "text": "화상회의 봇 없이 오디오를 직접 캡처해 기록하는 오픈소스 AI 노트 Anarlog가 출시됐어요.",
    "ids": [
-    "a06c8ecb9d"
-   ]
-  },
-  {
-   "text": "텍스트 설명만으로 실감 나는 AI 목소리를 만드는 ElevenLabs Voice Design v4가 출시되었어요.",
-   "ids": [
-    "5041ae18fb"
+    "533a68fd5f"
    ]
   }
  ],
- "updated_at": "2026-12-28T01:09+00:00"
+ "updated_at": "2026-12-28T10:09+00:00"
 }
