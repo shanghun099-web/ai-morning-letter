@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T04:59+00:00",
+ "updated_at": "2026-12-29T12:42+00:00",
  "days": [
   "2026-12-29",
   "2026-12-28",
@@ -36,14 +36,14 @@
   "2026-11-27"
  ],
  "status": {
-  "run_at": "2026-12-29T04:59+00:00",
+  "run_at": "2026-12-29T12:42+00:00",
   "sources": [
    {
     "id": "geeknews",
     "name": "긱뉴스",
     "ok": true,
     "count": 20,
-    "new": 9
+    "new": 8
    },
    {
     "id": "openai",
@@ -57,7 +57,7 @@
     "name": "Google AI 블로그",
     "ok": true,
     "count": 20,
-    "new": 1
+    "new": 0
    },
    {
     "id": "deepmind",
@@ -83,17 +83,16 @@
    {
     "id": "hn",
     "name": "Hacker News",
-    "ok": false,
-    "count": 0,
-    "new": 0,
-    "error": "URLError: <urlopen error timed out>"
+    "ok": true,
+    "count": 17,
+    "new": 5
    },
    {
     "id": "producthunt",
     "name": "Product Hunt",
     "ok": true,
     "count": 50,
-    "new": 1
+    "new": 0
    },
    {
     "id": "hf_papers",
@@ -134,7 +133,7 @@
   "llm": {
    "summary": "gemini:gemini-3.5-flash-lite",
    "brief": "gemini:gemini-3.5-flash-lite",
-   "added": 9,
+   "added": 12,
    "raw": 0
   },
   "errors": []

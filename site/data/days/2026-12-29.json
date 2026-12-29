@@ -18,7 +18,12 @@
    "raw": false,
    "published": "2026-12-28T15:34:00+00:00",
    "tools": false,
-   "also": []
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://twitter.com/centendwiz/status/2137249654743941211"
+    }
+   ]
   },
   {
    "id": "61e9727922",
@@ -36,6 +41,25 @@
    "thin": false,
    "raw": false,
    "published": "2026-12-28T13:17:30+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "d336f33c24",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39888&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "제프리 힌튼이 최신 고성능 AI 모델의 가중치 공개 금지를 제안함",
+   "title_ko": "제프리 힌튼의 최신 AI 모델 가중치 공개 금지 제안",
+   "summary_ko": "제프리 힌튼이 최신 고성능 AI 모델의 가중치 공개를 금지하자고 제안했어요. 악의적인 사용자가 초기 학습 비용 없이 모델을 악용하는 것을 막기 위해 제약사처럼 출시 전 위험 검증을 의무화하자고 주장했어요.",
+   "why": "AI 업계의 규제와 오픈소스 정책 변화는 향후 사용할 AI 도구들의 가격과 성능에 큰 영향을 미쳐요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-28T20:32:38+00:00",
    "tools": false,
    "also": []
   },
@@ -116,6 +140,154 @@
    "also": []
   },
   {
+   "id": "ded87f8cd5",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39910&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show GN: LogoPure - AI로 생성한 로고 PNG를 SVG 및 인쇄·웹용 파일 묶음으로 변환하는 도구",
+   "title_ko": "AI 로고를 웹·인쇄용 파일로 변환하는 LogoPure",
+   "summary_ko": "AI로 만든 로고 PNG를 깔끔한 SVG와 투명 PNG, PDF 등 최대 20개의 실사용 파일 묶음으로 바꿔줘요. 회원가입 없이 바로 변환해 볼 수 있으며, 전체 파일 다운로드는 베타 기간 동안 $9~$19 일회성 결제로 이용할 수 있어요.",
+   "why": "수채화와 그림을 활용하는 쇼츠 채널의 브랜딩이나 로고를 정돈할 때 유용하게 쓸 수 있어요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-29T01:56:13+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "de9ee369d8",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39898&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "FastAPI에 FastMCP 기반 MCP 서버 기능 추가",
+   "title_ko": "FastAPI에 FastMCP 기반 MCP 서버 기능 추가",
+   "summary_ko": "FastAPI를 mcp 옵션과 함께 설치하면 app.mcp()로 FastMCP 기반 MCP 서버를 만들 수 있어요. 파이썬 함수에 @mcp.tool을 붙여 AI 애플리케이션이 호출할 수 있는 도구로 동시에 등록할 수 있어요.",
+   "why": "코딩 에이전트와 연동되는 백엔드나 앱을 직접 만들 때 유용한 기능이에요.",
+   "idea": "",
+   "kind": "업데이트",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-28T23:43:17+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "2344d91126",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39897&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Fraude - Anthropic의 각종 논란을 기록하는 ‘수치의 전당’",
+   "title_ko": "Anthropic의 각종 논란을 모은 아카이브 'Fraude'",
+   "summary_ko": "Anthropic을 둘러싼 정책 변경, 서비스 장애, 과금 문제 등 52건의 논란을 5개 분야로 분류해 모은 공개 아카이브예요. 공식 발표와 1차 자료 및 커뮤니티 보고를 함께 제공해요.",
+   "why": "Claude 관련 정책 변화나 신뢰성 이슈를 파악하는 데 참고가 돼요.",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-28T23:40:17+00:00",
+   "tools": false,
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://edison-land.github.io/fraude/?lang=en"
+    }
+   ]
+  },
+  {
+   "id": "df3d4c0e65",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39896&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "어차피 AI가 나를 대체한다면, 내 손으로 만들고 싶다 - DeepSeek 엔지니어의 회고",
+   "title_ko": "DeepSeek 엔지니어의 연말 회고",
+   "summary_ko": "DeepSeek V4.1의 핵심 어텐션 커널을 개발한 엔지니어가 AI가 코딩을 대체하는 시대를 맞이한 심경을 전했어요. 불과 반년 만에 AI가 커널 설계까지 맡기 시작했다고 회고했어요.",
+   "why": "AI 업계의 기술 발전 속도와 개발자들의 변화를 생생하게 엿볼 수 있어요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-28T23:37:17+00:00",
+   "tools": false,
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+    }
+   ]
+  },
+  {
+   "id": "34d1bfd819",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39892&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Claude Desktop의 숨은 기기 검사, 내 컴퓨터에서도 실행됐을까?",
+   "title_ko": "Claude Desktop의 기기 검사 흔적 확인 스크립트",
+   "summary_ko": "umber-finch-check는 Claude Desktop이 남긴 로그를 통해 기기 검사 모듈인 Umber Finch의 실행 흔적을 찾는 Python 스크립트예요. 네트워크를 사용하지 않고 로컬 파일만 읽어서 확인해요.",
+   "why": "Claude Desktop을 사용하는 개발 환경에서 보안과 프라이버시 이슈를 점검할 수 있어요.",
+   "idea": "",
+   "kind": "기타",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-28T22:36:32+00:00",
+   "tools": false,
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://github.com/LayoutXML/Umber-Finch-check"
+    }
+   ]
+  },
+  {
+   "id": "283c78e52c",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39890&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Tell HN: 난 아직도 확신이 서지 않음",
+   "title_ko": "AI가 생성한 코드 품질에 대한 개발자 의견",
+   "summary_ko": "AI가 만든 코드를 사람이 모두 이해하기는 어려우며, 시스템 동작 원리를 아는 핵심 엔지니어가 여전히 중요하다는 의견이에요. 앞으로는 사람이 코드를 이해하며 Cursor처럼 AI의 도움을 받는 균형이 중요할 것이라고 예상했어요.",
+   "why": "코딩 에이전트를 활용해 앱을 만들 때 사람이 어떤 관점을 가져야 하는지 생각해 보게 해요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-28T21:43:21+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "3ba783cab7",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39889&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "DeClaude - Claude 구독 해지와 다른 AI로의 이전을 돕는 커뮤니티 운동",
+   "title_ko": "Claude 구독 해지 운동 'DeClaude'",
+   "summary_ko": "Anthropic의 AI 연구 제한과 계정 정지 정책에 반발해 Claude 구독을 해지하고 다른 AI로 이전하자는 커뮤니티 운동이에요. 대체 AI 도구 비교와 데이터 이전 방법을 안내하고 있어요.",
+   "why": "업계 주요 AI 도구들의 정책 변화와 개발자 커뮤니티의 반응을 알 수 있어요.",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-28T21:40:21+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
    "id": "ab56373da9",
    "source": "geeknews",
    "source_name": "긱뉴스",
@@ -175,23 +347,24 @@
  ],
  "brief": [
   {
-   "text": "클로드 등 AI 코드에서 바로 쓰는 한국 데이터 API가 공개되었어요.",
+   "text": "앤스로픽이 외부 사용자의 사전학습 연구를 제한하면서 계정을 정지해 큰 논란이 되고 있어요.",
    "ids": [
-    "36b3c723fc"
+    "a57fa651a7",
+    "a57fa651a7"
    ]
   },
   {
-   "text": "에이전트가 유튜브와 틱톡에 숏폼을 올려주는 CLI 툴이 나왔어요.",
+   "text": "제프리 힌튼이 악용을 막기 위해 최신 고성능 AI 모델의 가중치 공개를 금지하자고 제안했어요.",
+   "ids": [
+    "d336f33c24"
+   ]
+  },
+  {
+   "text": "에이전트가 유튜브와 숏폼 영상을 쉽게 업로드할 수 있도록 돕는 CLI 도구가 나왔어요.",
    "ids": [
     "61e9727922"
    ]
-  },
-  {
-   "text": "AI 에이전트가 쓸 수 있는 이미지 검색 도구 visiongrep이 소개되었어요.",
-   "ids": [
-    "8453e2a137"
-   ]
   }
  ],
- "updated_at": "2026-12-29T04:59+00:00"
+ "updated_at": "2026-12-29T12:42+00:00"
 }
