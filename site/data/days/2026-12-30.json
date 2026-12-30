@@ -135,6 +135,44 @@
    "also": []
   },
   {
+   "id": "0a64d9598d",
+   "source": "google_ai",
+   "source_name": "Google AI 블로그",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "title": "60 of our biggest announcements in 2026",
+   "title_ko": "2026년 Google AI 주요 소식 60가지 발표",
+   "summary_ko": "Google이 2026년 한 해 동안 공개한 Gemini 4, Gemini Omni, Pixel 11 등 주요 인공지능 발표 내용을 월별 타임라인으로 정리해 소개했어요. 다양한 신제품과 기술 변화를 한눈에 확인할 수 있어요.",
+   "why": "업계의 큰 흐름을 파악하는 데 중요해요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-29T15:00:00+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "ba1488b8e8",
+   "source": "hn",
+   "source_name": "Hacker News",
+   "link": "https://github.com/simeronAI/marlin",
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "title_ko": "Marlin-4B 모델 공개",
+   "summary_ko": "2.6GB 크기의 소형 모델인 Marlin-4B가 공개되었어요. Mistral 24B와 Gemma 12B 모델을 뛰어넘는 성능을 초당 115토큰 속도로 보여줘요.",
+   "why": "효율적인 고성능 소형 모델 트렌드를 파악할 수 있어요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "industry",
+   "importance": 3,
+   "thin": true,
+   "raw": false,
+   "published": "2026-12-29T15:45:09+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
    "id": "93d19b39d5",
    "source": "hf_papers",
    "source_name": "HF 오늘의 논문",
@@ -207,6 +245,82 @@
    "thin": false,
    "raw": false,
    "published": "2026-12-29T06:32:50+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "5b47fd9501",
+   "source": "google_ai",
+   "source_name": "Google AI 블로그",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "title": "The latest AI news we announced in December 2026",
+   "title_ko": "2026년 12월 Google AI 최신 소식 정리",
+   "summary_ko": "Google이 2026년 12월에 발표한 최신 인공지능 업데이트 소식을 모아서 공개했어요. 연말에 나온 새로운 변화들을 살펴볼 수 있어요.",
+   "why": "Google의 최신 동향을 파악할 수 있어요.",
+   "idea": "",
+   "kind": "발표",
+   "category": "industry",
+   "importance": 2,
+   "thin": true,
+   "raw": false,
+   "published": "2026-12-29T15:00:00+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "fc18f52bc9",
+   "source": "simonw",
+   "source_name": "Simon Willison",
+   "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "title": "Jarvis",
+   "title_ko": "음성으로 3D 물체를 만들고 프린트하는 Jarvis 경험",
+   "summary_ko": "OpenAI의 기술을 활용해 음성으로 3D 물체를 설명하면 이를 모델링하고 프린터로 전송해 3D 프린팅을 수행하는 경험을 공유했어요. 영화 속 토니 스타크의 자비스 같은 음성 제어 경험을 선사해요.",
+   "why": "AI 음성 제어와 창작 도구의 발전 방향을 보여줘요.",
+   "idea": "누에마 쇼츠에서 음성으로 그림이나 소품을 만들어가는 과정을 소개할 때 참고해 보세요.",
+   "kind": "후기·의견",
+   "category": "video",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-30T01:28:11+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "b040620bf0",
+   "source": "simonw",
+   "source_name": "Simon Willison",
+   "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+   "title": "Quoting Amos Wenger",
+   "title_ko": "인공지능 시대의 프로그래밍에 대한 단상",
+   "summary_ko": "직접 코드를 짜는 것에서 벗어나 인공지능과 함께 일하며 새로운 수준의 능력을 얻었다는 의견을 공유했어요. 소프트웨어 엔지니어가 아니라 발명가처럼 일하게 되었다고 말해요.",
+   "why": "코딩 에이전트를 사용하는 개발자의 마인드셋 변화를 보여줘요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-30T01:19:23+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "6cbbe82fc7",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39961&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Anthropic이 나쁜 회사인 이유",
+   "title_ko": "Anthropic 구독 해지 이유와 클라우드 서비스 우려",
+   "summary_ko": "한 기업의 대표가 Claude 구독을 해지하고 다른 기업에도 권하는 이유를 밝혔어요. 공급자의 일방적인 차단 가능성이나 사용자 모르게 데이터가 처리될 수 있는 리스크 등을 지적했어요.",
+   "why": "업계에서 AI 서비스 의존도와 정책에 대한 고민을 엿볼 수 있어요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-29T20:36:44+00:00",
    "tools": false,
    "also": []
   },
@@ -437,27 +551,46 @@
    "published": "2026-12-29T05:00:00+00:00",
    "tools": false,
    "also": []
+  },
+  {
+   "id": "f691c8edf2",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=39967&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "작고 별나고 손이 많이 가는 언어 모델을 처음부터 만들기",
+   "title_ko": "작고 독특한 언어 모델을 처음부터 만드는 프레임워크",
+   "summary_ko": "직접 만든 데이터로 초소형 챗봇을 처음부터 훈련하는 프레임워크가 소개되었어요. 대기업의 거대 모델 대신 개성 있고 불완전한 작은 챗봇과 소통하며 작동 원리를 실험하고 이해할 수 있어요.",
+   "why": "인공지능 모델의 작동 방식을 깊이 이해하는 데 도움이 돼요.",
+   "idea": "",
+   "kind": "연구",
+   "category": "coding",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-29T23:31:29+00:00",
+   "tools": false,
+   "also": []
   }
  ],
  "brief": [
   {
-   "text": "구글 클라우드 테스트 환경에서 지미니 4 코드 등이 유출되었어요.",
+   "text": "구글 클라우드 테스트 환경이 해킹당해 제미나이 4 등 일부 코드가 유출되었어요.",
    "ids": [
     "24a04a42e7"
    ]
   },
   {
-   "text": "앤스로픽이 클로드 데스크톱에서 고지 없이 기기 정보를 수집하던 기능을 제거했어요.",
+   "text": "앤스로픽이 사용자 고지 없이 기기 정보를 수집하던 클로드 기능을 제거했어요.",
    "ids": [
     "d8847da8d1"
    ]
   },
   {
-   "text": "AI 대화창에서 PC와 서버를 원격 관리할 수 있는 RemoteShell 서비스가 나왔어요.",
+   "text": "AI 대화창에서 내 PC와 서버를 원격 관리하는 RemoteShell 서비스가 나왔어요.",
    "ids": [
     "80cb1c24f3"
    ]
   }
  ],
- "updated_at": "2026-12-30T02:15+00:00"
+ "updated_at": "2026-12-30T10:53+00:00"
 }
