@@ -1,6 +1,7 @@
 {
- "updated_at": "2026-12-31T10:43+00:00",
+ "updated_at": "2027-01-01T02:10+00:00",
  "days": [
+  "2027-01-01",
   "2026-12-31",
   "2026-12-30",
   "2026-12-29",
@@ -38,14 +39,14 @@
   "2026-11-27"
  ],
  "status": {
-  "run_at": "2026-12-31T10:43+00:00",
+  "run_at": "2027-01-01T02:10+00:00",
   "sources": [
    {
     "id": "geeknews",
     "name": "긱뉴스",
     "ok": true,
     "count": 20,
-    "new": 6
+    "new": 10
    },
    {
     "id": "openai",
@@ -86,29 +87,29 @@
     "id": "hn",
     "name": "Hacker News",
     "ok": true,
-    "count": 12,
-    "new": 0
+    "count": 16,
+    "new": 4
    },
    {
     "id": "producthunt",
     "name": "Product Hunt",
     "ok": true,
     "count": 50,
-    "new": 0
+    "new": 2
    },
    {
     "id": "hf_papers",
     "name": "HF 오늘의 논문",
     "ok": true,
     "count": 15,
-    "new": 0
+    "new": 4
    },
    {
     "id": "arxiv_qfin",
     "name": "arXiv 금융",
     "ok": true,
-    "count": 28,
-    "new": 0
+    "count": 29,
+    "new": 4
    },
    {
     "id": "claude_code",
@@ -135,11 +136,9 @@
   "llm": {
    "summary": "gemini:gemini-3.5-flash-lite",
    "brief": "gemini:gemini-3.5-flash-lite",
-   "added": 6,
+   "added": 20,
    "raw": 0
   },
-  "errors": [
-   "gemini:gemini-3.5-flash-lite 실패 — HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a"
-  ]
+  "errors": []
  }
 }
