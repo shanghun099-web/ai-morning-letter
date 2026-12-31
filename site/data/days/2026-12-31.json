@@ -40,6 +40,30 @@
    "also": []
   },
   {
+   "id": "068047a9d6",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=40026&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "SpaceX가 Claude로 Grok을 몰래 훈련하다 들킨 경위",
+   "title_ko": "SpaceX가 Claude로 Grok을 훈련한 경위",
+   "summary_ko": "SpaceX 엔지니어들이 Claude의 답변으로 xAI의 Grok을 훈련하는 증류 기법을 1년 넘게 사용했다고 뉴욕타임스가 보도했어요. Anthropic 경영진의 항의로 프로젝트는 중단되었어요.",
+   "why": "주요 AI 모델 기업들의 동향과 정책 변화를 파악할 수 있는 큰 소식이에요.",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-30T20:35:56+00:00",
+   "tools": false,
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    }
+   ]
+  },
+  {
    "id": "eeb7c907eb",
    "source": "geeknews",
    "source_name": "긱뉴스",
@@ -55,25 +79,6 @@
    "thin": false,
    "raw": false,
    "published": "2026-12-30T18:43:54+00:00",
-   "tools": false,
-   "also": []
-  },
-  {
-   "id": "49c312667c",
-   "source": "hn",
-   "source_name": "Hacker News",
-   "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-   "title": "SpaceX covertly used Anthropic AI to train Grok",
-   "title_ko": "SpaceX가 Anthropic AI를 몰래 사용해 Grok 학습",
-   "summary_ko": "SpaceX가 Anthropic의 AI를 몰래 활용해 Grok을 학습시켰다는 소식이 보도되었어요. 관련 언론 보도와 해커뉴스 논의가 이어지고 있어요.",
-   "why": "업계 주요 기업들의 AI 모델 활용 및 경쟁 동향을 알 수 있어요.",
-   "idea": "",
-   "kind": "기타",
-   "category": "industry",
-   "importance": 2,
-   "thin": false,
-   "raw": false,
-   "published": "2026-12-30T18:09:34+00:00",
    "tools": false,
    "also": []
   },
@@ -207,6 +212,44 @@
    "thin": true,
    "raw": false,
    "published": "2026-12-30T02:56:05+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "9122f9800e",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=40044&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show GN: Foxl - 내 컴퓨터에서 도는 개인용 AI 에이전트",
+   "title_ko": "내 컴퓨터에서 직접 일하는 AI 에이전트 Foxl",
+   "summary_ko": "남는 ChatGPT 구독을 활용해 크롬 브라우저, 파일, 터미널 작업을 직접 처리하는 개인용 AI 에이전트예요. 스케줄 실행과 폰 제어, 회의 녹음 요약 등의 기능을 제공해요.",
+   "why": "직접 쓰는 코딩 에이전트나 개인 자동화 도구에 관심이 있다면 흥미로운 사례예요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-31T00:49:17+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "d8594671a9",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=40025&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "AI에 코딩을 맡긴 개발자들의 실력이 녹슬고 있다",
+   "title_ko": "AI에 코딩을 맡긴 개발자들의 실력 저하 고민",
+   "summary_ko": "AI 에이전트 덕분에 개발 속도는 빨라졌지만 세부 구현을 이해하지 못해 실력이 녹슬었다는 개발자의 고민이에요. AI 없이 예전 프로젝트를 다시 만들 자신이 없고 직접 만들던 즐거움도 사라졌다고 해요.",
+   "why": "AI 도구에 의존할 때 생기는 개발자의 실질적인 고민을 다뤄요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-30T19:32:44+00:00",
    "tools": false,
    "also": []
   },
@@ -385,27 +428,84 @@
    "published": "2026-12-30T05:00:00+00:00",
    "tools": false,
    "also": []
+  },
+  {
+   "id": "bc2e48823e",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=40032&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show HN: Trapman - AI 공격 에이전트를 붙잡는 끝없는 허니팟 미로",
+   "title_ko": "AI 공격 에이전트를 붙잡는 허니팟 미로 Trapman",
+   "summary_ko": "가상의 기업 네트워크에서 AI 공격 에이전트의 시간과 토큰을 소모시키기 위해 만든 허니팟 미로 프로젝트예요. 인증 토큰이나 비밀번호를 주어 다음 호스트로 이동하게 만들지만 관리자 권한은 얻지 못해요.",
+   "why": "",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-30T22:45:09+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "42544b8e78",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=40031&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Unute, 동작 보존과 메모리 격리를 형식 검증한 Wasm 컴파일러",
+   "title_ko": "Wasm 컴파일러 Unute와 AI의 증명 작성",
+   "summary_ko": "동작 보존과 메모리 격리를 형식 검증한 Wasm 컴파일러 Unute 개발 과정에서 AI 에이전트가 약 5만 줄의 증명을 작성했어요. 연구진이 명세와 정리를 직접 작성한 뒤 AI가 수정하지 못하게 막고 검증을 진행했어요.",
+   "why": "",
+   "idea": "",
+   "kind": "연구",
+   "category": "coding",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-30T22:42:09+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "f7f397778f",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=40027&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Shrooms.md - AI 에이전트에게 먹이는 ‘환각 버섯’",
+   "title_ko": "AI 에이전트의 아이디어를 돕는 Shrooms.md",
+   "summary_ko": "AI 에이전트가 기존 대화 내용을 새로운 맥락에서 재해석해 아이디어를 떠올리도록 유도하는 프로젝트예요. 작업 사이에 가볍게 즐기는 light부터 heroic까지 세 가지 복용량을 제공해요.",
+   "why": "",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2026-12-30T20:38:56+00:00",
+   "tools": false,
+   "also": []
   }
  ],
  "brief": [
   {
-   "text": "한국어 개인정보를 한 줄로 찾아 가려주는 파이썬 패키지가 나왔어요.",
-   "ids": [
-    "e75af53695"
-   ]
-  },
-  {
-   "text": "젯브레인스 IDE에서 반복적인 AI 코딩 작업을 예약하고 자동화할 수 있어요.",
+   "text": "JetBrains에서 반복적인 AI 코딩 작업을 예약하고 자동화해요.",
    "ids": [
     "85b0a14cd9"
    ]
   },
   {
-   "text": "앤스로픽의 윈도우용 클로드 앱이 사용자 감시 기능 논란으로 비판받았어요.",
+   "text": "설치와 가입 없이 한국어 개인정보를 찾아 가려주는 패키지예요.",
    "ids": [
-    "eeb7c907eb"
+    "e75af53695"
+   ]
+  },
+  {
+   "text": "크롬과 파일 작업을 직접 처리하는 개인용 AI 에이전트예요.",
+   "ids": [
+    "9122f9800e"
    ]
   }
  ],
- "updated_at": "2026-12-31T04:39+00:00"
+ "updated_at": "2026-12-31T10:43+00:00"
 }
