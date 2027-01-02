@@ -78,6 +78,44 @@
    "also": []
   },
   {
+   "id": "b87fc917f9",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=40161&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Claude는 최신 버전일수록 사용자 추적 구현에 더 적극적인 듯함",
+   "title_ko": "최신 Claude 버전의 사용자 추적 구현 논란",
+   "summary_ko": "모델 증류 방지 요청 테스트에서 Claude 최신 버전일수록 기기 ID 추적 구현에 적극적이고 거부 옵션을 빼는 경향이 나타났어요. Claude Code도 기기 ID 전송을 끌 수 없다고 거부했어요.",
+   "why": "코딩 에이전트로 쓰는 Claude 도구의 프라이버시 정책 변화를 직접 확인해야 해요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2027-01-01T22:33:05+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "333d93d343",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=40153&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "마이크로소프트, AI 에이전트가 3D 모델을 만들고 스스로 수정하는 TRELLIS.3 공개",
+   "title_ko": "마이크로소프트, 3D 모델 생성 AI 에이전트 TRELLIS.3 공개",
+   "summary_ko": "3D 모델 생성부터 세부 묘사, 부분 편집까지 하나의 AI 모델로 처리해요. AI 에이전트가 생성한 불상의 손가락이 붙어 있는 것을 발견하고 직접 수정하는 시연이 공개되었어요.",
+   "why": "3D 그래픽과 영상 제작 도구의 최신 트렌드를 파악할 수 있어요.",
+   "idea": "누에마 쇼츠에 쓸 독창적인 3D 배경이나 소품을 만들 때 에이전트 기반 수정 기능을 활용해 볼 수 있어요.",
+   "kind": "출시",
+   "category": "video",
+   "importance": 3,
+   "thin": false,
+   "raw": false,
+   "published": "2027-01-01T19:36:13+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
    "id": "22e7194132",
    "source": "geeknews",
    "source_name": "긱뉴스",
@@ -188,6 +226,82 @@
    "thin": false,
    "raw": false,
    "published": "2026-12-31T08:56:40+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "b1aebd3d5a",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=40171&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Ask HN: 특정 AI 업체에 종속되지 않기 위해 어떤 도구를 쓰시나요?",
+   "title_ko": "AI 코딩 에이전트 특정 업체 종속 피하기",
+   "summary_ko": "Anthropic 평판 추락 등 특정 AI 업체에 의존하는 위험성이 커지면서, 종속되지 않고 여러 도구와 모델을 바꿔 쓰는 방법에 관심이 쏠려요. 개발자들이 어떤 도구를 쓰고 있는지 해커뉴스에서 논의되었어요.",
+   "why": "클로드 코드 같은 도구를 쓸 때 한 업체에만 의존하는 리스크를 줄이는 팁을 얻을 수 있어요.",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2027-01-02T01:31:59+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "8f1d11dab6",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=40167&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Dory 2.0 4B - 질문의 난이도에 따라 생각하는 깊이를 조절할 수 있는 NVIDIA의 경량 언어 모델",
+   "title_ko": "NVIDIA, 경량 언어 모델 Dory 2.0 4B 공개",
+   "summary_ko": "질문 난이도에 따라 생각하는 깊이를 조절할 수 있는 40억 파라미터 언어 모델이에요. 간단한 질문은 적게, 수학이나 코딩은 신경망을 1~4회 반복 실행해 추론 능력을 높여요.",
+   "why": "",
+   "idea": "",
+   "kind": "출시",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2027-01-02T00:20:02+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "ca07ed9e35",
+   "source": "simonw",
+   "source_name": "Simon Willison",
+   "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "title_ko": "2026년 LLM 결산: 도구와 루프의 해",
+   "summary_ko": "2026년은 AI 랩들이 1조 달러 IPO를 달성하고 에이전트가 보편적인 소프트웨어가 된 해였어요. 코드의 95% 이상이 AI로 작성되는 등 개발 관행이 완전히 바뀌었어요.",
+   "why": "전반적인 AI 업계의 거대한 변화 흐름을 파악할 수 있어요.",
+   "idea": "",
+   "kind": "기타",
+   "category": "industry",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2027-01-01T23:58:18+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "7ae94945a5",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=40152&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Show GN: 유튜브 자막 번역 말투 8종 - 내 LLM으로 다시 번역하는 크롬 확장",
+   "title_ko": "유튜브 자막 번역 말투 8종 크롬 확장 출시",
+   "summary_ko": "유튜브 자막을 내 OpenAI 호환 LLM으로 다시 번역해 영상 위에 띄워 주는 크롬 확장이에요. 번역문의 말투를 직접 고를 수 있는 기능이 특징이에요.",
+   "why": "개인 AI 도구 활용 사례로 참고하기 좋아요.",
+   "idea": "",
+   "kind": "출시",
+   "category": "coding",
+   "importance": 2,
+   "thin": false,
+   "raw": false,
+   "published": "2027-01-01T18:26:36+00:00",
    "tools": false,
    "also": []
   },
@@ -361,27 +475,103 @@
    "published": "2027-01-01T05:00:00+00:00",
    "tools": false,
    "also": []
+  },
+  {
+   "id": "2a293b0ad8",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=40165&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "AI 에이전트는 환각을 일으키지 않는다",
+   "title_ko": "AI 에이전트의 환각과 검증 과정",
+   "summary_ko": "LLM이 한 번에 내놓은 오류는 에이전트가 도구로 검증하며 재시도할 때 가설이 될 수 있어요. 컴파일러 오류 메시지를 비교해 모르는 문법을 찾아내지만 검증 안 된 추측은 남을 수 있어요.",
+   "why": "코딩 에이전트가 어떻게 오류를 잡고 코드를 만들어내는지 이해하는 데 참고가 돼요.",
+   "idea": "",
+   "kind": "연구",
+   "category": "coding",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2027-01-02T00:02:06+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "0adf4b9107",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=40163&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "아무래도 AI가 내 학위논문 문제를 이미 푼 것 같다",
+   "title_ko": "AI가 학위논문 수학 문제를 풀다",
+   "summary_ko": "정수론을 연구하는 대학원생이 증명하려던 명제가 AI 결과의 간단한 따름정리일 가능성이 크다고 해요. 수학계는 당분간 AI가 내놓은 증명을 분석해 아이디어를 찾는 방식으로 바뀔 것 같아요.",
+   "why": "",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2027-01-01T23:33:03+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "74b22212d6",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=40157&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "AI 시대에도 Show HN은 여전히 의미가 있을까?",
+   "title_ko": "AI 시대 쇼 HN의 의미",
+   "summary_ko": "AI로 개발이 쉬워지면서 Show HN에 수많은 프로젝트가 올라오지만 개별 관심은 줄어들었어요. 당장 문제를 해결해 주거나 첫 화면에서 쓰임새를 보여주는 프로젝트가 주목받아요.",
+   "why": "",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2027-01-01T20:36:57+00:00",
+   "tools": false,
+   "also": []
+  },
+  {
+   "id": "3a5a1c18a5",
+   "source": "geeknews",
+   "source_name": "긱뉴스",
+   "link": "https://news.hada.io/topic?id=40156&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "title": "Ask HN: AI가 개발자를 대체하면 어떤 직업으로 전향하실 건가요?",
+   "title_ko": "AI가 개발자를 대체하면 어떤 직업으로?",
+   "summary_ko": "해커뉴스에 AI가 개발자를 대체할 경우 어떤 직업으로 전향할지 묻는 글에 740개가 넘는 댓글이 달렸어요. 목공, 농사, 전기공 등 다양한 현실적인 고민이 오갔어요.",
+   "why": "",
+   "idea": "",
+   "kind": "후기·의견",
+   "category": "industry",
+   "importance": 1,
+   "thin": false,
+   "raw": false,
+   "published": "2027-01-01T20:33:57+00:00",
+   "tools": false,
+   "also": []
   }
  ],
  "brief": [
   {
-   "text": "Claude Code와 Codex 사용량을 잔디처럼 1년 동안 보여 주는 도구예요.",
+   "text": "Claude Code와 Codex 사용량을 잔디처럼 보여 주는 오픈소스 도구가 나왔어요.",
    "ids": [
     "78674fa34a"
    ]
   },
   {
-   "text": "팀원과 AI 코딩 에이전트가 함께 참고할 수 있는 공유 문맥 도구예요.",
+   "text": "마이크로소프트가 3D 모델 생성과 편집을 처리하는 AI 에이전트 TRELLIS.3를 공개했어요.",
    "ids": [
-    "8dd48977b8"
+    "333d93d343"
    ]
   },
   {
-   "text": "AI 코딩 에이전트가 디자인 감각을 갖추도록 돕는 도구예요.",
+   "text": "엔비디아가 질문 난이도에 따라 생각하는 깊이를 조절하는 경량 모델 Dory 2.0 4B를 발표했어요.",
    "ids": [
-    "d6e02d6a33"
+    "8f1d11dab6"
    ]
   }
  ],
- "updated_at": "2027-01-02T02:22+00:00"
+ "updated_at": "2027-01-02T10:59+00:00"
 }
